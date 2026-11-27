@@ -1977,52 +1977,123 @@ house_british_isles_ternyllwg = { # Ternyllwg
 	}	
 }
 195 = { # Angelos
-	pattern = "pattern_solid.dds"	
-	color1 = "red"
-	color2 = "yellow"
+	pattern = "pattern_solid.dds"
+	color1 = rgb { 188 46 46 }
+	color2 = yellow
+	color3 = black
 	colored_emblem = {
 		texture = "ce_lozenge.dds"
-		color1 = "yellow"
-		color2 = "yellow"
-		instance = { position = { 0.5 0.245 } scale = { 0.5 0.4 }  }
-		instance = { position = { 0.5 0.715 } scale = { 0.5 0.4 }  }
-		instance = { position = { 0.34 0.48 } scale = { 0.5 0.4 }  }
-		instance = { position = { 0.66 0.48 } scale = { 0.5 0.4 }  }		
+		color1 = rgb { 240 186 81 }
+		color2 = yellow
+		color3 = red
+			instance = {
+				position = { 0.5 0.245 }
+				scale = { 0.5 0.4 }
+			}
+			instance = {
+				position = { 0.5 0.715 }
+				scale = { 0.5 0.4 }
+			}
+			instance = {
+				position = { 0.34 0.48 }
+				scale = { 0.5 0.4 }
+			}
+			instance = {
+				position = { 0.66 0.48 }
+				scale = { 0.5 0.4 }
+			}
 	}
 	colored_emblem = {
 		texture = "cat_angel2_wappen.dds"
-		color1 = "black"
-		color2 = "black"
-		color3 = "black"
-		instance = { position = { 0.505 0.245 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.495 0.245 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.5 0.24 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.5 0.25 } scale = { 0.25 0.24 }  }
-		
-		instance = { position = { 0.505 0.715 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.495 0.715 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.5 0.71 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.5 0.72 } scale = { 0.25 0.24 }  }
-		
-		instance = { position = { 0.345 0.48 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.335 0.48 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.34 0.475 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.34 0.485 } scale = { 0.25 0.24 }  }
-		
-		instance = { position = { 0.665 0.48 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.655 0.48 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.66 0.475 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.66 0.485 } scale = { 0.25 0.24 }  }
-	}	
+		color1 = black
+		color2 = black
+		color3 = black
+			instance = {
+				position = { 0.505 0.245 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.495 0.245 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.5 0.24 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.5 0.25 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.505 0.715 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.495 0.715 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.5 0.71 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.5 0.72 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.345 0.48 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.335 0.48 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.34 0.475 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.34 0.485 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.665 0.48 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.655 0.48 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.66 0.475 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.66 0.485 }
+				scale = { 0.25 0.24 }
+			}
+	}
 	colored_emblem = {
 		texture = "cat_angel2_wappen.dds"
-		color1 = "blue"#rgb { 19 71 122 } # 트란실 블루
-		color2 = "white"#rgb {207 178 133} # 살색
-		color3 = "white"
-		instance = { position = { 0.5 0.245 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.5 0.715 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.34 0.48 } scale = { 0.25 0.24 }  }
-		instance = { position = { 0.66 0.48 } scale = { 0.25 0.24 }  }				
+		color1 = rgb { 13 103 147 }
+		color2 = rgb { 246 246 246 }
+		color3 = rgb { 246 246 246 }
+			instance = {
+				position = { 0.5 0.245 }
+				scale = { 0.25 0.24 }
+			}
+			instance = {
+				position = { 0.5 0.715 }
+				scale = { 0.25 0.24 }
+			}
+		instance = {
+			position = { 0.34 0.48 }
+			scale = { 0.25 0.24 }
+		}
+		instance = {
+				position = { 0.66 0.48 }
+				scale = { 0.25 0.24 }
+		}
 	}
 }
 vlach_moisusti = { #
