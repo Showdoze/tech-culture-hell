@@ -194,6 +194,38 @@ create_philistine_scripted_effect = {
 		destroy_title = title:k_judah
 	}
 }
+found_kingdom_of_iron_islands_decision_scripted_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = title_change
+		add_claim_on_loss = no
+	}
+	title:k_the_iron_islands = {
+		change_title_holder = {
+			holder = scope:founder
+			change = scope:title_change
+		}
+		copy_title_history = title:k_the_iron_islands
+	}
+	resolve_title_and_vassal_change = scope:title_change
+	title:d_latgalians = { set_de_jure_liege_title = title:k_livonia }
+	title:d_courland = { set_de_jure_liege_title = title:k_livonia }
+	title:d_livonia = { set_de_jure_liege_title = title:k_livonia }
+	if = {
+		limit = {
+			title:d_esthonia = { holder = root }
+		}
+		title:d_esthonia = { set_de_jure_liege_title = title:k_livonia }
+	}
+	if = {
+		limit = {
+			has_faith = faith:baltic_pagan
+			root.culture = { NOT = { has_innovation = innovation_longboats } }
+		}
+		root.culture = { add_innovation = innovation_longboats }
+	}
+}
+
 found_kingdom_of_livonia_decision_scripted_effect = {
 	create_title_and_vassal_change = {
 		type = created
@@ -205,9 +237,9 @@ found_kingdom_of_livonia_decision_scripted_effect = {
 			holder = scope:founder
 			change = scope:title_change
 		}
+		copy_title_history = title:e_byzantium
 	}
 	resolve_title_and_vassal_change = scope:title_change
-
 	title:d_latgalians = { set_de_jure_liege_title = title:k_livonia }
 	title:d_courland = { set_de_jure_liege_title = title:k_livonia }
 	title:d_livonia = { set_de_jure_liege_title = title:k_livonia }

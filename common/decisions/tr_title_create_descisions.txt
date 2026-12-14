@@ -139,130 +139,94 @@ form_franco_british_union = {
 	}
 	cost = { gold = 2500 }
 }
-
 iron_islands_decision = {
-    picture =  { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_found_kingdom.dds" }
 	decision_group_type = major
-	ai_check_interval = 0
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 120
+		kingdom = 0
+		empire = 0
+		hegemony = 0
+	}
 	desc = iron_islands_decision_decision_desc
+	selection_tooltip = found_kingdom_of_livonia_decision_tooltip
 	is_shown = {
+		is_ruler = yes
+		is_playable_character = yes
+		exists = dynasty
 		culture = culture:ironborn
-        is_independent_ruler = yes
-        NOT = {
+		NOT = {	#You can only do it once.
+			#is_target_in_global_variable_list = {
+			#	name = unavailable_unique_decisions
+			#	target = flag:flag_founded_kingdom_of_livonia
+			#}
             exists = title:k_the_iron_islands.holder
         }
-	}
-    is_valid_showing_failures_only = {
-		is_capable_adult = yes
-		is_imprisoned = no
-		is_independent_ruler = yes
+		highest_held_title_tier <= tier_duchy
 	}
 	is_valid = {
-		AND = {
-			completely_controls = title:d_cyrenaica
-			completely_controls = title:d_alexandria
-            completely_controls = title:d_delta
-            completely_controls = title:d_cairo
-            completely_controls = title:d_sinai
-            completely_controls = title:d_palestine
-            completely_controls = title:d_urdunn
-            completely_controls = title:d_eastern_desert
+		OR = { #Independent or vassal of an Emperor
+			top_liege = this
+			top_liege.primary_title.tier >= tier_empire
 		}
+		prestige_level >= medium_prestige_level
+		#You must control the kingdom's heartlands.
+		has_title = title:d_latgalians
+		has_title = title:d_courland
+		has_title = title:d_livonia
+		completely_controls_region = custom_latvia
 	}
-	cost = {
-		gold = 500
-		prestige = 1500
-		piety = 200
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_available_adult = yes
 	}
 	effect = {
-		create_title_and_vassal_change = change
-		scope:change = {
-			set_title_and_vassal_change_type = created
-		}
-		title:k_the_iron_islands = {
-			change_title_holder = {
-				holder = root
-				change = scope:change
-			}
-			hidden_effect = {
-				set_title_name = k_the_iron_islands
-			}
-		}
-		resolve_title_and_vassal_change = scope:change
-		hidden_effect = {
-			save_scope_as = founder
-			primary_title = {
-				save_scope_as = old_title
-			}
-			create_dynamic_title = {
-				tier = empire
-				name = "k_the_iron_islands"
-			}
-			create_title_and_vassal_change = change
-			scope:change = {
-				set_title_and_vassal_change_type = created
-			}
-			scope:new_title = {
-				change_title_holder = {
-					holder = root
-					change = scope:change
-				}
-			}
-			resolve_title_and_vassal_change = scope:change
-			every_held_title = {
-				limit = {
-					tier = tier_kingdom
-				}				
-				set_de_jure_liege_title = scope:new_title
-			}
-			every_sub_realm_county = {
-				limit = {
-					exists = kingdom
-					NOT = { exists = kingdom.holder }
-					holder.top_liege = root
-					kingdom = {
-						save_temporary_scope_as = test_kingdom
-					}
-					holder.top_liege = {
-						completely_controls = scope:test_kingdom
-					}
-				}
-				if = {
-					limit = {
-						NOT = {
-							kingdom = {
-								is_in_list = additional_de_jure_kingdoms
-							}
-						}
-					}
-					kingdom = {
-						set_de_jure_liege_title = scope:new_title
-						add_to_list = additional_de_jure_kingdoms
-					}
-				}
-			}
-			scope:new_title = {
-				set_title_name = title:k_the_iron_islands
-				set_coa = title:k_the_iron_islands
-				set_color_from_title = title:k_the_iron_islands
-				set_capital_county = title:k_the_iron_islands.title_capital_county
-			}
-			set_primary_title_to = scope:new_title
-			title:d_cyrenaica = { set_de_jure_liege_title = title:k_the_iron_islands }
-			title:d_alexandria = { set_de_jure_liege_title = title:k_the_iron_islands }
-		}
-		every_held_title = {
-			limit = {
-				NOR = {
-					this = root.primary_title
-					this = title:k_the_iron_islands
-				}				
-                OR = {
-                    tier = tier_kingdom
-                    tier = tier_empire
-                }
-            }
-            root = { destroy_title = prev }
-        }
+		save_scope_as = founder
+		show_as_tooltip = { found_kingdom_of_iron_islands_decision_scripted_effect = yes }
+		gain_heroic_legend_seed_tooltip_effect = yes
+		#trigger_event = { id = east_europe.0200 }
+		#Notify other players.
+		#every_player = {
+		#	limit = {
+		#		this != scope:founder
+		#		top_liege = {
+		#			OR = {
+		#				this = scope:founder
+		#				any_neighboring_and_across_water_top_liege_realm_owner = { this = scope:founder }
+		#			}
+		#		}
+		#	}
+		#	trigger_event = east_europe.0201
+		#}
+		#hidden_effect = {
+		#	add_to_global_variable_list = {
+		#		name = unavailable_unique_decisions
+		#		target = flag:flag_founded_kingdom_of_livonia
+		#	}
+		#}
 	}
+	cost = {
+		gold = {
+			value = 0
+			if = {
+				limit = {
+					has_treasury = no
+				}
+				add = 500
+			}
+		}
+		treasury = {
+			value = 0
+			if = {
+				limit = {
+					has_treasury = yes
+				}
+				add = 500
+			}
+		}
+	}
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
 }
