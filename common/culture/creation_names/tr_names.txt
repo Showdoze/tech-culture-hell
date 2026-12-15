@@ -1,0 +1,99 @@
+szekely = {
+	trigger = {
+		OR = {
+			capital_county = {
+				title:d_transylvania = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			capital_county = {
+				title:d_transylvanian_alps = {
+					is_de_jure_liege_or_above_target = prev
+				}
+			}
+			has_primary_title = title:d_transylvania
+			has_primary_title = title:d_transylvanian_alps
+		}
+		culture = culture:mogyer
+		any_sub_realm_county = {
+			culture = culture:mogyer
+			OR = {
+				duchy = title:d_transylvania
+				duchy = title:d_transylvanian_alps
+			}
+		}
+	}
+}
+angevin = {
+	trigger = {
+		OR = {
+			AND = {
+				scope:culture = { has_cultural_pillar = heritage_frankish }
+				scope:other_culture = { has_cultural_pillar = heritage_west_germanic }
+			}
+			AND = {
+				scope:culture = { has_cultural_pillar = heritage_west_germanic }
+				scope:other_culture = { has_cultural_pillar = heritage_frankish }
+			}
+		}
+        has_primary_title = title:e_angevin_empire
+	}
+    hybrid = yes
+}
+sz_e_kely = {
+	trigger = {
+		#capital_county ?= {
+		#	title:k_sicily = {
+		#		is_de_jure_liege_or_above_target = prev
+		#	}
+		#}
+		scope:culture = culture:mogyer
+		scope:other_culture = culture:avar
+		any_sub_realm_county = {
+			OR = {
+				culture = scope:culture
+				culture = scope:other_culture
+			}
+		}
+	}
+	hybrid = yes
+}
+spanish = {
+	trigger = {
+		OR = {
+			AND = {
+				scope:culture = culture:castilian
+				scope:other_culture = culture:aragonese
+			}
+            AND = {
+				scope:culture = culture:aragonese
+				scope:other_culture = culture:castilian
+			}
+		}
+        any_sub_realm_county = {
+			OR = {
+				culture = scope:culture
+				culture = scope:other_culture
+			}
+			#title_province = {
+			#	geographical_region = ghw_region_northern_india
+			#}
+		}
+	}
+	hybrid = yes
+}
+mexican = {
+	trigger = {
+		OR = {
+			AND = {
+				scope:culture = culture:spanish
+				scope:other_culture = culture:nahuatl
+			}
+            AND = {
+				scope:culture = culture:nahuatl
+				scope:other_culture = culture:spanish
+			}
+		}
+	}
+	hybrid = yes
+}
