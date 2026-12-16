@@ -154,6 +154,26 @@
 	337.5.22 = {
 		give_nickname = nick_the_great
 		death = "337.5.22"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = root
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:496 #Constantinople, church of the holy apostles
+				PRESET = yes
+			}
+			religion:christianity_religion = {
+				every_faith = {
+					limit = {
+						main_rite = {
+							is_rite_enabled = yes
+							NOT = { rite_has_doctrine = special_doctrine_is_western_christian_faith }
+						}
+						NOT = { has_saint_character = root }	
+					}
+					add_saint = { character = root }
+				}
+			}
+		}
 	}
 }
 
@@ -505,7 +525,7 @@
 	dynasty = Constantinus
 	religion = "roman_pagan"
 	culture = "roman"
-	trait = scholar
+	trait = erudite
 	trait = intellect_good_1
 	trait = education_martial_3
 	trait = wounded_1
@@ -608,7 +628,17 @@
 		birth = "244.12.22"
 	}
 	284.1.1 = { add_spouse = diocletian_wife }
-	305.4.1 = { death = yes } 
+	305.4.1 = {
+		death = yes
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = root #yes, himself, lol
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:467 #Spalatum, Mausoleum of Diocletian, Split in game
+				PRESET = yes
+			}
+		}
+	}
 }
 
 145242 = {
@@ -756,7 +786,17 @@
 	255.1.1 = {
 		add_spouse = 145249
 	}
-	275.7.1 = { death = { death_reason = killed_praetorian } }
+	275.7.1 = {
+		death = { death_reason = killed_praetorian }
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145249 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:3761 #Caenophrurium, near Selymbria in game
+				PRESET = yes
+			}
+		}
+	}
 }
 
 145251 = {
@@ -1160,7 +1200,7 @@
 	dna = 145274_Marcus_Aurelius
 	religion = "roman_pagan"
 	culture = "roman"
-	trait = scholar
+	trait = erudite
 	trait = overseer
 	trait = temperate
 	trait = generous
@@ -1178,6 +1218,14 @@
 	}
 	180.3.17 = {
 		death = "180.3.17"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145275 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2571 #Actually Roma, in the Mausoleum of Hadrian
+				PRESET = yes
+			}
+		}
 	}
 }
 
@@ -1208,7 +1256,7 @@
 	dynasty = nerva_antonine
 	religion = "roman_pagan"
 	culture = "roman"
-	trait = scholar
+	trait = erudite
 	trait = diligent
 	trait = gregarious
 	trait = lustful
@@ -1246,6 +1294,14 @@
 	}
 	161.3.7 = {
 		death = "161.3.7"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145274 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2589 #Actually Roma, in the Mausoleum of Hadrian
+				PRESET = yes
+			}
+		}
 	}
 }
 
@@ -1257,7 +1313,7 @@
 	sexuality = homosexual
 	dna = 145278_Hadrian
 	culture = "roman"
-	trait = scholar
+	trait = erudite
 	trait = gallant
 	trait = gregarious
 	trait = generous
@@ -1277,6 +1333,14 @@
 	}
 	138.7.10 = {
 		death = "138.7.10"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145277 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2573 #Actually Roma, in the Mausoleum of Hadrian
+				PRESET = yes
+			}
+		}
 	}
 }
 
@@ -1307,6 +1371,14 @@
 	}
 	117.8.9 = {
 		death = "117.8.9"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145278 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2579 #Actually Roma, in the Trajan's Column
+				PRESET = yes
+			}
+		}
 	}
 }
 
@@ -1329,6 +1401,14 @@
 	}
 	98.1.27 = {
 		death = "98.1.27"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = character:145279 #SPQR Acutally
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2572 #Actually Roma, also in Mausoleum of Augustus
+				PRESET = yes
+			}
+		}
 	}
 }
 
@@ -1496,9 +1576,7 @@
 	37.12.15 = {
 		birth = "37.12.15"
 	}
-	54.1.1={
-	    add_spouse = ck650025
-	}
+	54.1.1 = { add_spouse = ck650025 }
 	59.3.23 = {
 		 trait = kinslayer_3
 	}
@@ -1515,7 +1593,7 @@
 	dynasty = julio_claudian
 	religion = "roman_pagan"
 	culture = "roman"
-	trait = scholar
+	trait = erudite
 	trait = clubfooted
 	trait = stuttering
 	trait = wrathful
@@ -1528,12 +1606,8 @@
 	3.8.1 = {
 		birth = "3.8.1"
 	}
-	35.1.1={
-	    add_spouse = ck650023
-	}
-	50.1.1={
-	    add_spouse = ck650015
-	}
+	35.1.1={ add_spouse = ck650023 }
+	50.1.1={ add_spouse = ck650015 }
 	54.10.13 = {
 		death = "54.10.13"
 	}
@@ -2335,7 +2409,7 @@
 		birth = "220.1.1"
 	}
 	268.12.26 = {
-		name = "Felix"
+		name = "Felix_regnal"
 	# AKA: Gaius
 	}
 	274.12.30 = {
@@ -2355,7 +2429,7 @@
 		birth = "210.1.1"
 	}
 	254.3.5 = {
-		name = "Stephanus"
+		name = "Stephanus_regnal"
 	}
 	257.8.2 = {
 		death = "257.8.2"
@@ -2374,7 +2448,7 @@
 		birth = "210.1.1"
 	}
 	253.6.1 = {
-		name = "Lucius"
+		name = "Lucius_regnal"
 	# AKA: Porphyrianus
 	}
 	254.3.5 = {
@@ -2394,7 +2468,7 @@
 		birth = "210.1.1"
 	}
 	250.1.20 = {
-		name = "Cornelius"
+		name = "Cornelius_regnal"
 	# AKA: Decius
 	}
 	253.6.1 = {
@@ -2414,7 +2488,7 @@
 		birth = "200.1.1"
 	}
 	236.1.3 = {
-		name = "Fabianus"
+		name = "Fabianus_regnal"
 	}
 	250.1.20 = { death = { death_reason = death_decapitated killer = 145258 } }
 }
@@ -2431,7 +2505,7 @@
 		birth = yes
 	}
 	715.4.9 = {
-		name = "Gregorius"
+		name = "Gregorius_regnal"
 		# AKA: St Gregory II
 	}
 	731.2.11 = {
@@ -2451,7 +2525,7 @@
 		birth = yes
 	}
 	683.7.3 = {
-		name = "Benedictus"
+		name = "Benedictus_regnal"
 		# AKA: St Benedict II
 	}
 	685.5.8 = {
@@ -2471,7 +2545,7 @@
 		birth = yes
 	}
 	681.1.10 = {
-		name = "Leo"
+		name = "Leo_regnal"
 		# AKA: St Leo II
 	}
 	683.7.3 = {
@@ -2491,7 +2565,7 @@
 		birth = yes
 	}
 	672.1.27 = {
-		name = "Adeodatus"
+		name = "Adeodatus_regnal"
 		# AKA: Adeodatus II
 	}
 	676.6.17 = {
@@ -2511,7 +2585,7 @@
 		birth = yes
 	}
 	657.6.1 = {
-		name = "Vitalianus"
+		name = "Vitalianus_regnal"
 		# AKA: St Vitalian
 	}
 	672.1.27 = {
@@ -2531,7 +2605,7 @@
 		birth = yes
 	}
 	653.7.17 = {
-		name = "Eugenius"
+		name = "Eugenius_regnal"
 		# AKA: St Eugene I
 	}
 	657.6.1 = {
@@ -2551,11 +2625,35 @@
 		birth = yes
 	}
 	649.5.14 = {
-		name = "Martinus"
+		name = "Martinus_regnal"
 		# AKA: St Martin I, or Martin the Confessor
 	}
-	653.7.17 = { death = { death_reason = death_exile killer = 70508 } }
-	# Was arrested 653.7.17 by Emperor Constans II, but actually died in 655.9.16
+	653.7.17 = { # Was arrested 653.7.17 by Emperor Constans II, but actually died in 655.9.16
+		give_nickname = nick_the_confessor
+		death = {
+			death_reason = death_exile killer = 70508
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = root
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:560 #Chersonesus, Rome is too crowded
+				PRESET = yes
+			}
+			religion:christianity_religion = {
+				every_faith = {
+					limit = {
+						is_non_chalcedonianism_christian_faith = no
+						main_rite = {
+							is_rite_enabled = yes
+						}
+						NOT = { has_saint_character = root }
+					}
+					add_saint = { character = root }
+				}
+			}
+		}
+		}
+	}
 }
 
 7885 = {
@@ -2570,7 +2668,7 @@
 		birth = yes
 	}
 	640.8.2 = {
-		name = "Ioannes"
+		name = "Ioannes_regnal"
 		# AKA: John IV
 	}
 	642.10.12 = {
@@ -2590,7 +2688,7 @@
 		birth = yes
 	}
 	638.10.12 = {
-		name = "Severinus"
+		name = "Severinus_regnal"
 		# AKA: Severinus
 	}
 	640.8.2 = {
@@ -2610,7 +2708,7 @@
 		birth = "560.1.1"
 	}
 	625.10.25 = {
-		name = "Honorius"
+		name = "Honorius_regnal"
 	# AKA: Petronius
 	}
 	638.10.12 = {
@@ -2630,7 +2728,7 @@
 		birth = "560.1.1"
 	}
 	618.11.8 = {
-		name = "Bonifatius"
+		name = "Bonifatius_regnal"
 	# AKA: Petronius
 	}
 	625.10.25 = {
@@ -2650,7 +2748,7 @@
 		birth = "550.1.1"
 	}
 	615.5.25 = {
-		name = "Adeodatus"
+		name = "Adeodatus_regnal"
 	# AKA: Deodatus
 	}
 	618.11.8 = {
@@ -2659,7 +2757,7 @@
 }
 
 7890 = {
-	name = "Johannes"
+	name = "Ioannes"
 	religion = "nicene"
 	culture = "roman"
 	trait = diligent
@@ -2670,7 +2768,7 @@
 		birth = "550.1.1"
 	}
 	607.11.12 = {
-		name = "Bonifatius"
+		name = "Bonifatius_regnal"
 	# AKA: Johannes
 	}
 	615.5.25 = {
@@ -2690,7 +2788,7 @@
 		birth = "530.1.1"
 	}
 	604.3.15 = {
-		name = "Sabinianus"
+		name = "Sabinianus_regnal"
 	# AKA: John
 	}
 	606.2.22 = {
@@ -2700,6 +2798,7 @@
 
 7893 = {
 	name = "Gordanius"
+	dynasty = roman_anicius
 	religion = "nicene"
 	culture = "roman"
 	trait = diligent
@@ -2710,12 +2809,32 @@
 		birth = "540.1.1"
 	}
 	590.1.1 = {
-		name = "Gregorius"
+		name = "Gregorius_regnal"
 		# AKA: Gordanius
 		give_nickname = nick_the_great
 	}
 	604.3.15 = {
 		death = "604.3.15"
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = root
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:2586 #Actually Roma
+				PRESET = yes
+			}
+			religion:christianity_religion = {
+				every_faith = {
+					limit = {
+						is_non_chalcedonianism_christian_faith = no
+						main_rite = {
+							is_rite_enabled = yes
+						}
+						NOT = { has_saint_character = root }
+					}
+					add_saint = { character = root }
+				}
+			}
+		}
 	}
 }
 
@@ -2916,7 +3035,7 @@
 	religion = nicene #"orthodox"
 	culture = "roman"
 	trait = ambitious
-	trait = scholar
+	trait = erudite
 	trait = education_intrigue_3
 	mother = 70528
 	485.1.1 = {
@@ -2974,7 +3093,7 @@
 	name = "Eudoxia"
 	female = yes
 	dynasty = 1022192
-	religion = "catholic"
+	rite = roman_rite
 	culture = "roman"
 	father = 145229
 	438.1.1 = {
@@ -2987,13 +3106,236 @@
 190199 = {
 	name = "Tassia" #Tassia, wife of Ratchis of Italy
 	female = yes
-	religion = "catholic"
+	rite = roman_rite
 	culture = "roman"
 
 	710.1.1 = {
 		birth = yes
 	}
 	760.1.1 = {
+		death = yes
+	}
+}
+
+anicius_1 = {
+	name = "Felix"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = 7769 # Pope Felix III
+	460.1.1 = {
+		birth = yes
+	}
+	510.1.1 = {
+		death = yes
+	}
+}
+
+anicius_2 = {
+	name = "Gordianus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_1
+	480.1.1 = {
+		birth = yes
+	}
+	530.1.1 = {
+		death = yes
+	}
+}
+
+anicius_3 = {
+	name = "Gregorius"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_2
+	500.1.1 = {
+		birth = yes
+	}
+	550.1.1 = {
+		death = yes
+	}
+}
+
+anicius_4 = {
+	name = "Gordianus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_3
+	520.1.1 = {
+		birth = yes
+	}
+	570.1.1 = {
+		death = yes
+	}
+}
+
+anicius_5 = {
+	name = "Sergius"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	230.1.1 = {
+		birth = yes
+	}
+	300.1.1 = {
+		death = yes
+	}
+}
+
+anicius_6 = {
+	name = "Julianus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_5
+	255.1.1 = {
+		birth = yes
+	}
+	340.1.1 = {
+		death = yes
+	}
+}
+
+anicius_7 = {
+	name = "Sextus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_6
+	305.1.1 = {
+		birth = yes
+	}
+	390.1.1 = {
+		death = yes
+	}
+}
+
+anicius_8 = {
+	name = "Tertullus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = "roman"
+	father = anicius_7
+	350.1.1 = {
+		birth = yes
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+
+anicius_9 = {
+	name = "Sextus_Claudius_Petronius_Probus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_7
+	330.1.1 = {
+		birth = yes
+	}
+	395.1.1 = {
+		death = yes
+	}
+}
+
+anicius_10 = {
+	name = "Hermogenianus_Olybrius"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_9
+	360.1.1 = {
+		birth = yes
+	}
+	420.1.1 = {
+		death = yes
+	}
+}
+
+anicius_11 = {
+	name = "Olybrius"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_10
+	400.1.1 = {
+		birth = yes
+	}
+	472.1.1 = {
+		death = yes
+	}
+}
+
+anicius_12 = {
+	name = "Olybrius_Tertullus_Leonicus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_11
+	500.1.1 = {
+		birth = yes
+	}
+	560.1.1 = {
+		death = yes
+	}
+}
+
+anicius_13 = {
+	name = "Tertullus_Leonicus_Celphius"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_12
+	530.1.1 = {
+		birth = yes
+	}
+	595.1.1 = {
+		death = yes
+	}
+}
+
+anicius_14 = {
+	name = "Leonicus_Celphius_Leo"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_13
+	570.1.1 = {
+		birth = yes
+	}
+	635.1.1 = {
+		death = yes
+	}
+}
+
+anicius_15 = {
+	name = "Petrus_Leo"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_14
+	610.1.1 = {
+		birth = yes
+	}
+	675.1.1 = {
+		death = yes
+	}
+}
+
+anicius_16 = {
+	name = "Petrus_Leo_Gordianus"
+	dynasty = roman_anicius
+	rite = roman_rite
+	culture = roman
+	father = anicius_15
+	650.1.1 = {
+		birth = yes
+	}
+	715.1.1 = {
 		death = yes
 	}
 }
