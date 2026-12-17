@@ -16,11 +16,13 @@
 	dlc_tradition = {
 		trait = tradition_mpo_iron_cavalry
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 
 	name_list = name_list_turkish
@@ -54,6 +56,7 @@ pecheneg = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_pecheneg
@@ -92,6 +95,7 @@ cuman = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_cuman
@@ -127,6 +131,7 @@ khazar = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_khazar
@@ -160,6 +165,7 @@ bolghar = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	#dlc_tradition = {
@@ -200,6 +206,7 @@ bashkir = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	#dlc_tradition = {
@@ -238,6 +245,7 @@ avar = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	dlc_tradition = {
@@ -303,7 +311,7 @@ kimek = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_herd
 	traditions = {
-		tradition_horse_lords
+		#tradition_horse_lords
 		tradition_hunters
 		tradition_pastoralists
 		tradition_stalwart_defenders
@@ -312,6 +320,7 @@ kimek = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_kimek
@@ -345,6 +354,7 @@ kipchak = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_kipchak
@@ -378,6 +388,7 @@ laktan = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_laktan
@@ -415,6 +426,7 @@ kirghiz = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_kirghiz
@@ -444,6 +456,11 @@ uyghur = {
 		tradition_caravaneers
 		tradition_charitable
 		tradition_xenophilic
+	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_uyghur
@@ -484,6 +501,7 @@ yughur = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_yughur
@@ -517,6 +535,7 @@ uriankhai = {	#these are western "Uriankhai", in this case specifically the Khak
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_uriankhai
@@ -552,6 +571,7 @@ chuvash = {		# Burtas
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 	
 	name_list = name_list_chuvash
@@ -655,6 +675,7 @@ turkmen = {
 	dlc_tradition = {
 		trait = tradition_devoted_horsemanship
 		requires_dlc_flag = khans_of_the_steppe
+		fallback = tradition_horse_lords
 	}
 
 	name_list = name_list_turkish
@@ -686,7 +707,7 @@ kazak = {
 		tradition_quarrelsome
 	}
 
-	name_list = name_list_russian
+	name_list = name_list_turkish
 
 	coa_gfx = { oghuz_coa_gfx turkic_group_coa_gfx steppe_coa_gfx }
 	building_gfx = { steppe_building_gfx }
@@ -695,6 +716,6 @@ kazak = {
 	house_coa_frame = house_frame_14
 
 	ethnicities = {
-		10 = turkic
+		100 = turkic
 	}
 }
