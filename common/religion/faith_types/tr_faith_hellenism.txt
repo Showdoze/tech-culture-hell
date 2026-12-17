@@ -1,7 +1,9 @@
 hellenic_pagan = {
-	religion = hellenism_religion
+	main_rite = hellenic_pagan
+	historical = yes
 
 	faith_details = {
+		religion = hellenism_religion
 		color = { 0.6 0.1 0.1 }
 		icon = hellenic
 		reformed_icon = hellenic_reformed
@@ -41,6 +43,7 @@ hellenic_pagan = {
 		satif
 		phrygia
 		cilicia
+		rome
 	}
 
 	doctrines = {
@@ -57,7 +60,8 @@ hellenic_pagan = {
 		{ name = "holy_order_myrmidons" }
 		{ name = "holy_order_priesthood_of_ares" }
 	}
-
+	# TODO_PAM_DESIGN TIT-72804
+	cultures = { greek roman trojan macedonian }
 	localization = {
 		# High God Name
 		HighGodName = hellenism_high_god_name
