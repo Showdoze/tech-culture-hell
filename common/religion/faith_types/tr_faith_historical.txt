@@ -591,7 +591,7 @@ protestant = {
 		graphical_faith = "catholic_gfx"
 		piety_icon_group = "christian"
 	}
-
+	origin = catholic
 	eminent_holy_sites = {
 		cologne
 		jerusalem
@@ -631,7 +631,7 @@ arianism = {
 		graphical_faith = "catholic_gfx"
 		piety_icon_group = "christian"
 	}
-
+	origin = nicene
 	eminent_holy_sites = {
 		jerusalem
 		constantinople
@@ -806,7 +806,7 @@ satanism = {
 		color = rgb { 255 0 0 }
 		reformed_icon = satanism_reformed
 	}
-
+	origin = catholic
 	eminent_holy_sites = {
 		saint_petersburg #ALEX IS THERE SO ITS EVIL and main
 		jerusalem
@@ -1578,7 +1578,7 @@ assyrian_pagan = {
 		icon = assyrian
 		reformed_icon = assyrian_reformed
 	}
-
+	origin = akkadian_pagan
 	eminent_holy_sites = {
 		assur
 		ninive #assur
@@ -3031,7 +3031,7 @@ philistinian_pagan = {
 		icon = philistinian
 		reformed_icon = philistinian_reformed
 	}
-
+	
 	eminent_holy_sites = {
 		ghazza
 		chania
@@ -3212,7 +3212,7 @@ phoenician_pagan = {
 		icon = phoenician
 		reformed_icon = phoenician_reformed
 	}
-
+	origin = canaanite_pagan
 	eminent_holy_sites = {
 		sufed
 		antioch
@@ -3405,7 +3405,7 @@ punic_pagan = {
 		icon = punic
 		reformed_icon = punic_reformed
 	}
-
+	origin = phoenician_pagan
 	eminent_holy_sites = {
 		carthage_capital
 		carthage
@@ -3589,7 +3589,7 @@ kemetic_pagan = {
 		icon = kemetic
 		reformed_icon = kemetic_reformed
 	}
-
+	origin = kushitism_pagan
 	eminent_holy_sites = {
 		bahnasa #alexandria
 		giza
@@ -3832,7 +3832,7 @@ atenist_pagan = {
 		icon = atenist
 		reformed_icon = atenist_reformed
 	}
-
+	origin = kemetic_pagan
 	eminent_holy_sites = {
 		bahnasa
 		giza
@@ -4080,7 +4080,7 @@ cwcville = {
 		reformed_icon = cwcville_reformed
 		graphical_faith = "catholic_gfx"
 	}
-
+	origin = protestant #till we find out the right one *winkyface*
 	doctrines = {
 		doctrine_spiritual_head # Required since religious_head = d_cwc is defined (or swap to doctrine_temporal_head)
 		special_doctrine_ecumenical_christian

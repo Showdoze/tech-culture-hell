@@ -41,10 +41,14 @@ sephardi = {
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_diasporic
-		tradition_caravaneers
 		tradition_philosopher_culture
 		tradition_maritime_mercantilism
 		tradition_mobile_guards
+	}
+	dlc_tradition = {
+		trait = tradition_fortune_seekers
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_sephardi
@@ -90,7 +94,15 @@ radhanite = {
 	house_coa_mask_scale = { 0.9 0.9 }
 
 	ethnicities = {
-		100 = arab
+		12 = arab
+		40 = levantine_dark_hair
+		16 = levantine_brown_hair
+		5 = levantine_fair_hair
+		2 = levantine_ginger
+		15 = mediterranean_dark_hair
+		7 = mediterranean_brown_hair
+		2 = mediterranean_fair_hair
+		1 = mediterranean_ginger
 	}
 }
 kochinim = {
@@ -142,10 +154,14 @@ bavlim = {
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_diasporic
-		tradition_caravaneers
 		tradition_xenophilic
 		tradition_faith_bound
 		tradition_mobile_guards
+	}
+	dlc_tradition = {
+		trait = tradition_fortune_seekers
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_radhanite
@@ -159,6 +175,51 @@ bavlim = {
 	house_coa_mask_scale = { 0.9 0.9 }
 
 	ethnicities = {
-		100 = arab
+		20 = arab
+		40 = levantine_dark_hair
+		17 = levantine_brown_hair
+		4 = levantine_fair_hair
+		1 = levantine_ginger
+		11 = mediterranean_dark_hair
+		5 = mediterranean_brown_hair
+		1 = mediterranean_fair_hair
+		1 = mediterranean_ginger
+	}
+}
+mustaarabi = {
+	color = { 0.5 0.25 0.55 }
+
+	ethos = ethos_communal
+	heritage = heritage_israelite
+	language = language_arabic
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_diasporic
+		tradition_philosopher_culture
+		tradition_faith_bound
+		tradition_xenophilic
+		tradition_mobile_guards
+	}
+
+	name_list = name_list_mustaarabi
+
+	coa_gfx = { israelite_group_coa_gfx }
+	building_gfx = { mena_building_gfx }
+	clothing_gfx = { mena_clothing_gfx }
+	unit_gfx = { mena_unit_gfx }
+	house_coa_frame = house_frame_23
+	house_coa_mask_offset = { 0.0 0.03 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		20 = arab
+		40 = levantine_dark_hair
+		16 = levantine_brown_hair
+		5 = levantine_fair_hair
+		2 = levantine_ginger
+		10 = mediterranean_dark_hair
+		5 = mediterranean_brown_hair
+		2 = mediterranean_fair_hair
 	}
 }

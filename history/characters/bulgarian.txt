@@ -5,7 +5,7 @@
 	diplomacy = 4
 	intrigue = 4
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_diplomacy_2
 	father = 20486
@@ -24,7 +24,7 @@
 	diplomacy = 5
 	intrigue = 6
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = craven
 	trait = deceitful
@@ -33,6 +33,9 @@
 	father = 722
 	1012.1.1 = {
 		birth = "1012.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1060.1.1 = {
 		death = "1060.1.1"
@@ -47,7 +50,7 @@
 	diplomacy = 7
 	intrigue = 7
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	disallow_random_traits = yes
 	trait = bossy
@@ -72,7 +75,7 @@
 	diplomacy = 8
 	intrigue = 4
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = chaste
 	trait = education_intrigue_1
@@ -91,7 +94,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = brave
@@ -113,7 +116,7 @@
 	diplomacy = 4
 	intrigue = 6
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = honest
 	trait = calm
@@ -131,7 +134,7 @@
 			add_gold = 200
 			if = {
 				limit = {
-					has_dlc_feature = roads_to_power
+					has_playable_adventurer_dlc_trigger = yes
 				}
 				change_government = landless_adventurer_government
 				spawn_army = {
@@ -200,7 +203,7 @@
 	diplomacy = 5
 	intrigue = 8
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = gluttonous
@@ -214,7 +217,6 @@
 		add_pressed_claim = title:c_philippopolis
 		add_pressed_claim = title:c_adrianopolis
 	}
-
 	1207.10.1 = {
 		death = "1207.10.1"
 	}
@@ -227,7 +229,7 @@
 	diplomacy = 8
 	intrigue = 6
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "vlach"
 	trait = cynical
 	trait = education_martial_3
@@ -247,7 +249,7 @@
 	diplomacy = 6
 	intrigue = 6
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = temperate
 	trait = arbitrary
@@ -268,7 +270,7 @@
 	diplomacy = 4
 	intrigue = 4
 	stewardship = 3
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = arbitrary
 	trait = education_stewardship_2
@@ -292,7 +294,7 @@
 	diplomacy = 6
 	intrigue = 6
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 215004
 	mother = 217504
@@ -311,7 +313,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 215004
 	mother = 217504
@@ -331,7 +333,7 @@
 	diplomacy = 4
 	intrigue = 4
 	stewardship = 4
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = lustful
@@ -348,7 +350,7 @@
 31160 = {
 	name = "Ivan" #Ivan II
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 217500
 	1190.1.1 = {
@@ -369,7 +371,7 @@
 	name = "Marija"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = bastard
 	father = 31160
@@ -385,11 +387,10 @@
 	name = "Beloslava"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = bastard
 	father = 31160
-
 	1220.1.1 = {
 		birth = "1220.1.1"
 	}
@@ -402,7 +403,7 @@
 	name = "Elena"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 98026
@@ -418,7 +419,7 @@
 	name = "Tamara"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 98026
@@ -433,7 +434,7 @@
 31165 = {
 	name = "Koloman" #Koloman I
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 98026
@@ -448,7 +449,7 @@
 31166 = {
 	name = "Mihail" #Mihail I
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 125713
@@ -464,7 +465,7 @@
 	name = "Teodora"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 125713
@@ -480,7 +481,7 @@
 	name = "Marija"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31160
 	mother = 125713
@@ -496,7 +497,7 @@
 	name = "Aleksandr"
 	# AKA: Aleksii
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 217500
 	1192.1.1 = {
@@ -510,7 +511,7 @@
 31170 = {
 	name = "Koloman" #Koloman I
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31169
 	1210.1.1 = {
@@ -525,7 +526,7 @@
 	name = "Bilyana"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 217502
 	mother = 31184
@@ -541,7 +542,7 @@
 	name = "Marija"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 217502
 	mother = 31184
@@ -557,7 +558,7 @@
 	name = "Keramarija"
 	female = yes
 	dynasty = 185
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31185
 	mother = 31168
@@ -572,7 +573,7 @@
 31185 = {
 	name = "Micho"
 	dynasty = 7202
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	1215.1.1 = {
 		birth = "1215.1.1"
@@ -588,7 +589,7 @@
 31186 = {
 	name = "Tihomir"
 	dynasty = 7203
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	1200.1.1 = {
 		birth = "1200.1.1"
@@ -601,7 +602,7 @@
 31187 = {
 	name = "Konstandin"
 	dynasty = 7203
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31186
 	1230.1.1 = {
@@ -621,7 +622,7 @@
 31188 = {
 	name = "Mihail"
 	dynasty = 7203
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31187
 	mother = 34419
@@ -637,7 +638,7 @@
 	name = "Marija" #real name unknown
 	female = yes
 	dynasty = 7203
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31187
 	mother = 125744
@@ -655,7 +656,7 @@
 	# AKA: Eirene
 	female = yes
 	dynasty = 40
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31195
 	1316.1.1 = {
@@ -669,7 +670,7 @@
 31192 = {
 	name = "Ivaljo"
 	dynasty = 7204
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = peasant_leader
 	trait = education_martial_3
@@ -691,7 +692,7 @@
 	name = "Todor"
 	# AKA: Theodore Svetoslav
 	dynasty = 40
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 467530
 	1265.1.1 = {
@@ -710,7 +711,7 @@
 	name = "Elena"
 	female = yes
 	dynasty = 40
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 467530
 	1263.1.1 = {
@@ -725,7 +726,7 @@
 31195 = {
 	name = "Georgi"
 	dynasty = 40
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31193
 	1290.1.1 = {
@@ -739,7 +740,7 @@
 31196 = {
 	name = "Ioasaph"
 	dynasty = 7205
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 467540
 	mother = 31189
@@ -754,7 +755,7 @@
 31197 = {
 	name = "Ioannes"
 	dynasty = 7205
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 467540
 	mother = 34288
@@ -769,7 +770,7 @@
 31198 = {
 	name = "Ivan"
 	dynasty = 7205
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	1240.1.2 = {
 		birth = "1240.1.2"
@@ -782,7 +783,7 @@
 31199 = {
 	name = "Radoslav"
 	dynasty = 7205
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31198
 	1265.1.2 = {
@@ -796,7 +797,7 @@
 31200 = {
 	name = "Vojsil"
 	dynasty = 7205
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 31198
 	1266.1.2 = {
@@ -810,7 +811,7 @@
 31201 = {
 	name = "Georgi"
 	dynasty = 40
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	1220.1.1 = {
 		birth = "1220.1.1"
@@ -828,7 +829,7 @@
 	diplomacy = 6
 	intrigue = 7
 	stewardship = 5
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	father = 728
 	982.1.2 = {
@@ -847,7 +848,7 @@
 	diplomacy = 7
 	intrigue = 8
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	father = 720
 	980.1.1 = {
@@ -866,12 +867,15 @@
 	diplomacy = 6
 	intrigue = 7
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = education_stewardship_2
 	father = 730
 	999.1.1 = {
 		birth = "999.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1060.1.1 = {
 		death = "1060.1.1"
@@ -886,7 +890,7 @@
 	diplomacy = 7
 	intrigue = 6
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = craven
 	trait = honest
@@ -899,7 +903,6 @@
 	1275.1.1 = {
 		add_spouse = 465526
 	}
-
 	1303.1.1 = {
 		death = "1303.1.1"
 	}
@@ -913,7 +916,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = zealous
 	trait = generous
@@ -939,7 +942,7 @@
 	diplomacy = 8
 	intrigue = 5
 	stewardship = 4
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = brave
 	trait = education_intrigue_2
@@ -961,7 +964,7 @@
 	diplomacy = 5
 	intrigue = 8
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = arbitrary
 	trait = education_learning_3
@@ -982,7 +985,7 @@
 	diplomacy = 8
 	intrigue = 8
 	stewardship = 4
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = education_intrigue_1
@@ -1003,7 +1006,7 @@
 	diplomacy = 6
 	intrigue = 8
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = brave
@@ -1025,7 +1028,7 @@
 	diplomacy = 7
 	intrigue = 7
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_stewardship_3
 	1280.1.2 = {
@@ -1048,7 +1051,7 @@
 	diplomacy = 7
 	intrigue = 6
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = greedy
@@ -1069,7 +1072,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = generous
 	trait = arrogant
@@ -1091,7 +1094,7 @@
 	diplomacy = 5
 	intrigue = 4
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = lustful
 	trait = lazy
@@ -1111,7 +1114,7 @@
 	diplomacy = 4
 	intrigue = 7
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_martial_2
 	father = 467500
@@ -1132,7 +1135,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = education_stewardship_2
@@ -1154,7 +1157,7 @@
 	diplomacy = 5
 	intrigue = 8
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = calm
 	trait = temperate
@@ -1178,7 +1181,7 @@
 	diplomacy = 8
 	intrigue = 8
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_stewardship_2
 	father = 467500
@@ -1198,7 +1201,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = honest
@@ -1232,7 +1235,7 @@
 	diplomacy = 8
 	intrigue = 7
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = education_intrigue_2
@@ -1253,7 +1256,7 @@
 	diplomacy = 6
 	intrigue = 7
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_martial_2
 	father = 467520
@@ -1273,7 +1276,7 @@
 	diplomacy = 8
 	intrigue = 6
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = temperate
 	trait = education_martial_2
@@ -1294,7 +1297,7 @@
 	diplomacy = 8
 	intrigue = 4
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_martial_2
 	father = 467520
@@ -1314,7 +1317,7 @@
 	diplomacy = 7
 	intrigue = 6
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_intrigue_2
 	father = 31201
@@ -1337,7 +1340,7 @@
 	diplomacy = 5
 	intrigue = 7
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = calm
 	trait = stuttering
@@ -1359,7 +1362,7 @@
 	diplomacy = 4
 	intrigue = 6
 	stewardship = 4
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = wrathful
 	trait = education_diplomacy_3
@@ -1386,7 +1389,7 @@
 	diplomacy = 6
 	intrigue = 4
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = stuttering
 	trait = education_learning_3
@@ -1408,7 +1411,7 @@
 	diplomacy = 4
 	intrigue = 7
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = education_intrigue_1
@@ -1429,7 +1432,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = generous
 	trait = deceitful
@@ -1450,7 +1453,7 @@
 	diplomacy = 5
 	intrigue = 7
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = honest
 	trait = temperate
@@ -1471,7 +1474,7 @@
 	diplomacy = 5
 	intrigue = 8
 	stewardship = 5
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = craven
 	trait = education_diplomacy_3
@@ -1490,7 +1493,7 @@
 	diplomacy = 5
 	intrigue = 7
 	stewardship = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = zealous
 	trait = education_martial_2
@@ -1511,7 +1514,7 @@
 	diplomacy = 4
 	intrigue = 6
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_learning_2
 	father = 31201
@@ -1533,7 +1536,7 @@
 	diplomacy = 8
 	intrigue = 4
 	stewardship = 7
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = content
@@ -1541,6 +1544,9 @@
 	father = 722
 	1008.1.1 = {
 		birth = "1008.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1028.1.1 = {
 		trait = blind
@@ -1558,7 +1564,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = ambitious
 	trait = arrogant
@@ -1579,7 +1585,7 @@
 	diplomacy = 6
 	intrigue = 8
 	stewardship = 10
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	trait = ambitious	#Can't say he didn't aim high in all areas of his life.
 	trait = callous	#Blinded his own son, threatened to blind the others, ruthlessly broke pagan revolts throughout his reign. Rarely mean, but utterly pragmatic.
@@ -1598,7 +1604,7 @@
 		}
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = byzantine_rite	#Baptised by clergy from Constantinople
 		capital = "c_dorostorum"
 		effect = {
 			set_relation_rival = { target = character:70383 reason = rival_historical }	#Vladimir does not take kindly to Christianity.
@@ -1607,6 +1613,9 @@
 	}
 	889 = {
 		trait = devoted	#Abdicated to become a monk.
+	}
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	907.5.2 = {
 		death = "907.5.2"
@@ -1620,7 +1629,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 7
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	trait = calm
 	trait = temperate
@@ -1649,7 +1658,7 @@
 	diplomacy = 5
 	intrigue = 6
 	stewardship = 4
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	trait = brave
 	trait = arrogant
@@ -1670,7 +1679,7 @@
 	diplomacy = 7
 	intrigue = 8
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = greedy
 	trait = bastard
@@ -1693,7 +1702,7 @@
 	intrigue = 4
 	stewardship = 6
 	learning = 6
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = intellect_good_1
 	trait = pensive
@@ -1707,6 +1716,9 @@
 		trait = zealous
 		trait = diligent
 		trait = education_learning_3
+	}
+	893.1.1 = {
+		rite = slavic_rite	#Council of Preslav; Old Church Slavonic liturgy
 	}
 	914.1.1 = {
 		give_nickname = nick_the_great
@@ -1723,7 +1735,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 5
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = wrathful
 	trait = compassionate
@@ -1745,7 +1757,7 @@
 	diplomacy = 7
 	intrigue = 5
 	stewardship = 8
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = deceitful
 	trait = education_intrigue_1
@@ -1765,7 +1777,7 @@
 	diplomacy = 7
 	intrigue = 8
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = celibate
 	trait = gluttonous
@@ -1786,7 +1798,7 @@
 	diplomacy = 4
 	intrigue = 7
 	stewardship = 8
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = chaste
 	trait = hunchbacked
@@ -1808,7 +1820,7 @@
 	diplomacy = 4
 	intrigue = 5
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = zealous
 	trait = education_martial_2
@@ -1830,7 +1842,7 @@
 	intrigue = 4
 	stewardship = 4
 	learning = 3
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = gluttonous
 	trait = deceitful
@@ -1839,6 +1851,9 @@
 	father = 722
 	1010.1.1 = {
 		birth = "1010.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1071.8.26 = {
 		death = "1071.8.26"
@@ -1852,7 +1867,7 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 4
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = education_martial_2
 	father = 724
@@ -1876,7 +1891,7 @@
 	diplomacy = 4
 	intrigue = 6
 	stewardship = 8
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = just
 	trait = education_intrigue_2
@@ -1896,7 +1911,7 @@
 	diplomacy = 5
 	intrigue = 8
 	stewardship = 4
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = wrathful
@@ -1904,6 +1919,9 @@
 	father = 722
 	1013.1.1 = {
 		birth = "1013.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1066.5.19 = {
 		death = "1066.5.19"
@@ -1918,7 +1936,7 @@
 	diplomacy = 8
 	intrigue = 6
 	stewardship = 7
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	trait = diligent
 	trait = education_diplomacy_1
@@ -1938,7 +1956,7 @@
 	diplomacy = 6
 	intrigue = 7
 	stewardship = 8
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = just
 	trait = education_martial_3
@@ -1959,12 +1977,15 @@
 	diplomacy = 5
 	intrigue = 5
 	stewardship = 7
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = education_learning_3
 	father = 722
 	1015.1.1 = {
 		birth = "1015.1.1"
+	}
+	1018.7.1 = {
+		rite = byzantine_rite
 	}
 	1061.1.1 = {
 		death = "1061.1.1"
@@ -1979,7 +2000,7 @@
 	diplomacy = 5
 	intrigue = 4
 	stewardship = 6
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = brave
 	trait = wrathful
@@ -2011,7 +2032,7 @@
 	diplomacy = 6
 	intrigue = 5
 	stewardship = 5
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	trait = cynical
 	trait = arrogant
@@ -2030,7 +2051,7 @@
 	name = "Georgi"
 	dynasty = 25200
 	trait = ambitious
-	religion = "orthodox"
+	rite = slavic_rite
 	culture = "bulgarian"
 	1035.1.1 = {
 		birth = "1035.1.1"
@@ -2044,7 +2065,7 @@
 34584 = {
 	name = "Dobromir"
 	dynasty = 100508
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	1175.1.1 = {
 		birth = "1175.1.1"
@@ -2066,7 +2087,7 @@
 159126 = {
 	name = "Zvinica" #father of Presian I
 	dynasty = 591
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	father = 159124
 	784.1.2 = {
@@ -2080,7 +2101,7 @@
 168067 = {
 	name = "Gavril"
 	dynasty = 8636
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	father = 70382
 	mother = 168075
@@ -2088,7 +2109,7 @@
 		birth = "848.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = byzantine_rite
 		trait = disinherited	#His father preferred his newborn brother, Simeon.
 	}
 	896.1.1 = {
@@ -2100,7 +2121,7 @@
 	name = "Anna"
 	female = yes
 	dynasty = 8636
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	father = 70382
 	mother = 168075
@@ -2108,7 +2129,7 @@
 		birth = "842.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = slavic_rite
 	}
 	899.1.1 = {
 		death = "899.1.1"
@@ -2119,14 +2140,14 @@
 168069 = {
 	name = "Dox"
 	dynasty = 8636
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	father = 70384
 	827.1.1 = {
 		birth = "827.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	877.1.1 = {
 		death = "877.1.1"
@@ -2138,14 +2159,14 @@
 168070 = {
 	name = "Gavril"
 	dynasty = 8636
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	father = 70384
 	829.1.1 = {
 		birth = "829.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	879.1.1 = {
 		death = "879.1.1"
@@ -2155,7 +2176,7 @@
 168075 = {
 	name = "Marija"
 	female = yes
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	825.1.1 = {
 		birth = "825.1.1"
@@ -2170,13 +2191,13 @@
 168076 = {
 	name = "Praxi"
 	female = yes
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	835.1.1 = {
 		birth = "835.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	885.1.1 = {
 		death = "885.1.1"
@@ -2187,7 +2208,7 @@
 168077 = {
 	name = "Vasilka" #real name unknown
 	female = yes
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	trait = bastard
 	father = 70382
@@ -2196,7 +2217,7 @@
 		birth = "855.1.1"
 	}
 	864.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	899.1.1 = {
 		death = "899.1.1"
@@ -2207,7 +2228,7 @@
 168078 = {
 	name = "Iakov"
 	dynasty = 8636
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	father = 70382
 	mother = 168075
@@ -2223,13 +2244,13 @@
 	name = "Alogobotur"
 	dynasty = 9581
 	trait = education_martial_3
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	850.1.1 = {
 		birth = "850.1.1"
 	}
 	893.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	927.5.27 = {
 		death = "927.5.27"
@@ -2240,13 +2261,13 @@
 	name = "Marmais"
 	dynasty = 9582
 	trait = education_martial_3
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	850.1.1 = {
 		birth = "850.1.1"
 	}
 	893.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	924.1.1 = {
 		death = "924.1.1"
@@ -2259,13 +2280,13 @@
 	#placeholder
 	dynasty = 9583
 	trait = education_martial_2
-	religion = "tengri_pagan"
+	rite = "tengri_pagan"
 	culture = "bulgarian"
 	845.1.1 = {
 		birth = "845.1.1"
 	}
 	893.1.1 = {
-		religion = "orthodox"
+		rite = roman_rite
 	}
 	915.1.1 = {
 		death = "915.1.1"
@@ -2276,7 +2297,7 @@
 	name = "Zalan"
 	dynasty = 9584
 	trait = education_intrigue_3
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
 	845.1.1 = {
 		birth = "845.1.1"
@@ -2287,15 +2308,345 @@
 }
 
 168291 = {
-	name = "Petar"
+	name = "Petar" # kinsman of Boris, envoy to Rome in 866 and 869 and to Constantinople in 870
 	#dynasty = 9585
 	trait = education_diplomacy_3
-	religion = "orthodox"
+	rite = byzantine_rite
 	culture = "bulgarian"
+	825.1.1 = {
+		birth = yes
+	}
 	850.1.1 = {
-		birth = "850.1.1"
+		add_spouse = bulgarian_867_1
 	}
 	889.1.1 = {
 		death = "889.1.1"
+	}
+}
+
+bulgarian_867_1 = {
+	name = "Sofia" # wife of Petar, Cividale Gospel
+	female = yes
+	rite = byzantine_rite
+	culture = "bulgarian"
+	830.1.1 = {
+		birth = yes
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_2 = {
+	name = "Sondoke" # envoy to Rome in 867 and bagatur at Constantinople in 870
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_3
+	mother = bulgarian_867_4
+	trait = education_diplomacy_2
+	825.1.1 = {
+		birth = yes
+	}
+	848.1.1 = {
+		add_spouse = bulgarian_867_5
+	}
+	862.1.1 = {
+		add_spouse = bulgarian_867_18
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_3 = {
+	name = "Ioan" # father of Sondoke
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	795.1.1 = {
+		birth = yes
+	}
+	820.1.1 = {
+		add_spouse = bulgarian_867_4
+	}
+	870.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_4 = {
+	name = "Marija" # mother of Sondoke
+	female = yes
+	rite = byzantine_rite
+	culture = "bulgarian"
+	800.1.1 = {
+		birth = yes
+	}
+	870.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_5 = {
+	name = "Anna" # wife of Sondoke
+	female = yes
+	rite = byzantine_rite
+	culture = "bulgarian"
+	830.1.1 = {
+		birth = yes
+	}
+	860.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_6 = {
+	name = "Mihail" # son of Sondoke
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	849.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_7 = {
+	name = "Kalya" # daughter of Sondoke
+	female = yes
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	852.1.1 = {
+		birth = yes
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_8 = {
+	name = "Marta" # daughter of Sondoke
+	female = yes
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	854.1.1 = {
+		birth = yes
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_9 = {
+	name = "Elena" # daughter of Sondoke
+	female = yes
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	856.1.1 = {
+		birth = yes
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_10 = {
+	name = "Marija" # daughter of Sondoke
+	female = yes
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	858.1.1 = {
+		birth = yes
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_11 = {
+	name = "Ioan" # boil, envoy to Rome in 866
+	dynasty = bulgarian_kubiar
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_diplomacy_2
+	820.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_12 = {
+	name = "Martin" # boil, envoy to Rome in 866
+	dynasty = bulgarian_chakarar
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_diplomacy_1
+	820.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_13 = {
+	name = "Presian" # sampsis, envoy to Constantinople in 870
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_stewardship_2
+	830.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		employer = 70382 #Boris
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_14 = {
+	name = "Aleksii" # sampsis, envoy to Constantinople in 870
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_diplomacy_1
+	830.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		employer = 70382 #Boris
+	}
+	890.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_15 = {
+	name = "Praxi" # Eupraxia, daughter of Boris, Cividale Gospel
+	female = yes
+	dynasty = 8636
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = 70382
+	mother = 168075
+	856.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_16 = {
+	name = "Velegnev" # son of Sondoke
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	851.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_17 = {
+	name = "Bogomila" # daughter of Sondoke
+	female = yes
+	dynasty = bulgarian_ermi
+	rite = byzantine_rite
+	culture = "bulgarian"
+	father = bulgarian_867_2
+	mother = bulgarian_867_5
+	850.1.1 = {
+		birth = yes
+	}
+	910.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_18 = {
+	name = "Sobeslava" # second wife of Sondoke
+	female = yes
+	rite = byzantine_rite
+	culture = "bulgarian"
+	845.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_19 = {
+	name = "Zergobula" # envoy to Constantinople in 869-870
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_diplomacy_2
+	820.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		employer = 70382 #Boris
+	}
+	880.1.1 = {
+		death = yes
+	}
+}
+
+bulgarian_867_20 = {
+	name = "Vestranna" # tabare, envoy to Constantinople in 870
+	rite = byzantine_rite
+	culture = "bulgarian"
+	trait = education_diplomacy_2
+	825.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		employer = 70382 #Boris
+	}
+	885.1.1 = {
+		death = yes
+	}
+}
+
+#Fictional Bulgarian monastic
+klimentine_1 = {
+	name = "Ivan"
+	female = no
+	rite = slavic_rite
+	culture = "bulgarian"
+	trait = education_intrigue_2
+	trait = devoted
+	1013.1.1 = {
+		birth = yes
+	}
+	1054.7.16 = {
+		rite = slavic_rite
+	}
+	1089.1.1 = {
+		death = yes
 	}
 }

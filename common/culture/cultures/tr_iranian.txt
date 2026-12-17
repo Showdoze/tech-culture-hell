@@ -105,6 +105,10 @@ baloch = {
 		trait = tradition_fp3_jirga
 		requires_dlc_flag = legacy_of_persia
 	}
+	dlc_tradition = {
+		trait = tradition_binding_oaths
+		requires_dlc_flag = silk_and_silver
+	}
 
 	name_list = name_list_baloch
 
@@ -171,7 +175,6 @@ tajik = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
-		tradition_caravaneers
 		tradition_futuwaa
 		tradition_city_keepers #FP3 addition
 	}
@@ -185,6 +188,11 @@ tajik = {
 		trait = tradition_fp3_beacon_of_learning
 		requires_dlc_flag = legacy_of_persia
 		fallback = tradition_philosopher_culture
+	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_tajik
@@ -200,6 +208,46 @@ tajik = {
 		40 = arab
 		30 = mediterranean
 		30 = turkic_west
+	}
+}
+parsi = {
+	color = { 0.9 0.6 0.1 }
+	created = 785.1.1
+	parents = { persian }
+
+	history_loc_override = parsi_history_loc
+
+	ethos = ethos_spiritual
+	heritage = heritage_iranian
+	language = language_rajasthani
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_diasporic
+		tradition_ce1_ritual_washing
+		tradition_faith_bound
+		tradition_philosopher_culture
+	}
+
+	dlc_tradition = {
+		trait = tradition_monsoon_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_maritime_mercantilism
+	}
+
+	name_list = name_list_parsi
+
+	coa_gfx = { iranian_group_coa_gfx }
+	building_gfx = { indian_building_gfx }
+	clothing_gfx = { indian_clothing_gfx }
+	unit_gfx = { indian_unit_gfx }
+	house_coa_frame = house_frame_12
+	house_coa_mask_offset = { 0.0 -0.04 }
+	house_coa_mask_scale = { 0.95 0.95 }
+
+	ethnicities = {
+		65 = arab
+		35 = indian
 	}
 }
 
@@ -254,7 +302,6 @@ saka = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
-		tradition_caravaneers
 		#tradition_horse_lords
 		tradition_dryland_dwellers
 		tradition_artisans
@@ -264,6 +311,11 @@ saka = {
 	dlc_tradition = {
 		trait = tradition_fp3_frontier_warriors
 		requires_dlc_flag = legacy_of_persia
+	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_saka
@@ -292,7 +344,6 @@ sogdian = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
-		tradition_caravaneers
 		tradition_religion_blending
 		tradition_parochialism
 	}
@@ -307,12 +358,22 @@ sogdian = {
 		trait = tradition_horse_breeder #FP3 addition
 		requires_dlc_flag = legacy_of_persia
 	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
+	}
+
+	dlc_tradition = {
+		trait = tradition_fortune_seekers
+		requires_dlc_flag = silk_and_silver
+	}
 	
 	name_list = name_list_sogdian
 	
 	coa_gfx = { iranian_group_coa_gfx }
 	building_gfx = { iranian_building_gfx }
-	clothing_gfx = { iranian_clothing_gfx mena_clothing_gfx }
+	clothing_gfx = { sogdian_clothing_gfx iranian_clothing_gfx mena_clothing_gfx }
 	unit_gfx = { iranian_unit_gfx }
 	house_coa_frame = house_frame_12
 	house_coa_mask_offset = { 0.0 -0.04 }
@@ -333,7 +394,6 @@ khwarezmian = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
-		tradition_caravaneers
 		tradition_dryland_dwellers
 		tradition_city_keepers #FP3 - swapped from Isolationism
 		tradition_stalwart_defenders # Added in FP3
@@ -344,6 +404,11 @@ khwarezmian = {
 		trait = tradition_fp3_frontier_warriors
 		requires_dlc_flag = legacy_of_persia
 		fallback = tradition_futuwaa
+	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_khwarezmian
@@ -372,7 +437,6 @@ tocharian = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
-		tradition_caravaneers
 		tradition_xenophilic
 		tradition_philosopher_culture
 		tradition_religious_patronage
@@ -382,6 +446,11 @@ tocharian = {
 	dlc_tradition = {
 		trait = tradition_fp3_frontier_warriors
 		requires_dlc_flag = legacy_of_persia
+	}
+	dlc_tradition = {
+		trait = tradition_silk_road_traders
+		requires_dlc_flag = silk_and_silver
+		fallback = tradition_caravaneers
 	}
 	
 	name_list = name_list_tocharian
@@ -394,7 +463,9 @@ tocharian = {
 	house_coa_mask_offset = { 0.0 -0.04 }
 	house_coa_mask_scale = { 0.95 0.95 }
 	ethnicities = {
-		100 = turkic
+		32 = arab
+		45 = turkic
+		23 = turkic_west
 	}
 }
 
@@ -428,7 +499,9 @@ alan = {
 	house_coa_mask_scale = { 0.95 0.95 }
 	ethnicities = {
 		19 = mediterranean_byzantine
-		33 = mediterranean
+		16 = mediterranean
+		9 = mediterranean_fair_hair
+		8 = mediterranean_ginger
 		48 = turkic_west
 	}
 }
