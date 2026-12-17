@@ -1,24 +1,26 @@
-﻿atheism = {
-	group = "special"
-	
+﻿special_doctrine_atheism = {
+	group = doctrine_theism
+
 	is_available_on_create = {
 		always = no # Goes away when creating a new Faith
 	}
-	
-	special_doctrine_atheism = {
-		parameters = {
-			divorce_approval = yes
-			bastards_low = yes
-			deviancy_accepted = yes
-			adultery_male_accepted = yes
-			adultery_female_accepted = yes
-			kinslaying_any_dynasty_member_crime = yes
-			witchcraft_shunned = yes
-			gender_equal_law = yes
-			combatant_can_be_either_gender = yes
-			consanguinity_cousins_incest = yes
-			no_head_of_faith = yes
-			clergy = no
-		}
+
+	parameters = {
+		divorce_approval = yes
+		bastards_legitimize = yes
+		deviancy_accepted = yes
+		adultery_male_accepted = yes
+		adultery_female_accepted = yes
+		kinslaying_any_dynasty_member_crime = yes
+		witchcraft_shunned = yes
+		gender_equal_law = yes
+		combatant_can_be_either_gender_if_no_roco = yes
+		consanguinity_cousins_marriage = yes
+		consanguinity_cousins_incest = yes
+		allows_cousin_marriage = yes
+		no_head_of_faith = yes
+		lay_clergy = yes
+		theocracy_temple_ownership = yes
+		allowed_holding_type_church_holding = yes
 	}
 }
