@@ -1,0 +1,29 @@
+science_rite = {
+	name = science_rite
+	desc = science_rite_desc
+    icon = dwemer
+	faith = science
+	tenets = {
+		tenet_science
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+	}
+}
+roman_pagan_rite = {
+	faith = roman_pagan
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_sun_stars
+		tenet_roman
+		tenet_legalism
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+	}
+	# TODO_PAM_DESIGN TIT-72804
+	cultures = { roman }
+}
