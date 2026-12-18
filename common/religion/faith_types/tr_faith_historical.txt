@@ -583,6 +583,7 @@ cult_of_tezcatlipoca = { #War and humility
 	}
 }
 protestant = {
+	main_rite = protestant_rite
 	faith_details = {
 		religion = christianity_religion
 		color = { 0.7 0.7 0.8 }
@@ -596,11 +597,9 @@ protestant = {
 		jerusalem
 		kent
 	}
-
 	holy_sites = {
 		london
 	}
-
 	doctrines = {
 		# Special Tolerance
 		special_doctrine_is_christian_faith
@@ -612,13 +611,11 @@ protestant = {
 		doctrine_clerical_marriage_allowed
 		doctrine_clerical_succession_temporal_fixed_appointment
 	}
-
 	tenets = {
 		tenet_asceticism
 		tenet_pentarchy
 		tenet_christan
 	}
-
 	#localization = { }
 }
 arianism = {
@@ -704,6 +701,7 @@ arianism = {
 	}
 }
 satanism = {
+	main_rite = satanism
 	faith_details = {
 		religion = paganism_religion
 		icon = satanism
@@ -1691,19 +1689,18 @@ assyrian_pagan = {
 	}
 }
 brythonic_pagan = {
+	main_rite = brythonic_pagan
 	faith_details = {
 		religion = paganism_religion
 		color = { 0.2 0.54 0.46 }
 		icon = brythonic
 		reformed_icon = brythonic_reformed
 	}
-
 	eminent_holy_sites = {
 		stonehenge
 		gloucestershire
 		cornwall
 	}
-
 	holy_sites = {
 		vannes
 		essex
@@ -1725,7 +1722,6 @@ brythonic_pagan = {
 		anglesey
 		hexham
 	}
-
 	doctrines = {
 		unreformed_faith_doctrine
 		# Main Group
@@ -1752,14 +1748,12 @@ brythonic_pagan = {
 		doctrine_funeral_bewailment
 		doctrine_anointment_permitted
 	}
-
 	tenets = {
 		#doctrine = tenet_polyamory
 		tenet_brythonic
 		tenet_sanctity_of_nature
 		tenet_esotericism
 	}
-
 	reserved_male_names = {
 		Abartach Abcán Abhean Aed Aengus Amergin Aoi Arawn Balor Bodb Derg Brea Buarainech 
 		Cermait Cernunnos Cían Cichol Conand 
@@ -1964,13 +1958,11 @@ gaelic_pagan = {
 		doctrine_funeral_bewailment
 		doctrine_anointment_permitted
 	}
-
 	tenets = {
 		tenet_gaelic
 		tenet_sanctity_of_nature
 		tenet_communal_identity
 	}
-
 	reserved_male_names = {
 		Abartach Abcán Abhean Aed Aengus Amergin Aoi Arawn Balor Bodb Derg Brea Buarainech 
 		Cermait Cernunnos Cían Cichol Conand 
@@ -1980,7 +1972,6 @@ gaelic_pagan = {
 		Midir Nechtan Neit Nuada Ogma Ollamain Rinnal 
 		Rudraige Sengann Sláine Sreng Taliesin Taranis Tethra Tuireann
 	}
-
 	reserved_female_names = {
 		Achall Aibell Áine Airmed Anann Badb Banba Bé Chuille Beag Bébinn Bláthnat Boann 
 		Bodhmall Brigid Caer Ibormeith Ceridwen 
@@ -1989,13 +1980,11 @@ gaelic_pagan = {
 		Flidais Fódla Fuamnach Gaillimh Gráinne Lí Ban Liath Macha Medb Morrígan Mugain Naoise 
 		Ness Niamh Plor Sadhbh Tailtiu Tlachtga Uathac
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_ridiri_aes_sidhe" }
 		{ name = "holy_order_faithful_of_neit" }
 		{ name = "holy_order_an_dagdas_defenders" }
 	}
-
 	localization = {
 		# High God Name
 		HighGodName = gaelic_high_god_name
@@ -3481,7 +3470,6 @@ kemetic_pagan = {
 		giza
 		qus
 	}
-
 	holy_sites = {
 		aksum
 		cairo #sufed
@@ -3502,7 +3490,6 @@ kemetic_pagan = {
 		beipi
 		bida
 	}
-
 	doctrines = {
 		unreformed_faith_doctrine
 		# Main Group
@@ -3526,20 +3513,18 @@ kemetic_pagan = {
 		# Funeral tradition
 		doctrine_funeral_mummification
 		doctrine_anointment_permitted
+		doctrine_mythic_literary
 	}
-
 	tenets = {
 		tenet_ancestor_worship #tenet_legalism
 		tenet_kemetic
-		tenet_alexandrian_catechism #tenet_astrology
+		tenet_astrology
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_shields_of_horus" coat_of_arms = "Horus_coa" }
 		{ name = "holy_order_amuns_blades" }
 		{ name = "holy_order_luxor_guard" }
 	}
-
 	reserved_male_names = {
 		Adjo Aesculapius Afhmose Aha Aken Aker Akhenaton Akhnaten Akhnaton 
 		Akhom Akiiki Akil Ako Amenemhat Anti Anubis Anum Anupu Apedemak 
@@ -3557,7 +3542,6 @@ kemetic_pagan = {
 		Wallis Weneg Wenenu Wepwawet 
 		Zaim Zane
 	}
-
 	reserved_female_names = {
 		Akila Amenet Amentet Ammit Ammut Amunet Anat Anipe Anqet Anta Anuke Anuket Anukit 
 		Astarte Ata Aten 
@@ -3582,7 +3566,6 @@ kemetic_pagan = {
 		Tjenenyet Uajyt Unut Uto Wadj_Wer 
 		Wadjet Wallis Waset Wepset Zaim Zane
 	}
-
 	localization = {
 		# High God Name
 		HighGodName = kemetism_high_god_name
@@ -3724,7 +3707,6 @@ atenist_pagan = {
 		giza
 		qus
 	}
-
 	holy_sites = {
 		aksum
 		cairo #sufed
@@ -3743,7 +3725,6 @@ atenist_pagan = {
 		beipi
 		bida
 	}
-
 	doctrines = {
 		unreformed_faith_doctrine
 		# Main Group
@@ -3768,20 +3749,18 @@ atenist_pagan = {
 		# Funeral tradition
 		doctrine_funeral_mummification
 		doctrine_anointment_permitted
+		doctrine_oral_storytelling
 	}
-
 	tenets = {
 		tenet_unrelenting_faith
 		tenet_atenist
 		tenet_aniconism
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_children_of_akhenaten" }
 		{ name = "holy_order_protectors_of_amarna" }
 		{ name = "holy_order_swords_of_aten" }
 	}
-
 	reserved_male_names = {
 		Adjo Aesculapius Afhmose Aha Aken Aker Akhenaten Akhenaton Akhnaten 
 		Akhnaton Akhom Akiiki Akil Ako Amenemhat 
@@ -3802,7 +3781,6 @@ atenist_pagan = {
 		Wallis Weneg Wenenu Wepwawet 
 		Zaim Zane 
 	}
-
 	reserved_female_names = {
 		Akila Amenet Amentet Ammit Ammut Amunet Anat Anipe Anqet Anta Anuke Anuket Anukit 
 		Astarte Ata Aten 
@@ -3829,7 +3807,6 @@ atenist_pagan = {
 		Wadj_Wer Wadjet Wallis Waset Wepset 
 		Zaim Zane
 	}
-
 	localization = {
 		# High God Name
 		HighGodName = atenist_high_god_name
@@ -3969,30 +3946,26 @@ cwcville = {
 	doctrines = {
 		doctrine_spiritual_head # Required since religious_head = d_cwc is defined (or swap to doctrine_temporal_head)
 		special_doctrine_ecumenical_christian
+		doctrine_oral_storytelling #comic and his own rambalings
 	}
-
 	tenets = {
 		tenet_reincarnation
 		tenet_communion
-		tenet_literalism
+		tenet_cwc #tenet_literalism
 	}
-
 	reserved_male_names = {
 		Sonichu Blachu Blake Magichan Wild Punchy Christopher Chris Metonic
 		Blazebob Bobby Robert Bionic
 	}
-
 	reserved_female_names = {
 		Crystal Rosechu Sylvana Sandy Simonla Bubbles Angelica Vamprosa
 		Zapina Zelina Lolisa Christine Cera Chloe Silvana Patti
 	}
-
 	holy_order_names = {
 		{ name = "ho_guardians_of_cwcville" coat_of_arms = "sonichu_guard" }
 		{ name = "ho_faithful_of_jesuschristsonichu" coat_of_arms = "sonichu_cross" }
 		{ name = "cwcstapo" coat_of_arms = "sonichu_medil" }
 	}
-
 	localization = {
 		HighGodName = christianity_high_god_name
 		HighGodName2 = christianity_high_god_name_2

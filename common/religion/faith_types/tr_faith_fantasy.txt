@@ -1,4 +1,5 @@
 blood_faith = {
+	main_rite = blood_faith
 	faith_details = {
 		religion = fantasy_religion
 		color = { 0.6 0.1 0.1 }
@@ -28,7 +29,6 @@ blood_faith = {
 		black_forest
 		saint_petersburg
 	}
-
 	doctrines = {
 		doctrine_pluralism_righteous
 		doctrine_theocracy_lay_clergy
@@ -52,19 +52,17 @@ blood_faith = {
 		doctrine_clerical_succession_temporal_appointment
 		# Funeral tradition
 		doctrine_funeral_bewailment
+		doctrine_mythic_literary
 	}
-
 	tenets = {
 		tenet_blood_m
 		tenet_cranial_trophies
 		tenet_tr_sacred_shadows
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_warriors_wargod" coat_of_arms = "blood_caleb" }
 		{ name = "holy_order_warriors_nightgod" coat_of_arms = "blood_jack" }
 	}
-
 	reserved_male_names = {
 		god_joker god_judge_holden god_cain god_john_wayne_gacy god_jack_ripper 
 		god_hhholmes god_sweet_tooth god_clarence_boddicker god_micheal_myers 
@@ -82,12 +80,10 @@ blood_faith = {
 		BaselineKiller WalterWhite god_bhaal god_bane god_myrkul god_cyric 
 		god_iblis Judas Bloodmopper 
 	}
-
 	reserved_female_names = {
 		aileen_wuornos BelleGunness JaneToppan RosemaryWest TheZodiacKiller 
 		Barbie BritishBadSeed MaryBell MaBaker 
 	}
-
 	localization = {
 		# High God Name
 		HighGodName = blood_high_god_name
@@ -242,7 +238,6 @@ blood_faith = {
 		GHWNamePlural = ghw_blood_wars
 	}
 }
-
 tribunal_temple = {
 	faith_details = {
 		religion = fantasy_religion
@@ -250,13 +245,11 @@ tribunal_temple = {
 		icon = tribunal_temple
 		piety_icon_group = "islam"
 	}
-
 	eminent_holy_sites = {
 		tyana
 		mount_damavand
 		badd
 	}
-
 	holy_sites = {
 		farz
 		tus_hs
@@ -267,7 +260,6 @@ tribunal_temple = {
 		#hs_vivec
 		#hs_necrom
 	}
-
 	doctrines = {
 		doctrine_gender_equal
 		doctrine_kinslaying_accepted
@@ -278,26 +270,21 @@ tribunal_temple = {
 		doctrine_imperial_anointment
 		doctrine_scriptural
 	}
-
 	tenets = {
 		tenet_ancestor_worship
 		tenet_tribunal #tenet_living_gods
 		tenet_astrology #tenet_communion
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_ordinators" }
 		{ name = "holy_order_dunmer" }
 	}
-
 	reserved_male_names = {
 		Nerevar Veloth Aralor Felms Roris Olms Delyn Llothis
 	}
-
 	reserved_female_names = {
 		Rilms Seryn Meris
 	}
-
 	localization = {
 		#HighGod
 		HighGodName = the_Tribunal
@@ -427,7 +414,6 @@ tribunal_temple = {
 		GHWNamePlural = ghw_crusades
 	}
 }
-
 stoicism = {
 	faith_details = {
 		religion = fantasy_religion
@@ -436,7 +422,6 @@ stoicism = {
 		reformed_icon = stoicism_reformed
 		piety_icon_group = "judaism"
 	}
-
 	doctrines = {
 		# Main Group
 		doctrine_gender_equal
@@ -455,19 +440,16 @@ stoicism = {
 		doctrine_clerical_marriage_allowed
 		doctrine_clerical_succession_temporal_appointment
 	}
-
 	tenets = {
 		tenet_stoicism
 		tenet_sun_worship
 		tenet_literalism
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_protectors_of_daeles" }
 		{ name = "holy_order_kthars_followers" }
 		{ name = "holy_order_warriors_of_huestonia" }
 	}
-
 	localization = {
 		HighGodName = stoicism_high_god_name
 		HighGodName2 = stoicism_high_god_name_2
@@ -3369,6 +3351,7 @@ dragon_cult = {
 	}
 }
 money_cult = {
+	main_rite = money_cult
 	faith_details = {
 		religion = fantasy_religion
 		color = agot_green
@@ -3381,7 +3364,6 @@ money_cult = {
 		london
 		york
 	}
-
 	holy_sites = {
 		dublin
 		winchester
@@ -3389,7 +3371,6 @@ money_cult = {
 		orleans
 		saint_petersburg
 	}
-
 	doctrines = {
 		unreformed_faith_doctrine
 		doctrine_adultery_men_accepted
@@ -3405,22 +3386,18 @@ money_cult = {
 		doctrine_imperial_anointment
 		doctrine_scriptural
 	}
-
 	tenets = {
 		tenet_ritual_cannibalism
 		tenet_pursuit_of_power
 		tenet_money_talks
 	}
-
 	reserved_male_names = {
 		Greedy Greed donald_trump Dollar Gold Silver elon_musk Cents Pennies Nickels Dimes 
 		Pounds Drachmes Ruble 
 	}
-
 	reserved_female_names = {
 		Greedy Greed Dollar Gold Silver Pennies Nickels Dimes Pounds Drachmes Ruble 
 	}
-
 	localization = {
 		# HighGod
 		HighGodName = all_mighty_dollar
@@ -4664,19 +4641,16 @@ lolth_faith = {
 		color = { 224 211 140 }
 		piety_icon_group = "pagan"
 	}
-
 	eminent_holy_sites = {
 		tyana
 		mount_damavand
 		badd
 	}
-
 	holy_sites = {
 		farz
 		tus_hs
 		algeciras
 	}
-
 	doctrines = {
 		# Main Group
 		doctrine_temporal_head
@@ -4708,13 +4682,11 @@ lolth_faith = {
 		doctrine_imperial_anointment
 		doctrine_scriptural
 	}
-
 	tenets = {
 		tenet_lolth
 		tenet_tr_sacred_shadows
 		tenet_human_sacrifice
 	}
-
 	localization = {
 		HighGodName = god_lolth
 		HighGodName2 = god_lolth

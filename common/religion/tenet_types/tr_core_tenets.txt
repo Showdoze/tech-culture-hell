@@ -531,15 +531,50 @@ tenet_sun_stars = {
 	icon = core_tenet_astrology
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
+		divine_the_stars_active
+		sanctify_artifacts_celestial
+		tenet_astrology_albino_omen
+		tenet_astrology_scaly_omen
+		tenet_astrology_auspicious_timing
 		summer_festivals_active
 		trial_by_sun_active
-		divine_the_stars_active
+		sanctify_artifacts_regal
+		sun_disc_gold
 	}
-
+	personal_tenet_parameters = {
+		divine_the_stars_active
+		tenet_astrology_divination_bonus
+		tenet_astrology_mystic_trait
+		tenet_sun_worship_free_hikes
+		tenet_sun_worship_desert_pilgrim
+	}
 	character_modifier = {
 		naval_movement_speed_mult = 0.25
+		min_combat_roll = 2
+		max_combat_roll = -2
+		character_innovation_progress_chance_from_fascination_add = 10
+		desert_attrition_mult = -0.25
+		desert_mountains_attrition_mult = -0.25
+		trade_good_gold_sell_price_mult = 0.0075
+	}
+
+	personal_tenet_modifier = {
+		naval_movement_speed_mult = 0.25
+		trade_category_carpentry_supplies_xp_gain_mult = 0.2
+		trade_good_wood_sell_price_mult = 0.03
+		character_travel_speed_mult = 0.15
+		trade_category_precious_metals_xp_gain_mult = 0.2
+		trade_good_gold_sell_price_mult = 0.015
+	}
+	traits = {
+		virtues = {
+			patient = { weight = 10 scale = 1 }
+			erudite = { weight = 10 scale = 1 }
+		}
+		sins = {
+			impatient = { weight = 10 scale = 1 }
+		}
 	}
 }
 
@@ -1596,6 +1631,21 @@ tenet_islamic = {
 		sins = { gluttonous greedy arbitrary drunkard hygene_bad_2 hygene_bad_1 }
 	}
 
+	character_modifier = {
+	}
+}
+
+tenet_cwc = {
+	icon = core_tenet_christian_syncretism
+	piety_cost = { value = faith_tenet_cost_high }
+	#is_shown = { always = no }
+	parameters = {
+		more_often_zealots
+	}
+	traits = {
+		virtues = { honest compassionate lustful }
+		sins = { sodomite chaste drunkard hashishiyah }
+	}
 	character_modifier = {
 	}
 }
