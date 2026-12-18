@@ -1,7 +1,7 @@
 ﻿walls_of_benin_01 = {
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_walls_of_benin.dds"
+	type_icon = "special_buildings/walls_of_benin.dds"
 	
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -14,6 +14,7 @@
 		defender_holding_advantage = 8
 		development_growth_factor = 0.75
 		development_growth = 0.4
+        civic_tax_mult = 0.2
 		tax_mult = 0.5
 		hostile_raid_time = 0.5
 	}
@@ -23,6 +24,10 @@
 		fort_level = 4
 		travel_danger = -20
 	}
+    market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_copper_sell_price_mult = special_building_need_sell_price
+	}
 	
 	ai_value = {
 		base = 100
@@ -31,27 +36,53 @@
 			factor = 0
 			free_building_slots > 0
 		}
+        ai_special_district_modifier = { LEVEL = 1 }
 	}
 	
-	type = special
+	
 	next_building = walls_of_benin_02
+    trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_copper
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_medium
+			}
+		}
+	}
+
 	flag = travel_point_of_interest_martial
 }
 walls_of_benin_02 = {
 	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_walls_of_benin.dds"
+	type_icon = "special_buildings/walls_of_benin.dds"
 	can_construct_potential = {
 		#building_requirement_tribal = no
 		culture = {
 			has_innovation = innovation_africa_build_1
 		}
 	}
-	cost_gold = 1000	
+	cost_gold = 1000
 	county_modifier = {
 		levy_size = 1
 		defender_holding_advantage = 16
 		development_growth_factor = 2
 		development_growth = 0.8
+        civic_tax_mult = 1
 		tax_mult = 1
 		hostile_raid_time = 1
 	}	
@@ -60,7 +91,11 @@ walls_of_benin_02 = {
 		fort_level = 8
 		travel_danger = -40
 		monthly_income = 1
-	}	
+	}
+    market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_copper_sell_price_mult = special_building_need_sell_price
+	}
 	ai_value = {
 		base = 100
 		culture_likely_to_fortify_modifier = yes
@@ -69,25 +104,48 @@ walls_of_benin_02 = {
 			free_building_slots > 0
 		}
 	}	
-	type = special
 	next_building = walls_of_benin_03
+    trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_copper
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_medium
+			}
+		}
+	}
 	flag = travel_point_of_interest_martial
 }
 walls_of_benin_03 = {
 	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_walls_of_benin.dds"	
+	type_icon = "special_buildings/walls_of_benin.dds"	
 	can_construct_potential = {
 		#building_requirement_tribal = no
 		culture = {
 			has_innovation = innovation_africa_build_1
 		}
 	}	
-	cost_gold = 1000	
+	cost_gold = 1000
 	county_modifier = {
 		levy_size = 2
 		defender_holding_advantage = 32
 		development_growth_factor = 4
 		development_growth = 2
+        civic_tax_mult = 2
 		tax_mult = 2
 		hostile_raid_time = 2
 	}	
@@ -96,7 +154,11 @@ walls_of_benin_03 = {
 		fort_level = 16
 		travel_danger = -60
 		monthly_income = 2
-	}	
+	}
+    market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_copper_sell_price_mult = special_building_need_sell_price
+	}
 	ai_value = {
 		base = 100
 		culture_likely_to_fortify_modifier = yes
@@ -104,42 +166,67 @@ walls_of_benin_03 = {
 			factor = 0
 			free_building_slots > 0
 		}
-	}	
-	type = special
-	#next_building = walls_of_benin_03
+	}
+    trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_copper
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_medium
+			}
+		}
+	}
 	flag = travel_point_of_interest_martial
 }
 theodosian_walls_01 = {
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_theodosian_walls.dds"
+	type_icon = "special_buildings/theodosian_walls.dds"
 	
 	can_construct_potential = {
-		barony = title:b_constantinople
+		barony ?= title:b_constantinople
 		building_requirement_tribal = no
 	}
-
 	cost_gold = 3000
-
 	max_garrison = 1000
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		civic_tax_mult = 0.15
 	}
 	province_modifier = {
-		monthly_income = 10
+		building_slots_for_host_district = 4
+		monthly_civic_tax = 2
 		fort_level = 5
 		garrison_size = 1
 		travel_danger = -20
+        control_baseline_add = 10
+		province_size_baseline_add = special_building_province_size_baseline
 	}
 	county_modifier = {
 		development_growth = 0.4
 		development_growth_factor = 0.2
 		levy_size = 0.3
-		tax_mult = 0.3
+		civic_tax_mult = 0.3
 		hostile_raid_time = 0.5
 	}
-
+    market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_spices_sell_price_mult = special_building_need_sell_price
+	}
 	ai_value = {
 		base = 100
 		culture_likely_to_fortify_modifier = yes
@@ -147,16 +234,41 @@ theodosian_walls_01 = {
 			factor = 0
 			free_building_slots > 0
 		}
+        ai_duchy_new_district_modifier = yes
+	}
+    trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_spices
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity
+			}
+		}
 	}
 	next_building = theodosian_walls_02
-	type = duchy_capital
+	flag = duchy_building
 }
 
 theodosian_walls_02 = {
 	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_theodosian_walls.dds"
+	type_icon = "special_buildings/theodosian_walls.dds"
 	can_construct_potential = {
-		barony = title:b_constantinople
+		barony ?= title:b_constantinople
 		building_requirement_tribal = no
 	}
 	cost = {
@@ -166,7 +278,7 @@ theodosian_walls_02 = {
 	max_garrison = 3000
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.5
+		civic_tax_mult = 0.5
 	}
 	character_modifier = {
 		monthly_dynasty_prestige_mult = 0.1
@@ -179,13 +291,16 @@ theodosian_walls_02 = {
 		short_reign_duration_mult = -0.1
 	}
 	province_modifier = {
+        building_slots_for_host_district = 10
+		monthly_civic_tax = 5
 		fort_level = 30
 		monthly_income = 15
 		garrison_size = 2
-		#cow_metropolis_holding_build_gold_cost = -0.15
 		defender_holding_advantage = 50
 		travel_danger = -69
 		stationed_maa_toughness_mult = 0.05
+        control_baseline_add = 50
+		province_size_baseline_add = special_building_province_size_baseline
 	}
 	county_modifier = {
 		development_growth = 1
@@ -194,8 +309,37 @@ theodosian_walls_02 = {
 		tax_mult = 2
 		hostile_raid_time = 2
 	}
+    market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_spices_sell_price_mult = special_building_need_sell_price
+	}
+	
+	trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_spices
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity
+			}
+		}
+	}
 	ai_value = { base = 0 }
-	type = duchy_capital
+	flag = duchy_building
 }
 
 ##########
@@ -205,7 +349,7 @@ doges_palace_01 = {
 	# Should technically be burnt down/rebuilt, but this is mostly here to make Venice awesome, so...
 	construction_time = very_slow_construction_time
 	effect_desc = feast_cost_discount_max_desc
-	type_icon = "icon_structure_doges_palace.dds"
+	type_icon = "special_buildings/doges_palace.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 	}
@@ -218,9 +362,10 @@ doges_palace_01 = {
 		short_reign_duration_mult = -0.1
 	}
 	county_modifier = {
+        commerce_tax_mult = 0.2
+		maritime_tax_mult = 0.2
 		development_growth_factor = 0.3
 		development_growth = 0.3
-		tax_mult = 1.5
 		hostile_raid_time = 0.5
 	}
 	province_modifier = {
@@ -230,26 +375,88 @@ doges_palace_01 = {
 		monthly_income = 5
 		defender_holding_advantage = 10
 		travel_danger = -20
+        province_size_baseline_add = 40
+	}
+    market_modifier = {
+		trade_good_spices_sell_price_mult = special_building_need_sell_price
+		trade_good_silk_sell_price_mult = special_building_need_sell_price
+		trade_good_glass_sell_price_mult = special_building_need_sell_price
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
 	}
 	ai_value = {
-		base = 100
+		base = 10
 		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+        ai_special_district_modifier = { LEVEL = 1 }
 	}
-	type = special
-	flag = travel_point_of_interest_stewardship
+    trade_good_need = {
+		trade_good = trade_good_spices
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			county_modifier = {
+				popular_opinion_add = special_building_need_popular_opinion
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_silk
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			province_modifier = {
+				monthly_commerce_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_glass
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_medium
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				province_size_baseline_add = 10
+			}
+		}
+	}
 	flag = travel_point_of_interest_economic
 }
 
 hagia_sophia_01 = {
-	asset = {
+    effect_desc = {
+		triggered_desc = {
+			trigger = { has_dlc_feature = legends_of_the_dead }
+			desc = building_funeral_effect_desc
+		}
+	}
+    construction_time = very_slow_construction_time
+
+	type_icon = "special_buildings/hagia_sophia.dds"
+    asset = {
 		type = pdxmesh
 		name = "building_special_hagia_sophia_mesh"
 	}
-	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_hagia_sophia.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 	}
@@ -274,29 +481,87 @@ hagia_sophia_01 = {
 	county_modifier = {
 		development_growth_factor = 0.2
 	}
+    market_modifier = {
+		trade_good_incense_sell_price_mult = special_building_need_sell_price
+		trade_category_precious_metals_sell_price_mult = special_building_need_sell_price
+		trade_good_jewelry_sell_price_mult = special_building_need_sell_price
+		trade_good_books_paper_buy_price_mult = special_building_production_buy_price
+	}
+	province_modifier = {
+		trade_good_books_paper_production_add = special_building_books_output
+		province_size_baseline_add = 50
+	}
+
+	on_complete = {
+		#Regular Mandala Boon
+		mandala_built_piety_duchy_building_t3_effect = yes
+	}
 	ai_value = {
-		base = 100
-		modifier = {
-			# Fill all building slots before going for special buildings
+		base = 10
+		ai_pious_building_preference_modifier = yes
+		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 1 }
 	}
+	
 	next_building = hagia_sophia_02
-	type = special
+	
+
+	trade_good_need = {
+		trade_good = trade_good_incense
+		amount = basic_resource_need
+
+		modifiers = {
+			character_modifier = {
+				monthly_piety = 0.05
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good_category = trade_category_precious_metals
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				monthly_religious_tax = special_building_need_tax
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_jewelry
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			province_modifier = {
+				province_size_baseline_add = 10
+			}
+		}
+	}
+
 	flag = travel_point_of_interest_religious
+	flag = holy_building
+	flag = holy_building_christianity
+	flag = religious_studies_location
 }
 
 ##########
 # The Pyramids
 ##########
 the_pyramids_01 = {
+    construction_time = very_slow_construction_time
+
+	type_icon = "special_buildings/the_pyramids.dds"
 	asset = {
 		type = pdxmesh
 		name = "building_special_pyramids_giza_mesh"
 	}
-	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_the_pyramids.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 	}
@@ -308,27 +573,48 @@ the_pyramids_01 = {
 	county_modifier = {
 		development_growth = 0.2
 	}
+	province_modifier = {
+		trade_good_stone_production_add = 25
+	}
+	market_modifier = {
+		trade_good_stone_buy_price_mult = special_building_production_buy_price
+		trade_good_medicaments_sell_price_mult = special_building_need_sell_price
+	}
+	
 	ai_value = {
-		base = 100
-		modifier = {
-			# Fill all building slots before going for special buildings
+		base = 10
+		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 1 }
 	}
-	next_building = the_pyramids_02
-	type = special
+	
+
+	trade_good_need = {
+		trade_good = trade_good_medicaments
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity
+			}
+		}
+	}
+
 	flag = travel_point_of_interest_wonder
 }
 
 the_pyramids_02 = {
+    construction_time = very_slow_construction_time
+
+	type_icon = "special_buildings/the_pyramids.dds"
 	asset = {
 		type = pdxmesh
 		name = "building_special_pyramids_giza_mesh"
 		soundeffect = { soundeffect = "event:/DLC/FP3/SFX/Ambience/3DMapEmitters/Holdings/fp3_ambience_3D_holdings_imamrezashrine" }
 	}
-	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_the_pyramids.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 		culture = {
@@ -363,22 +649,50 @@ the_pyramids_02 = {
 	}
 	province_modifier = {
 		monthly_income = 2
+        trade_good_stone_production_add = 50
 	}
-	ai_value = { base = 0 }
-	type = special
+	market_modifier = {
+		trade_good_stone_buy_price_mult = special_building_production_buy_price
+		trade_good_medicaments_sell_price_mult = special_building_need_sell_price
+	}
+	
+	ai_value = {
+		base = 10
+		modifier = { # Fill all building slots before going for special buildings
+			factor = 0
+			free_building_slots > 0
+		}
+		ai_special_district_modifier = { LEVEL = 1 }
+	}
+	
+
+	trade_good_need = {
+		trade_good = trade_good_medicaments
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity
+			}
+		}
+	}
+
 	flag = travel_point_of_interest_wonder
 }
+
 
 ##########
 # Stonehenge
 ##########
 stonehenge_01 = {
+    construction_time = very_slow_construction_time
+
+	type_icon = "special_buildings/stonehenge.dds"
 	asset = {
 		type = pdxmesh
 		name = "building_special_stonehenge_mesh"
 	}
-	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_stonehenge.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 	}
@@ -388,27 +702,32 @@ stonehenge_01 = {
 		monthly_learning_lifestyle_xp_gain_mult = 0.15
 		faith_conversion_piety_cost_mult = -0.2
 	}
+    on_complete = {
+		#Regular Mandala Boon
+		mandala_built_piety_duchy_building_t3_effect = yes
+	}
 	ai_value = {
-		base = 100
-		modifier = {
-			# Fill all building slots before going for special buildings
+		base = 10
+		ai_pious_building_preference_modifier = yes
+		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 1 }
 	}
 	next_building = stonehenge_02
-	type = special
 	flag = travel_point_of_interest_religious
 }
 
 stonehenge_02 = {
+    construction_time = very_slow_construction_time
+
+	type_icon = "special_buildings/stonehenge.dds"
 	asset = {
 		type = pdxmesh
 		name = "building_special_stonehenge_mesh"
 		soundeffect = { soundeffect = "event:/DLC/FP3/SFX/Ambience/3DMapEmitters/Holdings/fp3_ambience_3D_holdings_imamrezashrine" }
 	}
-	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_stonehenge.dds"
 	can_construct_potential = {
 		building_requirement_tribal = no
 	}
@@ -434,22 +753,35 @@ stonehenge_02 = {
 		monthly_income = 1
 		travel_danger = -10
 	}
-	ai_value = {
-		base = 0
+	on_complete = {
+		#Regular Mandala Boon
+		mandala_built_piety_duchy_building_t3_effect = yes
 	}
-	type = special
+	
+	ai_value = {
+		base = 10
+		ai_pious_building_preference_modifier = yes
+		modifier = { # Fill all building slots before going for special buildings
+			factor = 0
+			free_building_slots > 0
+		}
+		ai_special_district_modifier = { LEVEL = 1 }
+	}
+	
+
 	flag = travel_point_of_interest_religious
 }
+
 ##########
 # Aurelian Walls
 ##########
 aurelian_walls_01 = {
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_aurelian_walls.dds"
+	type_icon = "special_buildings/aurelian_walls.dds"
 	
 	can_construct_potential = {
-		barony = title:b_roma
+		barony ?= title:b_roma
 		building_requirement_tribal = no
 	}
 	
@@ -459,7 +791,7 @@ aurelian_walls_01 = {
 	
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		civic_tax_mult = 0.15
 	}
 	county_modifier = {
 		development_growth = 0.3
@@ -467,27 +799,59 @@ aurelian_walls_01 = {
 		hostile_raid_time = 0.5
 	}
 	province_modifier = {
+        building_slots_for_host_district = 4
 		fort_level = 3
 		garrison_size = 0.5
 		travel_danger = -20
+        control_baseline_add = 10
 	}
 	next_building = aurelian_walls_02
+	market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_wine_sell_price_mult = special_building_need_sell_price
+	}
+	
 	ai_value = {
-		base = 100
+		base = 11
 		culture_likely_to_fortify_modifier = yes
 		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_duchy_new_district_modifier = yes
 	}
 	
-	type = duchy_capital
+	trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				control_baseline_add = special_building_need_control
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_wine
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth = special_building_need_prosperity
+			}
+		}
+	}
+
+	flag = duchy_building
 }
 aurelian_walls_02 = {
 	construction_time = very_slow_construction_time
-	type_icon = "icon_structure_aurelian_walls.dds"
+	type_icon = "special_buildings/aurelian_walls.dds"
 	can_construct_potential = {
-		barony = title:b_roma
+		barony ?= title:b_roma
 		building_requirement_tribal = no
 		culture = {
 			has_innovation = innovation_roman_concrete
@@ -503,7 +867,7 @@ aurelian_walls_02 = {
 	}
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		civic_tax_mult = 0.15
 	}
 	county_modifier = {
 		development_growth = 0.3
@@ -511,12 +875,52 @@ aurelian_walls_02 = {
 		hostile_raid_time = 0.5
 	}
 	province_modifier = {
+        building_slots_for_host_district = 10
 		fort_level = 6
 		garrison_size = 1
 		travel_danger = -35
+        control_baseline_add = 25
 	}	
-	ai_value = { base = 0 }
-	type = duchy_capital
+	market_modifier = {
+		trade_good_stone_sell_price_mult = special_building_need_sell_price
+		trade_good_wine_sell_price_mult = special_building_need_sell_price
+	}
+	
+	ai_value = {
+		base = 11
+		culture_likely_to_fortify_modifier = yes
+		modifier = { # Fill all building slots before going for special buildings
+			factor = 0
+			free_building_slots > 0
+		}
+		ai_duchy_new_district_modifier = yes
+	}
+	
+	trade_good_need = {
+		trade_good = trade_good_stone
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				control_baseline_add = special_building_need_control
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_wine
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			county_modifier = {
+				prosperity_growth = special_building_need_prosperity
+			}
+		}
+	}
+
+	flag = duchy_building
 }
 ##########
 # The Colosseum
@@ -544,17 +948,21 @@ the_colosseum_01 = {
 	
 	province_modifier = {
 		build_speed = -0.1 # 'Stealing' the metal from the colosseum building itself
+        trade_good_stone_production_add = special_building_stone_output
+	}
+    market_modifier = {
+		trade_good_stone_buy_price_mult = special_building_production_buy_price
 	}
 	
 	ai_value = {
-		base = 100
+		base = 10
 		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 1 }
 	}
 	next_building = the_colosseum_02
-	type = special
 
 	flag = travel_point_of_interest_martial
 }
@@ -592,7 +1000,6 @@ the_colosseum_02 = {
 		travel_danger = -5
 	}	
 	ai_value = { base = 0 }
-	type = special
 	flag = travel_point_of_interest_martial
 }
 #Meroe Pyramids
@@ -628,7 +1035,7 @@ the_colosseum_02 = {
 		monthly_county_control_change_factor = medium_development_growth_gain
 	}
 	ai_value = { base = 0 }
-	type = special
+	
 	flag = travel_point_of_interest_wonder
  }
 #Pharos of Alexandria
@@ -658,7 +1065,7 @@ the_colosseum_02 = {
 	ai_value = {
 		base = 50
 	}
-	type = special
+	
  }
  MA_pharos_alexandria_02 = {
 	type_icon = "MA_pharos_alexandria.dds"
@@ -687,7 +1094,7 @@ the_colosseum_02 = {
 		defender_holding_advantage = normal_building_advantage_tier_3
 	}
 	ai_value = { base = 0 }
-	type = special
+	
  }
 #Akropolis
  MA_akropolis = {
@@ -710,7 +1117,7 @@ the_colosseum_02 = {
 	ai_value = {
 		base = 50
 	}
-	type = special
+	
  }
  MA_akropolis_02 = {
 	type_icon = "MA_parthenon.dds"
@@ -734,7 +1141,7 @@ the_colosseum_02 = {
 	ai_value = {
 		base = 50
 	}
-	type = special
+	
  }
 # 
 MA_rock_cashel = {
@@ -762,7 +1169,7 @@ MA_rock_cashel = {
 	ai_value = {
 		base = 50
 	}
-	type = special
+	
 	flag = travel_point_of_interest_martial
 }
 MA_karnak = {
@@ -791,7 +1198,7 @@ MA_karnak = {
 		development_growth_factor = medium_development_growth_gain
 	}
 	ai_value = { base = 0 }
-	type = special
+	
 	flag = travel_point_of_interest_religious
 }
 #Abu Simbel
@@ -812,7 +1219,7 @@ MA_abu_simbel = {
 		diplomacy_per_prestige_level = 1
 	}
 	ai_value = { base = 0 }
-	type = special
+	
 }
 MA_pompeys_pillar = {
 	type_icon = "MA_pompeys_pillar.dds"
@@ -835,7 +1242,7 @@ MA_pompeys_pillar = {
 		stationed_maa_damage_add = normal_maa_damage_tier_2
 	}
 	ai_value = { base = 0 }
-	type = special
+	
 	flag = travel_point_of_interest_martial
 }
 #Aula Palatina
@@ -859,7 +1266,7 @@ MA_aula_palatina = {
 		monthly_county_control_change_factor = medium_development_growth_gain
 	}
 	ai_value = { base = 0 }
-	type = special
+	
 	flag = travel_point_of_interest_diplomatic
 }
 #Newgrange
@@ -891,7 +1298,7 @@ wonder_newgrange_01 = {
 		tax_mult = 0.25
 		levy_size = 0.15
 	}	
-	type = special
+	
 	ai_value = { base = 0 }
 }
 # The Great Wall of China - 万里长城
@@ -915,7 +1322,7 @@ wonder_newgrange_01 = {
  #	ai_value = {
  #		base = 0
  #	}
- #	type = special
+ #	
  #	flag = travel_point_of_interest_martial # wall
  #}
 #ASSUR
@@ -941,7 +1348,7 @@ wonder_newgrange_01 = {
 			free_building_slots > 0
 		}
 	}	
-	type = special
+	
 	flag = travel_point_of_interest_learning # ancient ruin
  }
  assur_special_02 = {
@@ -995,7 +1402,7 @@ wonder_newgrange_01 = {
 			free_building_slots > 0
 		}
 	}
-	type = special
+	
 	flag = travel_point_of_interest_learning # ancient ruin
  } 
 #
