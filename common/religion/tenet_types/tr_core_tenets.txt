@@ -130,6 +130,7 @@ tenet_science = {
 		sanctify_artifacts_knowledge
 		withering_mind_less_likely
 		tenet_adaptive_study_rite_bonus
+		tenet_monophysitism_theologian_bonus
 	}
 	special_parameters = {
 		piety_from_long_peace = 1
@@ -150,11 +151,11 @@ tenet_science = {
 	}
 	traits = {
 		virtues = {
-			architect = { weight = 10 scale = 1 }
+			architect = { weight = 15 scale = 1 }
 			cynical = { weight = 15 scale = 1 }
-			erudite = { weight = 10 scale = 1 }
-			journaller = { weight = 10 scale = 1 }
-			class_cleric_knowledge= { weight = 10 scale = 1 }
+			erudite = { weight = 15 scale = 1 }
+			journaller = { weight = 15 scale = 1 }
+			class_cleric_knowledge= { weight = 15 scale = 1 }
 			intellect_good_1= { weight = 25 scale = 3 }
 			intellect_good_2= { weight = 25 scale = 3 }
 			intellect_good_3= { weight = 25 scale = 3 }
@@ -163,7 +164,7 @@ tenet_science = {
 			intellect_bad_1 = { weight = 25 scale = 2 }
 			intellect_bad_2 = { weight = 25 scale = 2 }
 			intellect_bad_3 = { weight = 25 scale = 2 }
-			dull = { weight = 15 scale = 1 }
+			dull = { weight = 25 scale = 1 }
 		}
 	}
 
@@ -405,6 +406,8 @@ tenet_imperial_cult = {
 		reduced_vassal_religion_discontent
 		allow_adopt_any_holy_site
 		consolamentum_active
+		sanctify_artifacts_regal
+		sanctify_artifacts_luxurious
 	}
 	personal_tenet_parameters = {
 		tenet_reincarnation_trigger_decision
@@ -482,6 +485,7 @@ tenet_moon_worship = {
 	parameters = {
 		meditation_mechanics_active
 		mystic_birthright_active
+		tenet_monophysitism_theologian_bonus
 	}
 
 	character_modifier = {
@@ -504,9 +508,16 @@ tenet_hammerite = {
 		torturing_prisoners_grants_piety
 		reduced_stress_from_torture
 		clergy_can_fight
+		sanctify_artifacts_weapons
+		pilgrimage_decision_active
+		sanctify_artifacts_humble
+		tenet_monophysitism_theologian_bonus
 	}
 	special_parameters = {
 		fervor_per_holy_site = 1
+	}
+	personal_tenet_parameters = {
+		leasing_to_military_order_give_spiritual_fulfillment_personal
 	}
 	traits = {
 		virtues = {
@@ -573,6 +584,7 @@ tenet_roman = {
 		tenet_ancestor_worship_renown_on_death
 		tenet_ancestor_worship_seek_ancestral_guidance
 		ritual_incense
+		sanctify_artifacts_regal
 	}
 	special_parameters = {
 		increased_dynasty_prestige_birth_mult = 1
@@ -746,7 +758,6 @@ tenet_keeper = {
 	icon = core_tenet_keeper
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
 		piety_from_marrying_lowborn_active
 		holy_wars_forbidden
@@ -762,9 +773,26 @@ tenet_keeper = {
 		better_artifacts
 		less_likely_to_become_infirm
 		better_study_scheme
+		sanctify_artifacts_communal
+		sanctify_artifacts_megalithic
+		sanctify_artifacts_humble
+		sanctify_artifacts_knowledge
+		tenet_monophysitism_theologian_bonus
 	}
 	special_parameters = {
 		piety_from_long_peace = 1
+	}
+	personal_tenet_modifier = {
+		trade_category_luxury_items_xp_gain_mult = 0.2
+		trade_good_jewelry_sell_price_mult = 0.015
+		artifact_decay_reduction_mult = -0.25
+		trait_track_artisan_xp_gain_mult = 0.15
+	}
+	personal_tenet_parameters = {
+		tenet_communal_identity_free_council_sway
+		tenet_communal_identity_sway_piety
+		tenet_communal_identity_language_devotion
+		tenet_communal_identity_language_reward
 	}
 	traits = {
 		virtues = {
@@ -783,7 +811,6 @@ tenet_keeper = {
 			reclusive = { weight = 15 scale = 1 }
 		}
 	}
-
 	character_modifier = {
 		ignore_opinion_of_different_faith
 		learning_per_piety_level = 2
@@ -794,7 +821,6 @@ tenet_mechanist = {
 	icon = core_tenet_mechanist
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
 		piety_from_marrying_lowborn_active
 		torturing_prisoners_grants_piety
@@ -811,7 +837,6 @@ tenet_mechanist = {
 		learning_per_piety_level = 5
 		monthly_piety_from_buildings_mult = 0.24
 	}
-
 	traits = {
 		virtues = { 
 			architect = { weight = 15 scale = 1 }
@@ -898,6 +923,7 @@ tenet_pagan = {
 		cannibalism_legal
 		can_build_megaliths
 		killing_buddhists_is_pious
+		tenet_hesychasm_prayer_of_the_heart
 	}
 	special_parameters = {
 		fervor_per_holy_site = 1
@@ -1145,6 +1171,7 @@ tenet_lolth = {
 		tenet_reincarnation_ancestral_trait_decision
 		killing_bestows_heads
 		tenet_cranial_trophies_spiritual_fulfillment_from_trophies
+		tenet_hyperdulia_fulfillment_per_female_child
 	}
 	traits = {
 		virtues = {
@@ -1372,11 +1399,11 @@ tenet_welsh = {
 	icon = core_tenet_pentarchy
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
 		no_unfaithfulness_penalty_active
+		tenet_adoptionism_legitimize_bastards
+		tenet_adoptionism_legitimize_own_children
 	}
-
 	traits = {
 		virtues = {
 			honest  = { weight = 15 scale = 1 }
@@ -1677,6 +1704,7 @@ tenet_green_cult = {
 		efficient_hunt_cornering
 		allows_bear_sacrifice
 		chance_to_gain_prowess_during_bear_hunts
+		tenet_hesychasm_prayer_of_the_heart
 	}
 	personal_tenet_parameters = {
 		tenet_reincarnation_trigger_decision
