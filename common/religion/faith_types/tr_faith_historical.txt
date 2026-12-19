@@ -3459,7 +3459,7 @@ kemetic_pagan = {
 	main_rite = kemetic_rite
 	holy_order_maa = { horn_warrior }
 	faith_details = {
-		religion = paganism_religion
+		religion = kushitism_religion
 		color = { 0.8 0.8 0.1 }
 		icon = kemetic
 		reformed_icon = kemetic_reformed
@@ -3696,7 +3696,7 @@ atenist_pagan = {
 	main_rite = kemetic_rite
 	holy_order_maa = { horn_warrior }
 	faith_details = {
-		religion = paganism_religion
+		religion = kushitism_religion
 		color = { 0.9 0.8 0.4 }
 		icon = atenist
 		reformed_icon = atenist_reformed
@@ -3934,6 +3934,7 @@ atenist_pagan = {
 	}
 }
 cwcville = {
+	main_rite = cwcville
 	faith_details = {
 		religion = christianity_religion
 	    religious_head = d_cwc
@@ -3945,6 +3946,10 @@ cwcville = {
 	origin = protestant #till we find out the right one *winkyface*
 	doctrines = {
 		doctrine_spiritual_head # Required since religious_head = d_cwc is defined (or swap to doctrine_temporal_head)
+		doctrine_polygamy
+		doctrine_consanguinity_unrestricted
+		doctrine_homosexuality_crime
+		doctrine_witchcraft_accepted
 		special_doctrine_ecumenical_christian
 		doctrine_oral_storytelling #comic and his own rambalings
 	}

@@ -101,15 +101,16 @@ tenet_hellenic = {
 	#is_shown = { always = no }
 
 	parameters = {
-		increased_dynasty_prestige_birth_mult = 1
-		increased_dynasty_prestige_marriage_mult = 1
-		increased_dynasty_prestige_long_reign_mult = 0.5
 		pilgrimage_decision_active
 		divine_the_stars_active
 		piety_from_feasts_active
 		consolamentum_active
 	}
-
+	special_parameters = {
+		increased_dynasty_prestige_birth_mult = 1
+		increased_dynasty_prestige_marriage_mult = 1
+		increased_dynasty_prestige_long_reign_mult = 0.5
+	}
 	character_modifier = {
 		short_reign_duration_mult = -0.5
 		close_relative_opinion = 5
@@ -131,6 +132,7 @@ tenet_science = {
 		better_study_scheme
 		sanctify_artifacts_knowledge
 		withering_mind_less_likely
+		tenet_adaptive_study_rite_bonus
 	}
 	special_parameters = {
 		piety_from_long_peace = 1
@@ -139,6 +141,8 @@ tenet_science = {
 		tenet_pursuit_of_knowledge_monument_expedition
 		tenet_pursuit_of_knowledge_study_scripture_bonus
 		better_study_scheme
+		adaptive_study_rite_cultural_acceptance
+		tenet_adaptive_study_rite_bonus
 	}
 	personal_tenet_modifier = {
 		monthly_lifestyle_xp_gain_mult = 0.1
@@ -166,6 +170,13 @@ tenet_science = {
 		hills_tax_mult = 0.1
 		hills_levy_size = 0.3
 		hills_advantage = 5
+		different_faith_popular_opinion_mult = -0.25
+		different_faith_liege_opinion = 15
+		different_faith_suzerain_opinion = 15
+		opinion_of_different_faith_liege = 15
+		opinion_of_different_faith_suzerain = 15
+		trade_route_length_add = 1
+		trade_competitiveness_add = 2
 	}
 }
 tenet_blood_m = {
@@ -383,6 +394,7 @@ tenet_imperial_cult = {
 		reincarnation_events_active
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
+		allow_adopt_any_holy_site
 		consolamentum_active
 	}
 	personal_tenet_parameters = {
@@ -492,38 +504,72 @@ tenet_roman = {
 	icon = core_tenet_roman
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	traits = {
 		virtues = {
-			family_first loyal follow_thor follow_mars follow_sol follow_jupiter
+			loyal = { weight = 10 scale = 1 }
+			family_first follow_thor follow_mars follow_sol follow_jupiter
 			class_fighter_champion class_fighter_master
 		}
-		sins = { disloyal }
+		sins = { 
+			disloyal = { weight = 10 scale = 1 }
+		}
 	}
-
 	parameters = {
 		conquest_cb_enabled
 		invasion_cb_enabled
 		human_sacrifice_active
+		human_sacrifice_sharing_power_prestige
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
+		allow_adopt_any_holy_site
 		piety_from_feasts_active
 		same_culture_conversion_bonus_active
 		same_faith_promote_culture_bonus_active
 		consolamentum_active
+		pilgrimage_decision_active
+		sanctify_artifacts_ancestral
+		tenet_ancestor_worship_burial_site_popular_opinion
+		tenet_ancestor_worship_renown_on_death
+		tenet_ancestor_worship_seek_ancestral_guidance
+		ritual_incense
+	}
+	special_parameters = {
 		increased_dynasty_prestige_birth_mult = 1
 		increased_dynasty_prestige_marriage_mult = 1
 		increased_dynasty_prestige_long_reign_mult = 0.5
-		pilgrimage_decision_active
 	}
-
 	character_modifier = {
+		ai_war_chance = 0.5
+		ai_war_cooldown = -0.25
+		accolade_glory_gain_mult = 0.1
+		trade_good_iron_sell_price_mult = 0.01
 		short_reign_duration_mult = -0.5
 		dread_baseline_add = 5
 		prowess = 2
 		controlled_province_advantage = 5
 		monthly_piety_gain_per_dread_add = 0.01
 		close_relative_opinion = 5
+		trade_good_incense_sell_price_mult = 0.0075
+	}
+	county_modifier = {
+		trade_category_base_metals_production_mult = 0.1
+	}
+	personal_tenet_parameters = {
+		clergy_can_fight_personal
+		tenet_human_sacrifice_execution_piety_bonus
+		tenet_human_sacrifice_siege_capture_chance
+		tenet_human_sacrifice_courtier_imprisonment_chance
+	}
+	personal_tenet_modifier = {
+		prowess_per_piety_level = 1
+		trade_category_base_metals_xp_gain_mult = 0.25
+		trade_good_iron_sell_price_mult = 0.02
+		maa_damage_mult = 0.05
+		monthly_dynasty_prestige = 0.1
+		stress_loss_mult = 0.15
+		stress_gain_mult = -0.15
+		trade_category_incense_xp_gain_mult = 0.2
+		trade_good_incense_sell_price_mult = 0.015
 	}
 }
 
@@ -591,6 +637,7 @@ tenet_tlaloc = {
 	parameters = {
 		human_sacrifice_active
 		flower_war_cb_active
+		allow_adopt_any_holy_site
 	}
 
 	character_modifier = {
@@ -619,6 +666,7 @@ tenet_tezcatlipoca = {
 		self_mutilation_active
 		consolamentum_active
 		killing_buddhists_is_pious
+		allow_adopt_any_holy_site
 	}
 	personal_tenet_parameters = {
 		killing_bestows_heads
@@ -645,6 +693,7 @@ tenet_keeper = {
 		holy_wars_forbidden
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
+		allow_adopt_any_holy_site
 		clergy_can_fight
 		tenet_esotericism_mystic_education
 		literalist_debate_enabled
@@ -713,6 +762,7 @@ tenet_mage = {
 		holy_wars_forbidden
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
+		allow_adopt_any_holy_site
 		clergy_can_fight
 		tenet_esotericism_mystic_education
 		literalist_debate_enabled
@@ -744,6 +794,7 @@ tenet_pagan = {
 		piety_from_marrying_lowborn_active
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
+		allow_adopt_any_holy_site
 		human_sacrifice_active
 		clergy_can_fight
 		tenet_esotericism_mystic_education
@@ -1295,6 +1346,7 @@ tenet_money_talks = {
 
 	parameters = {
 		clergy_can_fight
+		allow_adopt_any_holy_site
 	}
 
 	character_modifier = {
@@ -1509,17 +1561,16 @@ tenet_tr_divine_marriage = {
 	}
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
-		increased_dynasty_prestige_birth_mult = 1
-		increased_dynasty_prestige_marriage_mult = 1
-		increased_dynasty_prestige_long_reign_mult = 0.5
 		pilgrimage_decision_active
 		divine_marriage_piety_gain_active
 		tenet_divine_marriage_incestuous_liege_faction_reluctance
 	}
 	special_parameters = {
 		divine_marriage_opinion = 10
+		increased_dynasty_prestige_birth_mult = 1
+		increased_dynasty_prestige_marriage_mult = 1
+		increased_dynasty_prestige_long_reign_mult = 0.5
 	}
 	personal_tenet_parameters = {
 		tenet_divine_marriage_spouse_contribution
@@ -1641,6 +1692,7 @@ tenet_cwc = {
 	#is_shown = { always = no }
 	parameters = {
 		more_often_zealots
+		allow_adopt_any_holy_site
 	}
 	traits = {
 		virtues = { honest compassionate lustful }
