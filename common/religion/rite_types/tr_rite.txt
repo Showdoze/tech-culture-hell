@@ -11,7 +11,7 @@ science_rite = {
 		doctrine_alcohol_permitted
 	}
 }
-roman_pagan_rite = {
+roman_pagan = {
 	faith = roman_pagan
 	color = { 0.6 0.1 0.1 }
 	tenets = {
@@ -57,7 +57,7 @@ brythonic_pagan = {
 		unreformed_faith_doctrine
 	}
 }
-protestant_rite = {
+protestant = {
 	name = protestant_rite
 	desc = protestant_desc
 	faith = protestant
@@ -66,7 +66,7 @@ protestant_rite = {
     tenets = {
         tenet_asceticism
 		tenet_pentarchy
-		tenet_christan
+		#tenet_christan
     }
 	doctrines = {
 		doctrine_diet_unrestricted
@@ -75,6 +75,21 @@ protestant_rite = {
 		doctrine_clerical_marriage_disallowed
 		doctrine_adultery_men_shunned
 		doctrine_homosexuality_shunned
+	}
+}
+arianism = {
+	faith = arianism
+	color = { 49.0 35.0 58.0 }
+    tenets = {
+        tenet_communion
+		tenet_pentarchy
+		tenet_legalism
+    }
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		special_doctrine_is_christian_faith
+		special_doctrine_ecumenical_christian
 	}
 }
 cwcville = {
@@ -134,5 +149,598 @@ blood_faith = {
 		doctrine_diet_unrestricted
 		doctrine_alcohol_permitted
 		unreformed_faith_doctrine
+		doctrine_pluralism_righteous
+		doctrine_theocracy_lay_clergy
+		# Marriage
+		doctrine_concubines
+		doctrine_divorce_disallowed
+		doctrine_bastardry_none
+		doctrine_consanguinity_unrestricted
+		# Crimes
+		doctrine_homosexuality_shunned
+		doctrine_adultery_men_accepted
+		doctrine_adultery_women_shunned
+		doctrine_kinslaying_accepted
+		doctrine_deviancy_virtuous
+		doctrine_witchcraft_accepted
+		# Clerical Functions
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		# Funeral tradition
+		doctrine_funeral_bewailment
+		doctrine_mythic_literary
+	}
+}
+dragon_cult = {
+	faith = dragon_cult
+	color = { 0.45 0.63 0.63 }
+	tenets = {
+		tenet_human_sacrifice
+		tenet_tr_divine_marriage
+		tenet_dragon_cult
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_pluralism_fundamentalist
+		doctrine_gender_equal
+		doctrine_polygamy
+		doctrine_divorce_allowed
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_accepted
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		doctrine_consanguinity_unrestricted
+		doctrine_funeral_mummification
+		doctrine_anointment_permitted
+		doctrine_mythic_literary
+	}
+}
+tribunal_temple = {
+	faith = tribunal_temple
+	color = { 0.49 0.26 0.0 }
+	tenets = {
+		tenet_ancestor_worship
+		tenet_tribunal #tenet_living_gods
+		tenet_astrology #tenet_communion
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		doctrine_kinslaying_accepted
+		doctrine_clerical_gender_either
+		doctrine_clerical_succession_spiritual_appointment
+		doctrine_funeral_cremation
+		doctrine_pluralism_fundamentalist
+		doctrine_imperial_anointment
+		doctrine_scriptural
+	}
+}
+stoicism = {
+	faith = stoicism
+	color = hsv { 0.15 1 0.7 }
+	tenets = {
+		tenet_stoicism
+		tenet_sun_worship
+		tenet_literalism
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		# Marriage
+		doctrine_concubines
+		doctrine_divorce_allowed
+		doctrine_bastardry_none
+		# Crimes
+		doctrine_homosexuality_accepted
+		doctrine_adultery_women_accepted
+		doctrine_deviancy_shunned
+		doctrine_witchcraft_accepted
+		# Clerical Functions
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+	}
+}
+dark_souls_faith = {
+	faith = dark_souls_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_ds1
+		tenet_communal_identity
+		tenet_esotericism
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		# Doctrine
+		doctrine_pluralism_fundamentalist
+		doctrine_theocracy_lay_clergy
+		# Marriage
+		doctrine_concubines
+		doctrine_divorce_disallowed
+		#doctrine_bastardry_none
+		doctrine_consanguinity_unrestricted
+		# Crimes
+		doctrine_homosexuality_shunned
+		doctrine_adultery_women_shunned
+		doctrine_kinslaying_accepted
+		doctrine_witchcraft_virtuous
+		# Clerical Functions
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		# Funeral tradition
+		doctrine_funeral_bewailment
+		doctrine_anointment_permitted
+		doctrine_scriptural
+	}
+}
+hyrulean_faith = {
+	faith = hyrulean_faith
+	color = hylian
+	tenets = {
+		tenet_astrology
+		tenet_hyrule
+		tenet_ritual_celebrations
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_kinslaying_extended_family_crime
+		doctrine_deviancy_shunned
+		doctrine_witchcraft_accepted
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		unreformed_faith_doctrine
+		doctrine_anointment_permitted
+	}
+}
+cosmic_faith = {
+	faith = cosmic_faith
+	color = { 1.0 1.0 0.8 }
+	tenets = {
+		tenet_moon_worship
+		tenet_sun_stars
+		tenet_mystical_birthright
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		# doctrine_cultural_identity_heritage
+		doctrine_bastardry_none
+		doctrine_consanguinity_cousins
+		# Funeral tradition
+		doctrine_funeral_stoic
+		unreformed_faith_doctrine
+		doctrine_anointment_permitted
+		doctrine_witchcraft_accepted
+	}
+}
+hammerite_faith = {
+	faith = hammerite_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_hammerite
+		tenet_monasticism
+		tenet_armed_pilgrimages
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_monotheist
+		# Clerical Functions
+		# Funeral tradition
+		doctrine_homosexuality_shunned
+		doctrine_pluralism_fundamentalist
+		doctrine_clerical_succession_temporal_fixed_appointment
+		doctrine_bastardry_all
+		doctrine_anointment_permitted
+		doctrine_scriptural
+	}
+}
+mechanist_faith = {
+	faith = mechanist_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_mechanist
+		tenet_monasticism
+		tenet_armed_pilgrimages
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_monotheist
+		doctrine_spiritual_head
+		doctrine_pluralism_fundamentalist
+		doctrine_gender_equal
+		doctrine_homosexuality_shunned
+		doctrine_clerical_succession_temporal_fixed_appointment
+		doctrine_clerical_gender_either
+		doctrine_imperial_anointment
+		doctrine_scriptural
+	}
+}
+keeper_faith = {
+	faith = keeper_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_keeper
+		tenet_inner_journey
+		tenet_astrology
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_theocracy_lay_clergy
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_gender_equal
+		doctrine_witchcraft_accepted
+		doctrine_clerical_gender_either
+		doctrine_anointment_permitted
+		doctrine_family_rites
+	}
+}
+mage_faith = {
+	faith = mage_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_mage
+		tenet_mystical_birthright
+		tenet_sun_stars
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_theocracy_lay_clergy
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_homosexuality_shunned
+		doctrine_witchcraft_virtuous
+		doctrine_funeral_cremation
+		doctrine_anointment_permitted
+	}
+}
+pagan_faith = {
+	faith = pagan_faith
+	color = { 0.6 0.1 0.1 }
+	tenets = {
+		tenet_pagan
+		tenet_sanctity_of_nature
+		tenet_ancestor_worship
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_bastardry_none
+		doctrine_theocracy_lay_clergy
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_witchcraft_virtuous
+		doctrine_adultery_women_shunned
+		doctrine_gender_equal
+		doctrine_clerical_gender_either
+		doctrine_concubines
+		doctrine_funeral_sky_burial
+		doctrine_anointment_permitted
+	}
+}
+imperial_cult = {
+	faith = imperial_cult
+	color = { 1.0 0.8 0.9 }
+	tenets = {
+		tenet_monasticism
+		tenet_imperial_cult
+		tenet_tr_divine_marriage
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_consanguinity_unrestricted
+		doctrine_imperial_anointment
+		doctrine_scriptural
+	}
+}
+auriel = {
+	faith = auriel
+	color = { 1.0 1.0 0.6 }
+	tenets = {
+		tenet_legalism
+		tenet_auriel #tenet_divine_purity
+		tenet_ancestor_worship
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_gender_equal
+		doctrine_pluralism_fundamentalist
+		doctrine_consanguinity_unrestricted
+		doctrine_bastardry_all
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		# Funeral tradition
+		doctrine_funeral_cremation
+		doctrine_anointment_permitted
+		doctrine_scriptural
+	}
+}
+sixth_house = {
+	faith = sixth_house
+	color = { 0.75 1.0 0.95 }
+	tenets = {
+		tenet_communal_identity
+		tenet_ancestor_worship
+		tenet_sixth_house #tenet_divine_disease
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_gender_equal
+		doctrine_bastardry_all
+		doctrine_temporal_head
+		doctrine_theocracy_lay_clergy
+		doctrine_pluralism_fundamentalist
+		doctrine_witchcraft_accepted
+		doctrine_kinslaying_shunned
+		doctrine_consanguinity_restricted #harsher version of Boethiah's injunction, gotta keep Molag Bal away
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_clerical_gender_either
+		# Funeral tradition
+		doctrine_funeral_cremation
+		doctrine_imperial_anointment
+		doctrine_scriptural
+	}
+}
+old_velothi = {
+	faith = old_velothi
+	color = { 1.0 1.0 0.6 }
+	tenets = {
+		tenet_legalism
+		tenet_auriel #tenet_divine_purity
+		tenet_ancestor_worship
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_spiritual_head
+		doctrine_gender_equal
+		doctrine_pluralism_fundamentalist
+		doctrine_bastardry_all
+		doctrine_kinslaying_accepted
+		doctrine_witchcraft_accepted
+		#doctrine_clerical_gender_female_only
+		doctrine_consanguinity_restricted #harsher version of Boethiah's injunction, gotta keep Molag Bal away
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_clerical_gender_either
+		doctrine_clerical_succession_spiritual_appointment
+		# Funeral tradition
+		doctrine_funeral_cremation
+		doctrine_anointment_permitted
+		doctrine_scriptural
+	}
+}
+green_cult = {
+	faith = green_cult
+	color = { 0.1 0.6 0.1 }
+	tenets = {
+		tenet_green_cult
+		tenet_ritual_cannibalism
+		tenet_adorcism
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_spiritual_head
+		doctrine_gender_equal
+		doctrine_divorce_allowed
+		doctrine_bastardry_none
+		doctrine_consanguinity_cousins
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_accepted
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_adultery_men_crime
+		doctrine_clerical_succession_temporal_appointment
+		#doctrine_funeral_green_pact
+		doctrine_anointment_permitted
+		doctrine_oral_storytelling
+	}
+}
+deep_cult = {
+	faith = deep_cult
+	color = agot_blue
+	tenets = {
+		tenet_mystical_birthright
+		tenet_megaliths
+		tenet_deep_cult
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_adultery_men_accepted
+		doctrine_concubines
+		doctrine_divorce_allowed
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_accepted
+		# Funeral tradition
+		doctrine_funeral_stoic
+		doctrine_anointment_permitted
+		doctrine_oral_storytelling
+	}
+}
+primative_cult = {
+	faith = primative_cult
+	color = agot_brown
+	tenets = {
+		tenet_ritual_cannibalism
+		tenet_natural_primitivism
+		tenet_primative
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_adultery_men_accepted
+		doctrine_concubines
+		doctrine_consanguinity_unrestricted
+		doctrine_divorce_allowed
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		doctrine_kinslaying_accepted
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_accepted
+		# Funeral tradition
+		doctrine_funeral_sky_burial
+		doctrine_oral_storytelling
+	}
+}
+cult_of_lizardmen = {
+	faith = cult_of_lizardmen
+	color = lizardmen
+	tenets = {
+		tenet_lizardmen
+		tenet_tr_divine_marriage
+		tenet_cranial_trophies
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_pluralism_fundamentalist
+		doctrine_theocracy_lay_clergy
+		unreformed_faith_doctrine
+		# Marriage
+		doctrine_monogamy
+		doctrine_divorce_disallowed
+		doctrine_bastardry_none
+		doctrine_consanguinity_unrestricted
+		# Crimes
+		doctrine_homosexuality_accepted
+		doctrine_adultery_women_shunned
+		doctrine_kinslaying_any_dynasty_member_crime
+		doctrine_deviancy_virtuous
+		doctrine_witchcraft_virtuous
+		# Clerical Functions
+		doctrine_clerical_function_recruitment
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_temporal_appointment
+		# Funeral tradition
+		doctrine_funeral_mummification
+		doctrine_anointment_permitted
+		doctrine_mythic_literary
+	}
+}
+fots_seven = {
+	faith = fots_seven
+	color = { 1.0 1.0 0.6 }
+	tenets = {
+		tenet_of_the_seven
+		tenet_communal_identity
+		tenet_adaptive
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_spiritual_head
+		# Marriage Doctrines
+		doctrine_monogamy
+		doctrine_consanguinity_cousins
+		# Criminology Doctrines
+		doctrine_homosexuality_shunned
+		#doctrine_slavery_crime
+		# Clerical Doctrines
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_anointment_permitted
+		doctrine_scriptural
+	}
+}
+cult_of_cross = {
+	faith = cult_of_cross
+	color = { 0.65 0.65 0.37 }
+	tenets = {
+		tenet_communion
+		tenet_monasticism
+		tenet_mystical_birthright
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		special_doctrine_ecumenical_christian
+		doctrine_consanguinity_unrestricted
+		doctrine_imperial_anointment
+		doctrine_monotheist
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_virtuous
+		doctrine_clerical_gender_either
+		doctrine_clerical_marriage_allowed
+	}
+}
+lolth_faith = {
+	faith = lolth_faith
+	color = { 224 211 140 }
+	tenets = {
+		tenet_lolth
+		tenet_tr_sacred_shadows
+		tenet_human_sacrifice
+	}
+	doctrines = {
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		unreformed_faith_doctrine
+		doctrine_temporal_head
+		doctrine_gender_female_dominated
+		doctrine_pluralism_righteous
+		doctrine_theocracy_temporal
+		# Marriage
+		doctrine_concubines
+		doctrine_divorce_approval
+		doctrine_bastardry_legitimization
+		doctrine_consanguinity_unrestricted
+		# Crimes
+		doctrine_homosexuality_accepted
+		doctrine_adultery_men_shunned
+		doctrine_adultery_women_accepted
+		doctrine_kinslaying_accepted
+		doctrine_deviancy_accepted
+		doctrine_witchcraft_accepted
+		# Clerical Functions
+		doctrine_clerical_function_taxation
+		doctrine_clerical_gender_female_only
+		doctrine_clerical_marriage_allowed
+		doctrine_clerical_succession_spiritual_fixed_appointment
+		# Allow pilgrimages
+		doctrine_pilgrimage_encouraged
+		# Funeral tradition
+		doctrine_funeral_stoic
+		# Coronation tradition
+		doctrine_imperial_anointment
+		doctrine_scriptural
 	}
 }

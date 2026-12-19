@@ -583,7 +583,7 @@ cult_of_tezcatlipoca = { #War and humility
 	}
 }
 protestant = {
-	main_rite = protestant_rite
+	main_rite = protestant
 	faith_details = {
 		religion = christianity_religion
 		color = { 0.7 0.7 0.8 }
@@ -602,7 +602,6 @@ protestant = {
 	}
 	doctrines = {
 		# Special Tolerance
-		special_doctrine_is_christian_faith
 		special_doctrine_ecumenical_christian
 		# Marriage
 		doctrine_consanguinity_cousins
@@ -619,6 +618,7 @@ protestant = {
 	#localization = { }
 }
 arianism = {
+	main_rite = arianism
 	faith_details = {
 		religion = christianity_religion
 		color = { 49.0 35.0 58.0 }
@@ -626,38 +626,32 @@ arianism = {
 		graphical_faith = "catholic_gfx"
 		piety_icon_group = "christian"
 	}
-	origin = nicene
+	origin = christian_faith
 	eminent_holy_sites = {
 		jerusalem
 		constantinople
 		rome
 	}
-
 	holy_sites = {
 		alexandria
 		antioch
 		black_forest
 		nicopolis
 	}
-
 	doctrines = {
 		# Special Tolerance
-		special_doctrine_is_christian_faith
 		special_doctrine_ecumenical_christian
 	}
-
 	tenets = {
 		tenet_communion
 		tenet_pentarchy
-		#tenet_christan
+		tenet_legalism
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_brotherhood_of_the_holy_sepulchre" }
 		{ name = "holy_order_knights_of_the_first_patrirchate" }
 		{ name = "holy_order_order_of_the_holy_virgin" }
 	}
-
 	localization = {
 		# FertilityGod
 		FertilityGodName = arian_fertility_god_name
@@ -714,7 +708,6 @@ satanism = {
 		jerusalem
 		constantinople
 	}
-
 	holy_sites = {
 		rome
 		alexandria
@@ -725,7 +718,6 @@ satanism = {
 		bialowieza_forest
 		black_forest
 	}
-
 	doctrines = {
 		#doctrine = special_doctrine_is_christian_faith
 		doctrine_pluralism_pluralistic
@@ -748,25 +740,20 @@ satanism = {
 		doctrine_anointment_permitted
 		doctrine_preservation_resentment
 	}
-
 	tenets = {
 		tenet_satanism
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_satan_1" coat_of_arms = "Baphomet_Pentagram_Goat" } #"order_satan_1" }
 		{ name = "holy_order_satan_2" coat_of_arms = "order_satan_2" }
 		{ name = "holy_order_satan_3" coat_of_arms = "order_satan_3" }
 	}
-
 	reserved_male_names = {
 		Varg Lucious Cain Damien Daemon Azazel
 	}
-
 	reserved_female_names = {
 		Scarlett Violet Pearl Raven Lilith
 	}
-
 	localization = {
 		# HighGod
 		HighGodName = satanism_high_god_name
