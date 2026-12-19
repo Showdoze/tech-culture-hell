@@ -4,7 +4,7 @@ tenet_albino = {
 	#is_shown = { always = no }
 	traits = {
 		virtues = {
-			albino = 3
+			albino = { weight = 25 scale = 3 }
 		}
 	}
 	parameters = {
@@ -36,20 +36,20 @@ tenet_kemetic = {
 	}
 	traits = {
 		virtues = {
-			just = 2
-			lifestyle_physician
-			pure_blooded = 2
-			forgiving
-			temperate
+			just = { weight = 25 scale = 2 }
+			lifestyle_physician = { weight = 10 scale = 1 }
+			pure_blooded = { weight = 25 scale = 2 }
+			forgiving = { weight = 10 scale = 1 }
+			temperate = { weight = 10 scale = 1 }
 			#follow_osiris follow_isis follow_hathor
 			#follow_horus follow_seth follow_anubis follow_bastet follow_amun
 		}
 		sins = {
-			arbitrary = 2
-			greedy
-			deceitful
-			hygene_bad_1
-			hygene_bad_2 = 2
+			arbitrary = { weight = 25 scale = 2 }
+			greedy = { weight = 10 scale = 1 }
+			deceitful = { weight = 10 scale = 1 }
+			hygene_bad_1 = { weight = 25 scale = 2 }
+			hygene_bad_2 = = { weight = 25 scale = 2 }
 		}
 	}
 }
@@ -76,21 +76,18 @@ tenet_atenist = {
 
 	traits = {
 		virtues = {
-			just = 2
-			lifestyle_physician
-			pure_blooded = 2
-			forgiving
-			temperate
+			just = { weight = 25 scale = 2 }
+			lifestyle_physician = { weight = 10 scale = 1 }
+			pure_blooded = { weight = 25 scale = 2 }
+			forgiving = { weight = 10 scale = 1 }
+			temperate = { weight = 10 scale = 1 }
 		}
 		sins = {
-			arbitrary = 2
-			greedy
-			deceitful
-			hygene_bad_1
-			hygene_bad_2 = 2
-			#follow_osiris follow_isis
-			#follow_horus follow_seth follow_anubis follow_bastet follow_amun
-			#follow_hathor
+			arbitrary = { weight = 25 scale = 2 }
+			greedy = { weight = 10 scale = 1 }
+			deceitful = { weight = 10 scale = 1 }
+			hygene_bad_1 = { weight = 25 scale = 2 }
+			hygene_bad_2 = = { weight = 25 scale = 2 }
 		}
 	}
 }
@@ -153,11 +150,20 @@ tenet_science = {
 	}
 	traits = {
 		virtues = {
-			architect cynical scholar journaller class_cleric_knowledge
-			intellect_good_1 intellect_good_2 intellect_good_3
+			architect = { weight = 10 scale = 1 }
+			cynical = { weight = 15 scale = 1 }
+			erudite = { weight = 10 scale = 1 }
+			journaller = { weight = 10 scale = 1 }
+			class_cleric_knowledge= { weight = 10 scale = 1 }
+			intellect_good_1= { weight = 25 scale = 3 }
+			intellect_good_2= { weight = 25 scale = 3 }
+			intellect_good_3= { weight = 25 scale = 3 }
 		}
 		sins = {
-			intellect_bad_1 = 2 intellect_bad_2 = 2 intellect_bad_3 = 2 dull
+			intellect_bad_1 = { weight = 25 scale = 2 }
+			intellect_bad_2 = { weight = 25 scale = 2 }
+			intellect_bad_3 = { weight = 25 scale = 2 }
+			dull = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -210,20 +216,26 @@ tenet_blood_m = {
 
 	traits = {
 		virtues = {
-			torturer sadistic vengeful murderer gallowsbait follow_ripper follow_caleb
+			torturer = { weight = 15 scale = 1 }
+			sadistic = { weight = 15 scale = 1 }
+			vengeful = { weight = 15 scale = 1 }
+			murderer = { weight = 30 scale = 3 }
+			gallowsbait = { weight = 15 scale = 1 }
+			follow_ripper = { weight = 10 scale = 1 }
+			follow_caleb= { weight = 10 scale = 1 }
 			#follow_mage_death ds_covenant_moundmakers
 		}
 		sins = {
-			forgiving compassionate
+			forgiving = { weight = 10 scale = 1 }
+			compassionate= { weight = 10 scale = 1 }
 		}
 	}
 }
 
 tenet_tr_sacred_shadows = {
-	icon = core_tenet_sacred_shadows
+	icon = tenet_sacred_shadows
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	name = {
 		first_valid = {
 			desc = tenet_sacred_shadows_name
@@ -261,13 +273,13 @@ tenet_tr_sacred_shadows = {
 	}
 
 	traits = {
-		virtues = {
-			deceitful
-			vengeful = 1
+		virtues = { 
+			deceitful = { weight = 30 scale = 1 }
+			paranoid = { weight = 10 scale = 1 }
 		}
-		sins = {
-			honest
-			craven = 1
+		sins = { 
+			honest = { weight = 20 scale = 1 }
+			craven = { weight = 10 scale = 1 }
 		}
 	}
 }
@@ -288,14 +300,14 @@ tenet_tribunal = {
 	}
 	traits = {
 		virtues = {
-			brave
-			deceitful = 2
-			arrogant
+			brave = { weight = 15 scale = 1 }
+			deceitful = { weight = 30 scale = 2 }
+			arrogant= { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven
-			lazy
-			forgiving
+			craven= { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
+			forgiving = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -311,14 +323,14 @@ tenet_stoicism = {
 
 	traits = {
 		virtues = {
-			patient
-			rakish
-			diligent
+			patient = { weight = 15 scale = 1 }
+			rakish = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
 		}
 		sins = {
-			impatient
-			irritable
-			arbitrary
+			impatient = { weight = 15 scale = 1 }
+			irritable = { weight = 15 scale = 1 }
+			arbitrary = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -327,25 +339,6 @@ tenet_stoicism = {
 	}
 }
 
-tenet_hist = {
-	icon = core_tenet_hist
-	piety_cost = { value = 690 }
-	#is_shown = { always = no }
-
-	traits = {
-		virtues = {
-			fickle patient content reincarnation class_sorcerer_dragon
-			class_ranger_gloom class_ranger_master class_ranger_hunter
-		}
-		sins = {
-			stubborn vengeful arrogant
-		}
-	}
-
-	parameters = {
-		meditation_mechanics_active
-	}
-}
 tenet_ds1 = {
 	icon = core_tenet_ds1
 	piety_cost = { value = 690 }
@@ -353,11 +346,20 @@ tenet_ds1 = {
 
 	traits = {
 		virtues = {
-			fickle patient content ds_covenant_blue
+			fickle  = { weight = 15 scale = 1 }
+			patient  = { weight = 15 scale = 1 }
+			content  = { weight = 15 scale = 1 }
+			ds_covenant_blue = { weight = 15 scale = 1 }
 		}
 		sins = {
-			stubborn vengeful arrogant hollow class_sorcerer_dragon
-			follow_kereska follow_bahamut follow_tiamat
+			stubborn  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			arrogant  = { weight = 15 scale = 1 }
+			hollow  = { weight = 15 scale = 1 }
+			class_sorcerer_dragon = { weight = 15 scale = 1 }
+			follow_kereska  = { weight = 15 scale = 1 }
+			follow_bahamut  = { weight = 15 scale = 1 }
+			follow_tiamat = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -380,11 +382,18 @@ tenet_imperial_cult = {
 
 	traits = {
 		virtues = {
-			born_in_the_purple august overseer class_paladin_crown class_bard_college_of_valour
-			class_cleric_knowledge class_fighter_master
+			born_in_the_purple  = { weight = 15 scale = 1 }
+			august  = { weight = 15 scale = 1 }
+			overseer  = { weight = 15 scale = 1 }
+			class_paladin_crown  = { weight = 15 scale = 1 }
+			class_bard_college_of_valour = { weight = 15 scale = 1 }
+			class_cleric_knowledge  = { weight = 15 scale = 1 }
+			class_fighter_master = { weight = 15 scale = 1 }
 		}
 		sins = {
-			peasant_born heresiarch disinherited
+			peasant_born  = { weight = 15 scale = 1 }
+			heresiarch  = { weight = 15 scale = 1 }
+			disinherited = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -426,10 +435,16 @@ tenet_hyrule = {
 	}
 	traits = {
 		virtues = {
-			lifestyle_mystic calm temperate brave
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			calm  = { weight = 15 scale = 1 }
+			temperate  = { weight = 15 scale = 1 }
+			brave = { weight = 15 scale = 1 }
 		}
 		sins = {
-			wrathful gluttonous craven arbitrary
+			wrathful  = { weight = 15 scale = 1 }
+			gluttonous  = { weight = 15 scale = 1 }
+			craven  = { weight = 15 scale = 1 }
+			arbitrary = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -445,11 +460,22 @@ tenet_moon_worship = {
 
 	traits = {
 		virtues = {
-			generous gregarious patient lifestyle_mystic follow_selune
-			class_druid_moon class_druid_star follow_eilistraee #ds_covenant_darkmoon
+			generous  = { weight = 15 scale = 1 }
+			gregarious  = { weight = 15 scale = 1 }
+			patient  = { weight = 15 scale = 1 }
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			follow_selune  = { weight = 15 scale = 1 }
+			class_druid_moon  = { weight = 15 scale = 1 }
+			class_druid_star  = { weight = 15 scale = 1 }
+			ollow_eilistraee  = { weight = 15 scale = 1 }
+			#ds_covenant_darkmoon  = { weight = 15 scale = 1 }
 		}
 		sins = {
-			callous shy impatient follow_shar follow_lolth
+			callous  = { weight = 15 scale = 1 }
+			shy  = { weight = 15 scale = 1 }
+			impatient  = { weight = 15 scale = 1 }
+			follow_shar  = { weight = 15 scale = 1 }
+			follow_lolth  = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -484,11 +510,21 @@ tenet_hammerite = {
 	}
 	traits = {
 		virtues = {
-			architect scholar temperate zealous theologian
+			architect  = { weight = 15 scale = 1 }
+			erudite  = { weight = 15 scale = 1 }
+			temperate  = { weight = 15 scale = 1 }
+			zealous  = { weight = 15 scale = 1 }
+			theologian = { weight = 15 scale = 1 }
 		}
 		sins = {
-			lazy cynical lifestyle_mystic drunkard follow_mage_death
-			class_wizard_necromancy class_cleric_death #class_monk_drunk
+			lazy  = { weight = 15 scale = 1 }
+			cynical  = { weight = 15 scale = 1 }
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			drunkard  = { weight = 15 scale = 1 }
+			follow_mage_death  = { weight = 15 scale = 1 }
+			class_wizard_necromancy  = { weight = 15 scale = 1 }
+			class_cleric_death  = { weight = 15 scale = 1 }
+			#class_monk_drunk = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -507,8 +543,13 @@ tenet_roman = {
 	traits = {
 		virtues = {
 			loyal = { weight = 10 scale = 1 }
-			family_first follow_thor follow_mars follow_sol follow_jupiter
-			class_fighter_champion class_fighter_master
+			family_first  = { weight = 15 scale = 1 }
+			follow_thor  = { weight = 15 scale = 1 }
+			follow_mars  = { weight = 15 scale = 1 }
+			follow_sol  = { weight = 15 scale = 1 }
+			follow_jupiter = { weight = 15 scale = 1 }
+			class_fighter_champion  = { weight = 15 scale = 1 }
+			class_fighter_master = { weight = 15 scale = 1 }
 		}
 		sins = { 
 			disloyal = { weight = 10 scale = 1 }
@@ -630,8 +671,16 @@ tenet_tlaloc = {
 	#is_shown = { always = no }
 
 	traits = {
-		virtues = { just temperate callous }
-		sins = { arrogant gluttonous arbitrary }
+		virtues = { 
+			just = { weight = 15 scale = 1 }
+			temperate = { weight = 15 scale = 1 }
+			callous = { weight = 15 scale = 1 }
+		}
+		sins = { 
+			arrogant = { weight = 15 scale = 1 }
+			gluttonous = { weight = 15 scale = 1 }
+			arbitrary = { weight = 15 scale = 1 }
+		}
 	}
 
 	parameters = {
@@ -652,8 +701,18 @@ tenet_tezcatlipoca = {
 	#is_shown = { always = no }
 
 	traits = {
-		virtues = { vengeful = 1 just temperate callous }
-		sins = { craven = 1 arrogant gluttonous arbitrary }
+		virtues = { 
+			vengeful = { weight = 25 scale = 2 }
+			just = { weight = 15 scale = 1 }
+			temperate = { weight = 15 scale = 1 }
+			callous = { weight = 15 scale = 1 }
+		}
+		sins = { 
+			craven = { weight = 25 scale = 2 }
+			arrogant = { weight = 15 scale = 1 }
+			gluttonous = { weight = 15 scale = 1 }
+			arbitrary = { weight = 15 scale = 1 }
+		}
 	}
 
 	parameters = {
@@ -709,9 +768,20 @@ tenet_keeper = {
 	}
 	traits = {
 		virtues = {
-			scholar journaller shy humble confider class_cleric_knowledge class_bard_college_of_lore
+			erudite = { weight = 15 scale = 1 }
+			journaller = { weight = 15 scale = 1 }
+			shy = { weight = 15 scale = 1 }
+			humble = { weight = 15 scale = 1 }
+			confider = { weight = 15 scale = 1 }
+			class_cleric_knowledge = { weight = 15 scale = 1 }
+			class_bard_college_of_lore= { weight = 15 scale = 1 }
 		}
-		sins = { deceitful disloyal sadistic reclusive }
+		sins = { 
+			deceitful = { weight = 15 scale = 1 }
+			disloyal = { weight = 15 scale = 1 }
+			sadistic = { weight = 15 scale = 1 }
+			reclusive = { weight = 15 scale = 1 }
+		}
 	}
 
 	character_modifier = {
@@ -743,11 +813,23 @@ tenet_mechanist = {
 	}
 
 	traits = {
-		virtues = { architect temperate zealous diligent }
+		virtues = { 
+			architect = { weight = 15 scale = 1 }
+			temperate = { weight = 15 scale = 1 }
+			zealous = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
+		}
 		sins = {
-			lazy cynical lifestyle_mystic lifestyle_gardener lifestyle_herbalist
-			follow_mage_death follow_mage_earth ds_covenant_farron
-			#class_wizard_necromancy class_cleric_death
+			lazy  = { weight = 15 scale = 1 }
+			cynical  = { weight = 15 scale = 1 }
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			lifestyle_gardener  = { weight = 15 scale = 1 }
+			lifestyle_herbalist = { weight = 15 scale = 1 }
+			follow_mage_death  = { weight = 15 scale = 1 }
+			follow_mage_earth  = { weight = 15 scale = 1 }
+			ds_covenant_farron = { weight = 15 scale = 1 }
+			#class_wizard_necromancy = { weight = 15 scale = 1 }
+			#class_cleric_death = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -778,10 +860,20 @@ tenet_mage = {
 
 	traits = {
 		virtues = {
-			scholar journaller lifestyle_mystic overseer follow_mage_water
-			follow_mage_fire follow_mage_air follow_mage_earth
+			erudite  = { weight = 15 scale = 1 }
+			journaller  = { weight = 15 scale = 1 }
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			overseer  = { weight = 15 scale = 1 }
+			follow_mage_water = { weight = 15 scale = 1 }
+			follow_mage_fire  = { weight = 15 scale = 1 }
+			follow_mage_air  = { weight = 15 scale = 1 }
+			follow_mage_earth = { weight = 15 scale = 1 }
 		}
-		sins = { lazy content dull }
+		sins = { 
+			lazy  = { weight = 15 scale = 1 }
+			content  = { weight = 15 scale = 1 }
+			dull  = { weight = 15 scale = 1 }
+		}
 	}
 }
 
@@ -824,11 +916,22 @@ tenet_pagan = {
 
 	traits = {
 		virtues = {
-			lifestyle_mystic lifestyle_gardener lifestyle_herbalist inappetetic
-			follow_mage_death ds_covenant_farron follow_mage_earth class_cleric_death
-			#class_rogue_trick
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			lifestyle_gardener  = { weight = 15 scale = 1 }
+			lifestyle_herbalist  = { weight = 15 scale = 1 }
+			inappetetic = { weight = 15 scale = 1 }		
+			ds_covenant_farron  = { weight = 15 scale = 1 }
+			follow_mage_earth  = { weight = 15 scale = 1 }
+			class_rogue_trick  = { weight = 15 scale = 1 }
 		}
-		sins = { architect craven avaricious greedy }
+		sins = { 
+			architect  = { weight = 15 scale = 1 }
+			craven  = { weight = 15 scale = 1 }
+			avaricious  = { weight = 15 scale = 1 }
+			class_cleric_death = { weight = 15 scale = 1 }
+			follow_mage_death  = { weight = 15 scale = 1 }
+			greedy  = { weight = 15 scale = 1 }
+		}
 	}
 }
 
@@ -836,7 +939,6 @@ tenet_satanism = {
 	icon = core_tenet_satanism
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
 	parameters = {
 		clergy_can_fight
 		gruesome_festivals_active
@@ -848,10 +950,22 @@ tenet_satanism = {
 		reduced_stress_from_torture
 		self_mutilation_active
 	}
-
 	traits = {
-		virtues = { lustful gluttonous sadistic vengeful possessed_1 class_warlock_fiend }
-		sins = { chaste temperate forgiving compassionate follow_jesus }
+		virtues = { 
+			lustful = { weight = 10 scale = 1 }
+		    gluttonous = { weight = 10 scale = 1 }
+			sadistic = { weight = 10 scale = 1 }
+			vengeful = { weight = 10 scale = 1 }
+			possessed_1 = { weight = 10 scale = 1 }
+			class_warlock_fiend = { weight = 10 scale = 1 }
+		}
+		sins = { 
+			chaste = { weight = 10 scale = 1 }
+			temperate = { weight = 10 scale = 1 }
+			forgiving = { weight = 10 scale = 1 }
+			compassionate = { weight = 10 scale = 1 }
+			follow_jesus = { weight = 10 scale = 1 }
+		}
 	}
 
 	character_modifier = {
@@ -864,28 +978,6 @@ tenet_satanism = {
 	}
 }
 
-tenet_christan = {
-	icon = core_tenet_christian_syncretism
-	piety_cost = { value = faith_tenet_cost_high }
-	#is_shown = { always = no }
-
-	parameters = {
-		take_vows_active
-		can_use_christian_artefacts
-		hostility_override_special_doctrine_is_christian_faith = 2
-		is_christian_faith_bilateral_loc_override = 2
-		christian_syncretic_actor_opinion_active
-		opinion_of_christian_syncretic_recipient_opinion_active = 30
-	}
-
-	traits = {
-		virtues = { temperate forgiving compassionate chaste }
-		sins = { gluttonous vengeful sadistic lustful follow_thor }
-	}
-
-	character_modifier = {
-	}
-}
 tenet_auriel = {
 	icon = core_tenet_legalism
 	piety_cost = { value = faith_tenet_cost_high }
@@ -904,11 +996,20 @@ tenet_auriel = {
 	}
 	traits = {
 		virtues = {
-			intellect_good_3 physique_good_3 beauty_good_3 honest just
-			diligent
+			intellect_good_3  = { weight = 30 scale = 3 }
+			physique_good_3  = { weight = 30 scale = 3 }
+			beauty_good_3  = { weight = 30 scale = 3 }
+			honest  = { weight = 15 scale = 1 }
+			just = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
 		}
 		sins = {
-			lazy deceitful arbitrary intellect_bad_3 physique_bad_3 beauty_bad_3
+			lazy  = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			intellect_bad_3  = { weight = 30 scale = 3 }
+			physique_bad_3  = { weight = 30 scale = 3 }
+			beauty_bad_3 = { weight = 30 scale = 3 }
 		}
 	}
 }
@@ -931,8 +1032,16 @@ tenet_sixth_house = {
 		tenet_cranial_trophies_spiritual_fulfillment_from_trophies
 	}
 	traits = {
-		virtues = { brave deceitful arrogant }
-		sins = { lazy craven forgiving }
+		virtues = { 
+			brave  = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			arrogant  = { weight = 15 scale = 1 }
+		}
+		sins = { 
+			lazy  = { weight = 15 scale = 1 }
+			craven  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+		}
 	}
 
 	character_modifier = {
@@ -956,8 +1065,16 @@ tenet_old_velothi = {
 		tenet_reincarnation_ancestral_trait_decision
 	}
 	traits = {
-		virtues = { brave deceitful arrogant }
-		sins = { lazy craven forgiving }
+		virtues = { 
+			brave = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			arrogant  = { weight = 15 scale = 1 }
+		}
+		sins = { 
+			lazy  = { weight = 15 scale = 1 }
+			craven  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+		}
 	}
 
 	character_modifier = {
@@ -988,10 +1105,17 @@ tenet_dragon_cult = {
 	}
 	traits = {
 		virtues = {
-			generous diligent class_sorcerer_dragon
-			follow_kereska follow_bahamut follow_tiamat
+			generous  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			class_sorcerer_dragon = { weight = 15 scale = 1 }
+			follow_kereska  = { weight = 15 scale = 1 }
+			follow_bahamut  = { weight = 15 scale = 1 }
+			follow_tiamat = { weight = 15 scale = 1 }
 		}
-		sins = { greedy lazy }
+		sins = { 
+			greedy  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+		}
 	}
 
 	character_modifier = {
@@ -1024,10 +1148,22 @@ tenet_lolth = {
 	}
 	traits = {
 		virtues = {
-			callous sadistic diligent deceitful lustful vengeful follow_lolth
+			callous  = { weight = 15 scale = 1 }
+			sadistic  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			lustful  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			follow_lolth  = { weight = 15 scale = 1 }
 		}
 		sins = {
-			compassionate lazy honest chaste forgiving follow_eilistraee follow_corellon_larethian
+			compassionate  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			honest  = { weight = 15 scale = 1 }
+			chaste  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+			follow_eilistraee  = { weight = 30 scale = 3 }
+			follow_corellon_larethian = { weight = 30 scale = 3 }
 		}
 	}
 }
@@ -1044,10 +1180,14 @@ tenet_sumerian = {
 	}
 	traits = {
 		virtues = {
-			chaste just diligent
+			chaste  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
 		}
 		sins = {
-			lustful arbitrary lazy
+			lustful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 
@@ -1081,10 +1221,14 @@ tenet_akkadian = {
 	}
 	traits = {
 		virtues = {
-			chaste just diligent
+			chaste = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
 		}
 		sins = {
-			lustful arbitrary lazy
+			lustful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1106,10 +1250,14 @@ tenet_babylonian = {
 
 	traits = {
 		virtues = {
-			chaste just diligent
+			chaste  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent = { weight = 15 scale = 1 }
 		}
 		sins = {
-			lustful arbitrary lazy
+			lustful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1133,10 +1281,15 @@ tenet_assyrian = {
 	}
 	traits = {
 		virtues = {
-			chaste just diligent follow_ashur
+			chaste  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			follow_ashur = { weight = 20 scale = 2 }
 		}
 		sins = {
-			lustful arbitrary lazy
+			lustful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1152,10 +1305,16 @@ tenet_brythonic = {
 
 	traits = {
 		virtues = {
-			honest just brave gregarious
+			honest  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			gregarious = { weight = 15 scale = 1 }
 		}
 		sins = {
-			deceitful arbitrary vengeful lazy
+			deceitful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1170,10 +1329,16 @@ tenet_gaelic = {
 
 	traits = {
 		virtues = {
-			honest just brave gregarious
+			honest  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			gregarious = { weight = 15 scale = 1 }
 		}
 		sins = {
-			deceitful arbitrary vengeful lazy
+			deceitful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1189,10 +1354,16 @@ tenet_gaulish = {
 
 	traits = {
 		virtues = {
-			honest just brave gregarious
+			honest  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			gregarious = { weight = 15 scale = 1 }
 		}
 		sins = {
-			deceitful arbitrary vengeful lazy
+			deceitful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1208,10 +1379,16 @@ tenet_welsh = {
 
 	traits = {
 		virtues = {
-			honest just brave gregarious
+			honest  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			gregarious = { weight = 15 scale = 1 }
 		}
 		sins = {
-			deceitful arbitrary vengeful lazy
+			deceitful  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			vengeful  = { weight = 15 scale = 1 }
+			lazy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1233,10 +1410,16 @@ tenet_canaanite = {
 
 	traits = {
 		virtues = {
-			brave just diligent compassionate
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven arbitrary lazy wrathful
+			craven  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			wrathful = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1264,10 +1447,16 @@ tenet_yahwism = {
 
 	traits = {
 		virtues = {
-			brave just diligent compassionate
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven arbitrary lazy wrathful
+			craven  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			wrathful = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1283,10 +1472,16 @@ tenet_philistinian = {
 	}
 	traits = {
 		virtues = {
-			brave just diligent compassionate
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven arbitrary lazy wrathful
+			craven  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			wrathful = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1307,10 +1502,16 @@ tenet_phoenician = {
 
 	traits = {
 		virtues = {
-			brave just diligent compassionate
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven arbitrary lazy wrathful
+			craven  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			wrathful = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1331,10 +1532,16 @@ tenet_punic = {
 
 	traits = {
 		virtues = {
-			brave just diligent compassionate
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven arbitrary lazy wrathful
+			craven  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			wrathful = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1392,11 +1599,19 @@ tenet_primative = {
 
 	traits = {
 		virtues = {
-			berserker athletic lifestyle_herbalist brave lifestyle_hunter
-			class_ranger_master class_ranger_hunter
+			berserker  = { weight = 15 scale = 1 }
+			athletic  = { weight = 15 scale = 1 }
+			lifestyle_herbalist  = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			lifestyle_hunter = { weight = 15 scale = 1 }
+			class_ranger_master  = { weight = 15 scale = 1 }
+			class_ranger_hunter = { weight = 15 scale = 1 }
 		}
 		sins = {
-			albino craven ds_covenant_aldrich birthsign_serpent
+			albino  = { weight = 15 scale = 1 }
+			craven  = { weight = 15 scale = 1 }
+			ds_covenant_aldrich  = { weight = 15 scale = 1 }
+			birthsign_serpent = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1428,11 +1643,19 @@ tenet_deep_cult = {
 
 	traits = {
 		virtues = {
-			brave viking lifestyle_reveler follow_cthulhu
-			follow_posidion follow_umberlee follow_mage_water
+			brave  = { weight = 15 scale = 1 }
+			viking  = { weight = 15 scale = 1 }
+			lifestyle_reveler  = { weight = 15 scale = 1 }
+			follow_cthulhu = { weight = 15 scale = 1 }
+			follow_posidion  = { weight = 15 scale = 1 }
+			follow_umberlee  = { weight = 15 scale = 1 }
+			follow_mage_water = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven deceitful forgiving follow_mage_earth
+			craven  = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+			follow_mage_earth = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1467,11 +1690,21 @@ tenet_green_cult = {
 
 	traits = {
 		virtues = {
-			lifestyle_mystic lifestyle_gardener lifestyle_herbalist
-			follow_mage_earth class_cleric_nature class_druid_land
+			lifestyle_mystic  = { weight = 15 scale = 1 }
+			lifestyle_gardener  = { weight = 15 scale = 1 }
+			lifestyle_herbalist = { weight = 15 scale = 1 }
+			follow_mage_earth  = { weight = 15 scale = 1 }
+			class_cleric_nature  = { weight = 15 scale = 1 }
+			class_druid_land = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven deceitful forgiving follow_mage_water lazy arbitrary gluttonous
+			craven  = { weight = 15 scale = 1 }
+			deceitful  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+			follow_mage_water  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			arbitrary  = { weight = 15 scale = 1 }
+			gluttonous = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1527,10 +1760,18 @@ tenet_lizardmen = {
 
 	traits = {
 		virtues = {
-			lifestyle_mystic brave just diligent scaly viking
+			lifestyle_mystic = { weight = 15 scale = 1 }
+			brave  = { weight = 15 scale = 1 }
+			just  = { weight = 15 scale = 1 }
+			diligent  = { weight = 15 scale = 1 }
+			scaly  = { weight = 15 scale = 1 }
+			viking = { weight = 15 scale = 1 }
 		}
 		sins = {
-			craven forgiving lazy shy
+			craven  = { weight = 15 scale = 1 }
+			forgiving  = { weight = 15 scale = 1 }
+			lazy  = { weight = 15 scale = 1 }
+			shy = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1586,7 +1827,7 @@ tenet_tr_divine_marriage = {
 	}
 
 	traits = {
-		virtues = { pure_blooded = 2 }
+		virtues = { pure_blooded = { weight = 10 scale = 1 } }
 	}
 }
 
@@ -1614,75 +1855,25 @@ tenet_of_the_seven = {
 
 	traits = {
 		virtues = {
-			just compassionate chaste diligent
-			brave patient humble temperate
+			just = { weight = 10 scale = 1 }
+			compassionate = { weight = 10 scale = 1 }
+			chaste = { weight = 10 scale = 1 }
+			diligent = { weight = 10 scale = 1 }
+			brave = { weight = 10 scale = 1 }
+			patient = { weight = 10 scale = 1 }
+			humble = { weight = 10 scale = 1 }
+			temperate= { weight = 10 scale = 1 }
 		}
 		sins = {
-			arbitrary sadistic lazy lustful craven impatient arrogant gluttonous
+			arbitrary = { weight = 10 scale = 1 }
+			sadistic = { weight = 10 scale = 1 }
+			lazy = { weight = 10 scale = 1 }
+			lustful = { weight = 10 scale = 1 }
+			craven = { weight = 10 scale = 1 }
+			impatient = { weight = 10 scale = 1 }
+			arrogant = { weight = 10 scale = 1 }
+			gluttonous= { weight = 10 scale = 1 }
 		}
-	}
-}
-
-tenet_christan_mystical = {
-	icon = core_tenet_christian_syncretism
-	piety_cost = { value = faith_tenet_cost_high }
-	#is_shown = { always = no }
-
-	parameters = {
-		can_use_christian_artefacts
-		hostility_override_special_doctrine_is_christian_faith = 2
-		is_christian_faith_bilateral_loc_override = 2
-		christian_syncretic_actor_opinion_active
-		opinion_of_christian_syncretic_recipient_opinion_active = 30
-		piety_from_marrying_lowborn_active
-		reincarnation_resistance_to_conversion
-		reincarnation_events_active
-		clergy_can_fight
-		pilgrimage_decision_active
-		spirit_possession_active
-		piety_from_feasts_active
-		tenet_esotericism_mystic_education
-		literalist_debate_enabled
-		meditation_mechanics_active
-		hostility_override_special_doctrine_is_jewish_faith = 2
-		can_use_jewish_artefacts
-		jewish_syncretic_actor_opinion_active
-		opinion_of_jewish_syncretic_recipient_opinion_active = 30
-	}
-	special_parameters = {
-		fervor_per_holy_site = 1
-	}
-	personal_tenet_parameters = {
-		tenet_reincarnation_trigger_decision
-		tenet_reincarnation_piety_level_courage
-		tenet_reincarnation_ancestral_trait_decision
-	}
-	traits = {
-		virtues = { lifestyle_mystic temperate forgiving compassionate }
-		sins = { gluttonous vengeful sadistic }
-	}
-
-	character_modifier = {
-	}
-}
-
-tenet_islamic = {
-	icon = core_tenet_christian_syncretism
-	piety_cost = { value = faith_tenet_cost_high }
-	#is_shown = { always = no }
-
-	parameters = {
-		hostility_override_tenet_islamic_syncretism = 2
-		islamic_syncretic_recipient_opinion_active
-		opinion_of_islamic_syncretic_actor_opinion_active = 30
-	}
-
-	traits = {
-		virtues = { temperate generous just hygene_good_2 hygene_good_1 }
-		sins = { gluttonous greedy arbitrary drunkard hygene_bad_2 hygene_bad_1 }
-	}
-
-	character_modifier = {
 	}
 }
 
@@ -1695,8 +1886,17 @@ tenet_cwc = {
 		allow_adopt_any_holy_site
 	}
 	traits = {
-		virtues = { honest compassionate lustful }
-		sins = { sodomite chaste drunkard hashishiyah }
+		virtues = { 
+			honest = { weight = 10 scale = 1 }
+			compassionate = { weight = 10 scale = 1 }
+			lustful = { weight = 25 scale = 1 }
+		}
+		sins = { 
+			sodomite = { weight = 25 scale = 1 }
+			chaste = { weight = 25 scale = 1 }
+			drunkard = { weight = 25 scale = 1 }
+			hashishiyah = { weight = 25 scale = 1 }
+		}
 	}
 	character_modifier = {
 	}
