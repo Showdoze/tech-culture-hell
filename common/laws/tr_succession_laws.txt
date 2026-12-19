@@ -630,7 +630,7 @@ city_succession_law = {
         prestige = 500
     }
     on_pass = {
-        scope:title = { add_realm_law = feudal_elective_succession_law }
+        scope:title = { add_title_law = feudal_elective_succession_law } # used to be add_realm_law, if something goes wrong, blame the clanker
     }
     flag = elective_succession_law
     flag = advanced_succession_law

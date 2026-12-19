@@ -1,8 +1,8 @@
 ﻿
 #Default Feudal Elective
 feudal_elective_succession_law = {
-		law_group_type = title_succession_laws
-	index = 0
+    law_group_type = title_succession_laws
+    index = 0
 
     can_have = {
         OR = {
@@ -15,7 +15,7 @@ feudal_elective_succession_law = {
         NOR = {
             #Cultures have their special flavor.
             has_culture = culture:anglo_saxon
-            has_culture_group = culture_group:north_germanic_group
+            culture = { has_cultural_pillar = heritage_north_germanic }
         }
     }
     can_pass = {
@@ -40,8 +40,8 @@ feudal_elective_succession_law = {
 
 #HRE Succession
 princely_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 1
+    law_group_type = title_succession_laws
+    index = 1
 
     can_have = {
         OR = {
@@ -76,8 +76,8 @@ princely_elective_succession_law = {
 }
 #Witenagemot
 saxon_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 2
+    law_group_type = title_succession_laws
+    index = 2
 
     can_have = {
         OR = {
@@ -110,8 +110,8 @@ saxon_elective_succession_law = {
 }
 #Thing
 scandinavian_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 3
+    law_group_type = title_succession_laws
+    index = 3
 
     can_have = {
         OR = {
@@ -144,8 +144,8 @@ scandinavian_elective_succession_law = {
 }
 #Tanistry
 gaelic_elective_succession_law = {
-	law_group_type = title_succession_laws
-	index = 4
+    law_group_type = title_succession_laws
+    index = 4
 
     can_have = {
         OR = {
@@ -177,8 +177,8 @@ gaelic_elective_succession_law = {
     }
 }
 tribal_elective_succession_law = { #FOR FP3
-	law_group_type = title_succession_laws
-	index = 5
+    law_group_type = title_succession_laws
+    index = 5
 
     can_have = {
         OR = {
@@ -206,28 +206,5 @@ tribal_elective_succession_law = { #FOR FP3
     }
     pass_cost = {
         prestige = change_title_succession_law_prestige_cost
-    }
-}
-
-#Player Heir
-temporal_head_of_faith_succession_law = {
-	law_group_type = title_succession_laws
-	index = 5
-
-    can_title_have = {
-        is_temporal_head_of_faith_trigger = yes
-    }
-    should_show_for_title = {
-        # Never show this in the UI, just apply it through script
-        always = no
-    }
-    can_remove_from_title = {
-        custom_description = {
-            text = succession_laws_must_not_be_temporal
-            is_temporal_head_of_faith_trigger = no
-        }
-    }
-    succession = {
-        order_of_succession = player_heir
     }
 }
