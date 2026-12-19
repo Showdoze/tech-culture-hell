@@ -24,3 +24,49 @@
 		allowed_holding_type_church_holding = yes
 	}
 }
+
+doctrine_diet_raw = {
+	doctrine_group_type = dietary_restrictions
+	index = 66
+	divergence = 5
+
+	icon = "special_doctrine_default"
+
+	piety_cost = {
+		value = faith_doctrine_cost_high
+		if = {
+			limit = { rite_has_doctrine = doctrine_diet_raw }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+		else_if = {
+			limit = { rite_has_doctrine = special_doctrine_meat_forbidden_temples }
+			multiply = faith_changed_doctrine_cost_mult_two_step
+		}
+		else_if = {
+			limit = { rite_has_doctrine = special_doctrine_meat_forbidden_fish }
+			multiply = faith_changed_doctrine_cost_mult_three_step
+		}
+		else_if = {
+			limit = {
+				OR = {
+					rite_has_doctrine = special_doctrine_meat_forbidden
+					rite_has_doctrine = special_doctrine_nothing_of_the_slain
+				}
+			}
+			multiply = faith_changed_doctrine_cost_mult_four_step
+		}
+	}
+
+	parameters = {
+		diet_raw
+		diet_needs_meat
+		meat_permitted
+		leather_permitted
+		cereals_forbidden
+		granary_buildings_forbidden
+	}
+
+	clergy_modifier = {
+		health = -0.05
+	}
+}

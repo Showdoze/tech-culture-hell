@@ -1,229 +1,210 @@
-﻿title_succession_laws = {
-	#Default Feudal Elective
-	feudal_elective_succession_law = {
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_republic
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_theocracy
-			}
-			highest_held_title_tier >= tier_duchy
-			NOR = {
-				#Cultures have their special flavor.
-				has_culture = culture:anglo_saxon
-				has_culture_group = culture_group:north_germanic_group
-			}
-		}
-		can_pass = {
-			can_change_title_law_trigger = yes
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = feudal_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 10
-		revoke_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
+﻿
+#Default Feudal Elective
+feudal_elective_succession_law = {
+    law_group_type = title_succession_laws
+    index = 0
 
-	#HRE Succession
-	princely_elective_succession_law = {
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_republic
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_theocracy
-			}
-			highest_held_title_tier >= tier_empire
-		}
-		can_pass = {
-			can_change_title_law_trigger = yes
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = princely_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 10
-		modifier = {
-			vassal_limit = 20
-		}
-		revoke_cost = {
-			prestige = change_hre_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
-	#Witenagemot
-	saxon_elective_succession_law = {
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_republic
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_theocracy
-				government_has_flag = government_is_tribal
-			}
-			highest_held_title_tier >= tier_kingdom
-		}
-		can_pass = {
-			unlock_saxon_elective_trigger = yes
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = saxon_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 5
-		revoke_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
-	#Thing
-	scandinavian_elective_succession_law = {
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_republic
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_theocracy
-				government_has_flag = government_is_tribal
-			}
-			highest_held_title_tier >= tier_duchy
-		}
-		can_pass = {
-			unlock_scandinavian_elective_trigger = yes
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = scandinavian_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 5
-		revoke_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
-	#Tanistry
-	gaelic_elective_succession_law = {
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_republic
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_theocracy
-				government_has_flag = government_is_tribal
-			}
-			highest_held_title_tier >= tier_duchy
-		}
-		can_pass = {
-			unlock_tanistry_elective_trigger = yes
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = gaelic_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 5
-		revoke_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
-	tribal_elective_succession_law = { #FOR FP3 
-		can_have = {
-			OR = {
-				government_has_flag = government_is_feudal
-				government_has_flag = government_is_clan
-				government_has_flag = government_is_tribal
-			}
-			highest_held_title_tier >= tier_kingdom
-		}
-		can_pass = {
-			can_change_title_law_trigger = yes
-			culture = { has_cultural_parameter = tribal_elective_enabled }
-		}
-		can_title_have = {
-			can_title_have_law_general_trigger = yes
-		}
-		succession = {
-			order_of_succession = election
-			election_type = tribal_elective
-		}
-		flag = elective_succession_law
-		title_allegiance_opinion = 5
-		revoke_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-		pass_cost = {
-			prestige = change_title_succession_law_prestige_cost
-		}
-	}
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_republic
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_theocracy
+        }
+        highest_held_title_tier >= tier_duchy
+        NOR = {
+            #Cultures have their special flavor.
+            has_culture = culture:anglo_saxon
+            culture = { has_cultural_pillar = heritage_north_germanic }
+        }
+    }
+    can_pass = {
+        can_change_title_law_trigger = yes
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = feudal_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 10
+    revoke_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+}
 
-	#Player Heir
-	temporal_head_of_faith_succession_law = {
-		can_title_have = {
-			is_temporal_head_of_faith_trigger = yes
-		}
-		should_show_for_title = {
-			# Never show this in the UI, just apply it through script
-			always = no
-		}
-		can_remove_from_title = {
-			custom_description = {
-				text = succession_laws_must_not_be_temporal
-				is_temporal_head_of_faith_trigger = no
-			}
-		}
-		succession = {
-			order_of_succession = player_heir
-		}
-	}
+#HRE Succession
+princely_elective_succession_law = {
+    law_group_type = title_succession_laws
+    index = 1
 
-	noble_family_succession_law = {
-		can_title_have = {
-			is_noble_family_title = yes
-		}
-		should_show_for_title = { # Never show this in the UI, just apply it through script
-			always = no
-		}
-		can_remove_from_title = {
-			always = no
-		}
-		succession = {
-			order_of_succession = noble_family
-		}
-		flag = can_designate_heirs
-	}
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_republic
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_theocracy
+        }
+        highest_held_title_tier >= tier_empire
+    }
+    can_pass = {
+        can_change_title_law_trigger = yes
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = princely_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 10
+    modifier = {
+        vassal_limit = 20
+    }
+    revoke_cost = {
+        prestige = change_hre_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+}
+#Witenagemot
+saxon_elective_succession_law = {
+    law_group_type = title_succession_laws
+    index = 2
+
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_republic
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_theocracy
+            government_has_flag = government_is_tribal
+        }
+        highest_held_title_tier >= tier_kingdom
+    }
+    can_pass = {
+        unlock_saxon_elective_trigger = yes
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = saxon_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 5
+    revoke_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+}
+#Thing
+scandinavian_elective_succession_law = {
+    law_group_type = title_succession_laws
+    index = 3
+
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_republic
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_theocracy
+            government_has_flag = government_is_tribal
+        }
+        highest_held_title_tier >= tier_duchy
+    }
+    can_pass = {
+        unlock_scandinavian_elective_trigger = yes
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = scandinavian_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 5
+    revoke_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+}
+#Tanistry
+gaelic_elective_succession_law = {
+    law_group_type = title_succession_laws
+    index = 4
+
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_republic
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_theocracy
+            government_has_flag = government_is_tribal
+        }
+        highest_held_title_tier >= tier_duchy
+    }
+    can_pass = {
+        unlock_tanistry_elective_trigger = yes
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = gaelic_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 5
+    revoke_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+}
+tribal_elective_succession_law = { #FOR FP3
+    law_group_type = title_succession_laws
+    index = 5
+
+    can_have = {
+        OR = {
+            government_has_flag = government_is_feudal
+            government_has_flag = government_is_clan
+            government_has_flag = government_is_tribal
+        }
+        highest_held_title_tier >= tier_kingdom
+    }
+    can_pass = {
+        can_change_title_law_trigger = yes
+        culture = { has_cultural_parameter = tribal_elective_enabled }
+    }
+    can_title_have = {
+        can_title_have_law_general_trigger = yes
+    }
+    succession = {
+        order_of_succession = election
+        election_type = tribal_elective
+    }
+    flag = elective_succession_law
+    title_allegiance_opinion = 5
+    revoke_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
+    pass_cost = {
+        prestige = change_title_succession_law_prestige_cost
+    }
 }
