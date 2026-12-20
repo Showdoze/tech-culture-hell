@@ -246,9 +246,10 @@ tribunal_temple = {
 		icon = tribunal_temple
 		piety_icon_group = "islam"
 	}
+	origin = old_velothi
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
@@ -873,7 +874,7 @@ hyrulean_faith = {
 	}
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
@@ -1660,6 +1661,8 @@ keeper_faith = {
 		damot #coronotation burial
 		meroe
 		hexham
+		hamadan # Tomb of Esther and Modechai
+		ajanta # Caves & stone-cut temples, proto-Indian cave art.
 	}
 	doctrines = {
 		doctrine_theocracy_lay_clergy
@@ -1876,8 +1879,9 @@ mage_faith = {
 		castle_lake_holy
 		damot #coronotation burial
 		meroe
+		hamadan # Tomb of Esther and Modechai
+		ajanta # Caves & stone-cut temples, proto-Indian cave art.
 	}
-
 	doctrines = {
 		doctrine_theocracy_lay_clergy
 		doctrine_clerical_function_alms_and_pacification
@@ -2058,7 +2062,7 @@ pagan_faith = {
 		haridwar
 		igbo
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		farz
 		algeciras
 		uppsala
@@ -2092,6 +2096,7 @@ pagan_faith = {
 		lost_forest
 		storhofoi
 		gotland
+		ajanta # Caves & stone-cut temples, proto-Indian cave art.
 	}
 	doctrines = {
 		doctrine_bastardry_none
@@ -2334,6 +2339,7 @@ imperial_cult = {
 		stonehenge
 		hexham
 		winchester
+		novgorod
 	}
 	doctrines = {
 		doctrine_consanguinity_unrestricted
@@ -2514,7 +2520,7 @@ auriel = { #HIGH ELF RELIGION
 	}
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
@@ -2709,9 +2715,10 @@ sixth_house = {
 		color = { 0.75 1.0 0.95 }
 		icon = dagoth
 	}
+	origin = old_velothi
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
@@ -2720,6 +2727,11 @@ sixth_house = {
 		algeciras
 		hekla #volcano
 		vesuvius #volcano
+		mount_longhu # Where Zhang Daoling had obtained the Tao
+		mount_qingcheng
+		mount_wudang
+		mount_tai
+		mount_qingcheng # Chengdu
 		#hs_red_mountain
 		#hs_kogoruhn
 		#hs_mamaea
@@ -2889,7 +2901,6 @@ sixth_house = {
 		WitchGodMistressMaster = master
 		WitchGodMotherFather = father
 	}
-
 	holy_order_names = {
 		{ name = "holy_order_children_mountain" coat_of_arms = "ho_children_mountain" }
 	}
@@ -2903,7 +2914,7 @@ old_velothi = {
 	}
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
@@ -3113,6 +3124,10 @@ dragon_cult = {
 		mani
 		seorak
 		koya
+		mount_longhu # Where Zhang Daoling had obtained the Tao
+		mount_qingcheng
+		mount_wudang
+		mount_tai
 	}
 	doctrines = {
 		doctrine_pluralism_fundamentalist
@@ -3452,6 +3467,7 @@ green_cult = {
 		reformed_icon = greenpact
 		piety_icon_group = "pagan"
 	}
+	origin = pagan_faith
 	eminent_holy_sites = {
 		paderborn
 		hiiumaa
@@ -3462,7 +3478,7 @@ green_cult = {
 		haridwar
 		igbo
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		farz
 		algeciras
 		uppsala
@@ -3674,6 +3690,9 @@ deep_cult = {
 		siracusa
 		itsukushima
 		saint_petersburg
+		ar_kol # Andamans themselves, specifically Ar-Kol alleged island where Biliku slept
+		kanchipuram # Tamils, represent triumph over their invaders
+		atamasthana # Sri Lanka was in contact with the Andamans
 	}
 	doctrines = {
 		unreformed_faith_doctrine
@@ -3863,6 +3882,15 @@ primative_cult = {
 	}
 	holy_sites = {
 		lost_forest
+		itil #Khazar capital and jewel of the steppe
+		panticapaeum #Major Radhanite settlements on the steppe were built on or near Crimea
+		samarkand #Large Jewish settlements appeared in Samarkand in the late-medieval era, also represents Khazar dominance on the Steppe
+		mount_qingcheng # Chengdu
+		mount_longhu # Where Zhang Daoling had obtained the Tao
+		mount_qingcheng
+		mount_wudang
+		mount_tai
+		ajanta # Caves & stone-cut temples, proto-Indian cave art.
 	}
 	doctrines = {
 		unreformed_faith_doctrine
@@ -4066,6 +4094,9 @@ cult_of_lizardmen = {
 		canarias
 		tenerife
 		black_forest
+		ar_kol # Andamans themselves, specifically Ar-Kol alleged island where Biliku slept
+		kanchipuram # Tamils, represent triumph over their invaders
+		atamasthana # Sri Lanka was in contact with the Andamans
 	}
 	doctrines = {
 		doctrine_pluralism_fundamentalist
@@ -4460,7 +4491,7 @@ cult_of_cross = {
 		sufed
 		sinai
 		babylon
-		hamadan
+		hamadan # Tomb of Esther and Modechai
 		semien
 		gerizim
 		kochi
@@ -4556,7 +4587,7 @@ lolth_faith = {
 	}
 	eminent_holy_sites = {
 		tyana
-		mount_damavand
+		mount_damavand #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
 		badd
 	}
 	holy_sites = {
