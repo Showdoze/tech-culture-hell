@@ -20,6 +20,12 @@ tenet_kemetic = {
 	icon = core_tenet_kemetic
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_kemetic #If you already have it
+		}
+	}
 	parameters = {
 		divine_marriage_piety_gain_active
 		divine_the_stars_active
@@ -58,7 +64,12 @@ tenet_atenist = {
 	icon = core_tenet_kemetic
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_atenist #If you already have it
+		}
+	}
 	parameters = {
 		divine_marriage_piety_gain_active
 		divine_the_stars_active
@@ -96,7 +107,12 @@ tenet_hellenic = {
 	icon = core_tenet_hellenic_syncretism
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_hellenic #If you already have it
+		}
+	}
 	parameters = {
 		pilgrimage_decision_active
 		divine_the_stars_active
@@ -118,6 +134,12 @@ tenet_science = {
 	icon = core_tenet_science
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_science #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		holy_wars_forbidden
@@ -190,7 +212,12 @@ tenet_blood_m = {
 	icon = core_tenet_bloodm #core_tenet_gruesome_festivals
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_blood_m #If you already have it
+		}
+	}
 	parameters = {
 		death_is_glory
 		sanctioned_assassinations
@@ -237,6 +264,12 @@ tenet_tr_sacred_shadows = {
 	icon = tenet_sacred_shadows
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_tr_sacred_shadows #If you already have it
+		}
+	}
 	name = {
 		first_valid = {
 			desc = tenet_sacred_shadows_name
@@ -289,7 +322,12 @@ tenet_tribunal = {
 	icon = core_tenet_tribunal
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_tribunal #If you already have it
+		}
+	}
 	parameters = {
 		reincarnation_resistance_to_conversion
 		reincarnation_events_active
@@ -344,7 +382,12 @@ tenet_ds1 = {
 	icon = core_tenet_ds1
 	piety_cost = { value = 690 }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_ds1 #If you already have it
+		}
+	}
 	traits = {
 		virtues = {
 			fickle  = { weight = 15 scale = 1 }
@@ -380,7 +423,12 @@ tenet_imperial_cult = {
 	icon = core_tenet_imperial_cult
 	piety_cost = { value = 690 }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_imperial_cult #If you already have it
+		}
+	}
 	traits = {
 		virtues = {
 			born_in_the_purple  = { weight = 15 scale = 1 }
@@ -397,7 +445,6 @@ tenet_imperial_cult = {
 			disinherited = { weight = 15 scale = 1 }
 		}
 	}
-
 	parameters = {
 		meditation_mechanics_active
 		reincarnation_resistance_to_conversion
@@ -426,7 +473,12 @@ tenet_hyrule = {
 	icon = core_tenet_hyrule
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_hyrule #If you already have it
+		}
+	}
 	parameters = {
 		reincarnation_resistance_to_conversion
 		reincarnation_events_active
@@ -460,7 +512,12 @@ tenet_moon_worship = {
 	icon = core_tenet_moon_cat
 	piety_cost = { value = 690 }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_moon_worship #If you already have it
+		}
+	}
 	traits = {
 		virtues = {
 			generous  = { weight = 15 scale = 1 }
@@ -470,7 +527,7 @@ tenet_moon_worship = {
 			follow_selune  = { weight = 15 scale = 1 }
 			class_druid_moon  = { weight = 15 scale = 1 }
 			class_druid_star  = { weight = 15 scale = 1 }
-			ollow_eilistraee  = { weight = 15 scale = 1 }
+			follow_eilistraee  = { weight = 15 scale = 1 }
 			#ds_covenant_darkmoon  = { weight = 15 scale = 1 }
 		}
 		sins = {
@@ -481,13 +538,23 @@ tenet_moon_worship = {
 			follow_lolth  = { weight = 15 scale = 1 }
 		}
 	}
-
 	parameters = {
 		meditation_mechanics_active
 		mystic_birthright_active
 		tenet_monophysitism_theologian_bonus
+		tenet_mystical_birthright_blessed_marks_mild
+		tenet_mystical_birthright_blessed_marks_severe
+		tenet_mystical_birthright_blessed_marks_grave
 	}
-
+	personal_tenet_parameters = {
+		meditation_mechanics_active
+		tenet_inner_journey_meditation_bonus
+		mystical_birthright_spiritual_leader
+	}
+	personal_tenet_modifier = {
+		monthly_learning_lifestyle_xp_gain_mult = 0.1
+		monthly_piety_gain_mult = 0.1
+	}
 	character_modifier = {
 		learning_per_piety_level = 1
 		monthly_piety_from_buildings_mult = 0.1
@@ -495,6 +562,8 @@ tenet_moon_worship = {
 		hills_tax_mult = 0.05
 		hills_levy_size = 0.1
 		hills_advantage = 1
+		lifestyle_mystic_xp_gain_mult = 0.5
+		fertility = 0.05
 	}
 }
 
@@ -502,7 +571,12 @@ tenet_hammerite = {
 	icon = core_tenet_hammerite
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_hammerite #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		torturing_prisoners_grants_piety
@@ -551,6 +625,12 @@ tenet_roman = {
 	icon = core_tenet_roman
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_roman #If you already have it
+		}
+	}
 	traits = {
 		virtues = {
 			loyal = { weight = 10 scale = 1 }
@@ -629,6 +709,12 @@ tenet_sun_stars = {
 	icon = core_tenet_astrology
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_sun_stars #If you already have it
+		}
+	}
 	parameters = {
 		divine_the_stars_active
 		sanctify_artifacts_celestial
@@ -678,6 +764,12 @@ tenet_aztec = {
 	icon = core_tenet_aztec
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_aztec #If you already have it
+		}
+	}
 	traits = {
 		virtues = { 
 			just = { weight = 15 scale = 1 }
@@ -743,6 +835,12 @@ tenet_keeper = {
 	icon = core_tenet_keeper
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_keeper #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		holy_wars_forbidden
@@ -806,6 +904,12 @@ tenet_mechanist = {
 	icon = core_tenet_mechanist
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_mechanist #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		torturing_prisoners_grants_piety
@@ -843,12 +947,16 @@ tenet_mechanist = {
 		}
 	}
 }
-
 tenet_mage = {
 	icon = ai_tenet_mastery_over_undeath
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_mage #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		holy_wars_forbidden
@@ -886,12 +994,16 @@ tenet_mage = {
 		}
 	}
 }
-
 tenet_pagan = {
 	icon = core_tenet_pagan
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_pagan #If you already have it
+		}
+	}
 	parameters = {
 		piety_from_marrying_lowborn_active
 		tenet_adaptive_conversion_resistance
@@ -945,11 +1057,16 @@ tenet_pagan = {
 		}
 	}
 }
-
 tenet_satanism = {
 	icon = core_tenet_satanism
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_satanism #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 		gruesome_festivals_active
@@ -988,12 +1105,16 @@ tenet_satanism = {
 		stress_loss_mult = 0.2
 	}
 }
-
 tenet_auriel = {
 	icon = core_tenet_legalism
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_auriel #If you already have it
+		}
+	}
 	parameters = {
 		excommunication_active
 		pilgrimage_decision_active
@@ -1024,12 +1145,16 @@ tenet_auriel = {
 		}
 	}
 }
-
 tenet_sixth_house = {
 	icon = core_tenet_human_sacrifice
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_sixth_house #If you already have it
+		}
+	}
 	parameters = {
 		reincarnation_resistance_to_conversion
 		reincarnation_events_active
@@ -1059,12 +1184,16 @@ tenet_sixth_house = {
 		tyranny_gain_mult = -0.5
 	}
 }
-
 tenet_old_velothi = {
 	icon = core_tenet_false_conversion_sanction
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_old_velothi #If you already have it
+		}
+	}
 	parameters = {
 		sanctioned_false_conversion
 		reincarnation_resistance_to_conversion
@@ -1092,12 +1221,16 @@ tenet_old_velothi = {
 		monthly_intrigue_lifestyle_xp_gain_mult = 0.1
 	}
 }
-
 tenet_dragon_cult = {
 	icon = core_tenet_pentarchy
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_dragon_cult #If you already have it
+		}
+	}
 	parameters = {
 		pilgrimage_decision_active
 		reincarnation_resistance_to_conversion
@@ -1134,12 +1267,16 @@ tenet_dragon_cult = {
 		inbreeding_chance = -0.5
 	}
 }
-
 tenet_lolth = {
 	icon = core_tenet_lolth
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_lolth #If you already have it
+		}
+	}
 	parameters = {
 		reincarnation_resistance_to_conversion
 		reincarnation_events_active
@@ -1183,7 +1320,12 @@ tenet_sumerian = {
 	icon = core_tenet_sanctity_of_nature
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_sumerian #If you already have it
+		}
+	}
 	parameters = {
 		believes_in_harmony_with_nature_invisible
 	}
@@ -1214,12 +1356,16 @@ tenet_sumerian = {
 		county_opinion_add = 5
 	}
 }
-
 tenet_akkadian = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_akkadian #If you already have it
+		}
+	}
 	character_modifier = {
 		prowess = 4
 		tolerance_advantage_mod = 2
@@ -1244,12 +1390,16 @@ tenet_akkadian = {
 		}
 	}
 }
-
 tenet_babylonian = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_babylonian #If you already have it
+		}
+	}
 	character_modifier = {
 		prowess = 4
 		tolerance_advantage_mod = 2
@@ -1273,12 +1423,16 @@ tenet_babylonian = {
 		}
 	}
 }
-
 tenet_assyrian = {
 	icon = core_tenet_assur
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_assyrian #If you already have it
+		}
+	}
 	character_modifier = {
 		prowess = 4
 		tolerance_advantage_mod = 2
@@ -1305,12 +1459,16 @@ tenet_assyrian = {
 		}
 	}
 }
-
 tenet_brythonic = {
 	icon = core_tenet_pentarchy
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_brythonic #If you already have it
+		}
+	}
 	parameters = {
 		no_unfaithfulness_penalty_active
 	}
@@ -1334,7 +1492,12 @@ tenet_gaelic = {
 	icon = core_tenet_halfling
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_gaelic #If you already have it
+		}
+	}
 	parameters = {
 		no_unfaithfulness_penalty_active
 	}
@@ -1354,12 +1517,16 @@ tenet_gaelic = {
 		}
 	}
 }
-
 tenet_gaulish = {
 	icon = core_tenet_pentarchy
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_gaulish #If you already have it
+		}
+	}
 	parameters = {
 		no_unfaithfulness_penalty_active
 	}
@@ -1379,11 +1546,16 @@ tenet_gaulish = {
 		}
 	}
 }
-
 tenet_welsh = {
 	icon = core_tenet_pentarchy
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_welsh #If you already have it
+		}
+	}
 	parameters = {
 		no_unfaithfulness_penalty_active
 		tenet_adoptionism_legitimize_bastards
@@ -1404,12 +1576,16 @@ tenet_welsh = {
 		}
 	}
 }
-
 tenet_canaanite = {
 	icon = core_tenet_human_sacrifice
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_science #If you already have it
+		}
+	}
 	parameters = {
 		human_sacrifice_active
 		flower_war_cb_active
@@ -1435,11 +1611,16 @@ tenet_canaanite = {
 		}
 	}
 }
-
 tenet_yahwism = {
 	icon = core_tenet_communal_identity
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_yahwism #If you already have it
+		}
+	}
 	parameters = {
 		same_culture_conversion_bonus_active
 		same_faith_promote_culture_bonus_active
@@ -1476,6 +1657,12 @@ tenet_philistinian = {
 	icon = core_tenet_false_conversion_sanction
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_philistinian #If you already have it
+		}
+	}
 	parameters = {
 		sanctioned_false_conversion
 	}
@@ -1497,21 +1684,23 @@ tenet_philistinian = {
 		}
 	}
 }
-
 tenet_phoenician = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_phoenician #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 	}
-
 	character_modifier = {
 		prowess = 4
 		tolerance_advantage_mod = 2
 	}
-
 	traits = {
 		virtues = {
 			brave  = { weight = 15 scale = 1 }
@@ -1527,16 +1716,19 @@ tenet_phoenician = {
 		}
 	}
 }
-
 tenet_punic = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_punic #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 	}
-
 	character_modifier = {
 		prowess = 4
 		tolerance_advantage_mod = 2
@@ -1557,31 +1749,44 @@ tenet_punic = {
 		}
 	}
 }
-
 tenet_money_talks = {
 	icon = core_tenet_capitalism
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_money_talks #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 		allow_adopt_any_holy_site
 	}
-
 	character_modifier = {
 		build_speed = 0.25
 		build_gold_cost = 0.25
 		monthly_income_mult = 1
 		different_faith_opinion = -50
 	}
-
 	traits = {
 		virtues = {
-			arrogant greedy avaricious ambitious gluttonous
+			arrogant = { weight = 15 scale = 1 }
+			greedy = { weight = 15 scale = 1 }
+			avaricious = { weight = 15 scale = 1 }
+			ambitious = { weight = 15 scale = 1 }
+			gluttonous= { weight = 15 scale = 1 }
 		}
 		sins = {
-			peasant_leader populist_leader improvident humble generous content temperate
-			#class_paladin_ancient class_paladin_devotion
+			peasant_leader = { weight = 15 scale = 1 }
+			populist_leader = { weight = 15 scale = 1 }
+			improvident = { weight = 15 scale = 1 }
+			humble = { weight = 15 scale = 1 }
+			generous = { weight = 15 scale = 1 }
+			content = { weight = 15 scale = 1 }
+			temperate = { weight = 15 scale = 1 }
+			#class_paladin_ancient = { weight = 15 scale = 1 }
+			#class_paladin_devotion = { weight = 15 scale = 1 }
 		}
 	}
 }
@@ -1590,7 +1795,12 @@ tenet_primative = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_primative #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 		piety_from_marrying_lowborn_active
@@ -1631,7 +1841,12 @@ tenet_deep_cult = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
-
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_deep_cult #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 		human_sacrifice_active
@@ -1675,6 +1890,12 @@ tenet_green_cult = {
 	icon = core_tenet_unrelenting_faith
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_green_cult #If you already have it
+		}
+	}
 	parameters = {
 		clergy_can_fight
 		piety_from_marrying_lowborn_active
@@ -1722,6 +1943,12 @@ tenet_lizardmen = {
 	icon = core_tenet_hist
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_lizardmen #If you already have it
+		}
+	}
 	parameters = {
 		cannibalism_legal
 		clergy_can_fight
@@ -1809,6 +2036,12 @@ tenet_tr_divine_marriage = {
 	}
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_tr_divine_marriage #If you already have it
+		}
+	}
 	parameters = {
 		pilgrimage_decision_active
 		divine_marriage_piety_gain_active
@@ -1840,6 +2073,12 @@ tenet_of_the_seven = {
 	icon = core_tenet_the_seven
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_of_the_seven #If you already have it
+		}
+	}
 	parameters = {
 		tenet_adaptive_conversion_resistance
 		reduced_vassal_religion_discontent
@@ -1879,9 +2118,15 @@ tenet_of_the_seven = {
 	}
 }
 tenet_cwc = {
-	icon = core_tenet_christian_syncretism
+	icon = tenet_cwc
 	piety_cost = { value = faith_tenet_cost_high }
 	#is_shown = { always = no }
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_cwc #If you already have it
+		}
+	}
 	parameters = {
 		more_often_zealots
 		allow_adopt_any_holy_site
