@@ -1053,7 +1053,7 @@
   nahua_religious_text:0 "Huehuetlatolli"
   nahua_religious_head_title:0 "High Priest" #Provisionally
   nahua_religious_head_title_name:0 "High Priesthood" #Provisionally
-  nahua_devotee_male:1 "tlamatini "
+  nahua_devotee_male:1 "tlamatini"
   nahua_devotee_male_plural:0 "tlamatinime"
   nahua_devotee_female:0 "$nahua_devotee_male$"
   nahua_devotee_female_plural:0 "$nahua_devotee_male_plural$"
@@ -1068,51 +1068,80 @@
   nahua_positive_afterlife:0 "Chicnauhtopan"
   nahua_negative_afterlife:0 "Chicnauhmictlan"
   #Head gods
-  nahua_god_tlaloc:0 "Tlaloc"
-  nahua_god_tlaloc_possessive:0 "Tlaloc's"
-  nahua_god_tlaloc_alt:0 "the Rain-Bringer"
-  nahua_god_tlaloc_alt_possessive:0 "the Rain-Bringer's"
-  nahua_god_tezcatlipoca:0 "Tezcatlipoca"
-  nahua_god_tezcatlipoca_possessive:0 "Tezcatlipoca's"
-  nahua_god_tezcatlipoca_alt:0 "the Smoking Mirror"
-  nahua_god_tezcatlipoca_alt_possessive:0 "the Smoking Mirror's"
+  tlaloc_alt:0 "the Rain-Bringer"
+  tlaloc_alt_possessive:0 "the Rain-Bringer's"
+  tezcatlipoca:0 "Tezcatlipoca"
+  tezcatlipoca_possessive:0 "Tezcatlipoca's"
+  tezcatlipoca_alt:0 "the Smoking Mirror"
+  tezcatlipoca_alt_possessive:0 "the Smoking Mirror's"
   nahua_god_quetzalcoatl:0 "Quetzalcoatl"
   nahua_god_quetzalcoatl_possessive:0 "Quetzalcoatl's"
   nahua_god_quetzalcoatl_alt:0 "the Feathered Serpent"
   nahua_god_quetzalcoatl_alt_possessive:0 "the Feathered Serpent's"
   #Patron deities
-  nahua_creator_god_name:1 "Ometeotl" #The popular concept of the all-encompassing divinity (teotl) as a god.
-  nahua_creator_god_name_possessive:1 "Ometeotl's"
-  nahua_health_god_name:0 "Ixtlilton" #Medicine and healing god. Unlike the rest of these, I cannot find any evidence that he was a thing before the Aztecs, but it fits really well otherwise
-  nahua_health_god_name_possessive:0 "Ixtlilton's"
-  nahua_fertility_god_name:0 "Xochiquetzal" #Big with the Toltecs, god of girl power but also of harvest, pleasure and luxury items
-  nahua_fertility_god_name_possessive:0 "Xochiquetzal's"
-  nahua_wealth_god_name:0 "Yacatecuhtli" #Big-nosed Aztec god of commerce and travellers 
-  nahua_wealth_god_name_possessive:0 "Yacatecuhtli's"
-  nahua_household_god_name:0 "Chantico" #Aztec hearth goddess, mainly important in Xochimilco (a city that predated the Aztecs)
-  nahua_household_god_name_possessive:0 "Chantico's"
-  nahua_fate_god_name:0 "Xolotl"
-  nahua_fate_god_name_possessive:0 "Xolotl's"
-  nahua_knowledge_god_name:0 "$nahua_god_quetzalcoatl$"
-  nahua_knowledge_god_name_possessive:0 "$nahua_god_quetzalcoatl_possessive$"
-  nahua_war_god_name:0 "Tlacahuepan" #Toltec War God, adopted by the Aztecs as a brother of Huitzilopochtli
-  nahua_war_god_name_possessive:0 "Tlacahuepan's"
-  nahua_trickster_god_name:0 "Huehuecoyotl" #Aka Old Old Coyote, god of mischief, dance, music, and uninhibited sex
-  nahua_trickster_god_name_possessive:0 "Huehuecoyotl's"
-  nahua_night_god_name:0 "$nahua_god_tezcatlipoca$"
-  nahua_night_god_name_possessive:0 "$nahua_god_tezcatlipoca_possessive$"
-  nahua_water_god_name:0 "$nahua_god_tlaloc$"
-  nahua_water_god_name_possessive:0 "$nahua_god_tlaloc_possessive$"
-  nahua_death_deity_name:0 "Mictlantecuhtli" #Death god worshiped all over Mesoamerica
-  nahua_death_deity_name_possessive:0 "Mictlantecuhtli's"
-  nahua_witchgodname:0 "Tlazolteotl"
-  nahua_witchgodname_possessive:0 "Tlazolteotl's"
-  nahua_devil_name:0 "Tlaltecuhtli" #Aztec primordial monster who Tezcatlipoca and Quetzalcoatl made the earth from, still demands sacrifices.
-  nahua_devil_name_possessive:0 "Tlaltecuhtli's"
+   nahua_creator_god_name:1 "Ometeotl" #The popular concept of the all-encompassing divinity (teotl) as a god.
+   nahua_creator_god_name_possessive:1 "Ometeotl's"
+   nahua_health_god_name:0 "Ixtlilton" #Medicine and healing god. Unlike the rest of these, I cannot find any evidence that he was a thing before the Aztecs, but it fits really well otherwise
+   nahua_health_god_name_possessive:0 "Ixtlilton's"
+   nahua_fertility_god_name:0 "Xochiquetzal" #Big with the Toltecs, god of girl power but also of harvest, pleasure and luxury items
+   nahua_fertility_god_name_possessive:0 "Xochiquetzal's"
+   nahua_wealth_god_name:0 "Yacatecuhtli" #Big-nosed Aztec god of commerce and travellers 
+   nahua_wealth_god_name_possessive:0 "Yacatecuhtli's"
+   nahua_household_god_name:0 "Chantico" #Aztec hearth goddess, mainly important in Xochimilco (a city that predated the Aztecs)
+   nahua_household_god_name_possessive:0 "Chantico's"
+   nahua_fate_god_name:0 "Xolotl"
+   nahua_fate_god_name_possessive:0 "Xolotl's"
+   nahua_war_god_name:0 "Tlacahuepan" #Toltec War God, adopted by the Aztecs as a brother of Huitzilopochtli
+   nahua_war_god_name_possessive:0 "Tlacahuepan's"
+   nahua_trickster_god_name:0 "Huehuecoyotl" #Aka Old Old Coyote, god of mischief, dance, music, and uninhibited sex
+   nahua_trickster_god_name_possessive:0 "Huehuecoyotl's"
+   nahua_death_deity_name:0 "Mictlantecuhtli" #Death god worshiped all over Mesoamerica
+   nahua_death_deity_name_possessive:0 "Mictlantecuhtli's"
+   nahua_witchgodname:0 "Tlazolteotl"
+   nahua_witchgodname_possessive:0 "Tlazolteotl's"
+   nahua_devil_name:0 "Tlaltecuhtli" #Aztec primordial monster who Tezcatlipoca and Quetzalcoatl made the earth from, still demands sacrifices.
+   nahua_devil_name_possessive:0 "Tlaltecuhtli's"
  
   #Lesser good gods (that I wanted to include because they're awesome but couldn't fit in the pantheon)
   nahua_god_itzpapalotl:0 "Itzpapalotl"
   nahua_god_tlahuizcalpantecuhtli:0 "Tlahuizcalpantecuhtli"
+  O_mete_o_t: "Ōmeteōtl"
+  O_mete_o_t_possessive: "Ōmeteōtl's"
+  O_mete_o_t_alt: "Dual God"
+  O_mete_o_t_alt_possessive: "Dual God's"
+  Huitzilopochtli: "Huītzilōpōchtli"
+  Huitzilopochtli_possessive: "Huītzilōpōchtli's"
+  Huitzilopochtli_alt: "Mexitli"
+  Huitzilopochtli_alt_possessive: "Mexitli's"
+  Patecatl: "Patecatl"
+  Patecatl_possessive: "Patecatl's"
+  Xochiquetzal: "Xōchiquetzal"
+  Xochiquetzal_possessive: "Xōchiquetzal's"
+  Yacatecuhtli: "Yacatecuhtli"
+  Yacatecuhtli_possessive: "Yacatecuhtli"
+  Chantico: "Chantico"
+  Chantico_possessive: "Chantico"
+  Tezcatlipoca: "Tezcatlipoca"
+  Tezcatlipoca_possessive: "Tezcatlipoca"
+  Quetzalcoatl: "Quetzalcōātl"
+  Quetzalcoatl_possessive: "Quetzalcōātl's"
+  Huehuecoyotl: "Huēhuecoyōtl"
+  Huehuecoyotl_possessive: "Huēhuecoyōtl's"
+  tlaloc: "Tláloc"
+  tlaloc_possessive: "Tláloc's"
+  Mictlantecuhtli: "Mictlāntēcutli"
+  Mictlantecuhtli_possessive: "Mictlāntēcutli's"
+  Xipe_Totec: "Xipe Totec"
+  Tonatiuh: "Tōnatiuh"
+  Chalchiuhtlicue: "Chalchiuhtlicue"
+  Centeotl: "Centeōtl"
+  Mayahuel: "Mayahuel"
+  Tlaltecuhtli: "Tlaltecuhtli"
+  aztec_pagan: "Nahua Pagan"
+  aztec_pagan_desc: ""
+  aztec_pagan_adj: "Nahua"
+  aztec_pagan_adherent:0 "Follower of Toltecayotl"
+  aztec_pagan_adherent_plural:0 "Followers of Toltecayotl"
   cult_of_tlaloc:0 "Cult of Tlaloc"
   cult_of_tlaloc_adj:0 "Tlaloc"
   cult_of_tlaloc_desc:0 "Tlaloc, the great Rain-Bringer, espouses many of the practises found in the other Toltecatl faiths, and strikes an eerie balance between art and brutality."
@@ -3057,6 +3086,8 @@
  tenet_sun_stars_desc:0 "The sun and stars are important and seeing what knowledge they bring"
  tenet_shinto_name:0 "Shinto Tenets"
  tenet_shinto_desc:0 "The tenets of Shintoism"
+ tenet_aztec_name: "Toltecayotl"
+ tenet_aztec_desc: "which was used by the Nahuas to refer to the members of the Toltec civilization that preceded them in the basin of Mexico, as well as a generalized meaning of artisan."
  tenet_tlaloc_name:0 "Tenets of Tlaloc"
  tenet_tlaloc_desc:0 "The tenets of Tlaloc"
  tenet_tezcatlipoca_name:0 "Tenets of Tezcatlipoca"
@@ -3113,6 +3144,8 @@
  tenet_atenist_desc:0 "The Teachings of Atenist"
  tenet_christan_mystical_name:0 "Christian Mysticism"
  tenet_christan_mystical_desc: ""
+ tenet_cwc_name: "True and Honest Teachings"
+ tenet_cwc_desc: ""
  #_name:0
  #_desc:0
 ##PICK YOUR DEITY
