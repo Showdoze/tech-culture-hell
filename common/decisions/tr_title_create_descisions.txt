@@ -214,9 +214,23 @@ recreate_picts = {
 			}
 			set_de_jure_liege_title = title:k_picts
 		}
+		title:c_moray = {
+		    # Give it some extra building slots
+		    title_province = { 
+			    add_province_modifier = tr_restore_ancient_capital_modifier
+		    }
+		    # And a decent prosperity boost.
+		    change_prosperity_level = medium_prosperity_level_gain
+	    }
+		dynasty = {
+		    add_dynasty_modifier = {
+			    modifier = tr_restore_culture_modifier
+			    years = 100
+		    }
+		    add_dynasty_prestige = excessive_dynasty_prestige_gain
+	    }
 		add_legitimacy = 250
 		add_prestige = 500
-		dynasty = { add_dynasty_prestige = 250 }
 	}
 	cost = { gold = 500 }
 }
@@ -269,6 +283,14 @@ recreate_suebi = {
 			}
 			set_de_jure_liege_title = title:k_suebi
 		}
+		title:c_tui = {
+		    # Give it some extra building slots
+		    title_province = { 
+			    add_province_modifier = tr_restore_capital_modifier
+		    }
+		    # And a decent prosperity boost.
+		    change_prosperity_level = medium_prosperity_level_gain
+	    }
 		add_legitimacy = 250
 		add_prestige = 500
 		dynasty = { add_dynasty_prestige = 250 }
@@ -328,6 +350,14 @@ recreate_lombard = {
 			}
 			set_de_jure_liege_title = title:k_lombard
 		}
+		title:c_lombardia = {
+		# Give it some extra building slots
+		title_province = { 
+			add_province_modifier = tr_restore_capital_modifier
+		}
+		# And a decent prosperity boost.
+		change_prosperity_level = medium_prosperity_level_gain
+	    }
 		add_legitimacy = 250
 		add_prestige = 500
 		dynasty = { add_dynasty_prestige = 250 }
@@ -591,6 +621,14 @@ iron_islands_decision = {
 			}
 			set_de_jure_liege_title = title:d_malta
 		}
+		title:c_malta = {
+		# Give it some extra building slots
+		title_province = { 
+			add_province_modifier = tr_restore_capital_modifier
+		}
+		# And a decent prosperity boost.
+		change_prosperity_level = medium_prosperity_level_gain
+	    }
 		add_legitimacy = 20
 		add_prestige = 300
 	}
@@ -634,6 +672,14 @@ iron_islands_decision = {
 			}
 			set_de_jure_liege_title = title:d_siracusa
 		}
+		title:c_siracusa = {
+		# Give it some extra building slots
+		title_province = { 
+			add_province_modifier = tr_restore_capital_modifier
+		}
+		# And a decent prosperity boost.
+		change_prosperity_level = medium_prosperity_level_gain
+	    }
 		add_legitimacy = 20
 		add_prestige = 300
 	}

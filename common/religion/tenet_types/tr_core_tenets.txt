@@ -2147,3 +2147,96 @@ tenet_cwc = {
 	character_modifier = {
 	}
 }
+tenet_cult_of_cross = {
+	icon = tenet_mystical_birthright
+	piety_cost = {
+		value = faith_tenet_cost_low
+		# Multiplier for keeping same tenet
+		if = {
+			limit = { rite_has_tenet = tenet_cult_of_cross }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+	can_pick = {
+		OR = {
+			#religion = religion:magyar_religion
+			has_tenet = tenet_cult_of_cross #If you already have it
+		}
+	}
+	parameters = {
+		mystic_birthright_active
+		tenet_mystical_birthright_blessed_marks_mild
+		tenet_mystical_birthright_blessed_marks_severe
+		tenet_mystical_birthright_blessed_marks_grave
+		can_use_jewish_artifacts
+		jewish_syncretic_actor
+		tenet_jewish_syncretism_study_rite_bonus
+		unreformed_syncretic_conversion_malus_active
+		can_use_islamic_artifacts
+		islamic_syncretic_actor
+		tenet_islamic_syncretism_study_rite_bonus
+		can_use_christian_artifacts
+		christian_syncretic_actor
+		tenet_christian_syncretism_study_rite_bonus
+	}
+	character_modifier = {
+		lifestyle_mystic_xp_gain_mult = 0.5
+		fertility = 0.05
+		trade_competitiveness_add = 6
+		trade_expertise_growth_mult = 0.16
+		trade_good_dyes_sell_price_mult = 0.02
+		trade_good_wine_sell_price_mult = 0.01
+	}
+	personal_tenet_modifier = {
+		trade_capacity_mult = 0.15
+	}
+	personal_tenet_parameters = {
+		mystical_birthright_spiritual_leader
+		tenet_syncretism_invite_religious_exiles
+		tenet_syncretism_county_bonus
+		can_use_jewish_artifacts
+		tenet_jewish_syncretism_study_rite_bonus
+		can_use_islamic_artifacts
+		tenet_islamic_syncretism_study_rite_bonus
+		can_use_christian_artifacts
+		tenet_christian_syncretism_study_rite_bonus
+	}
+	special_parameters = {
+		hostility_level_override = {
+			special_doctrine_is_jewish_faith = astray
+		}
+		parameter_opinion_override = {
+			#Sync this to syncretic_mutual_opinion_bonus_value
+			jewish_syncretic_recipient = 30
+		}
+		hostility_level_override = {
+			special_doctrine_is_islamic_faith = astray
+		}
+		parameter_opinion_override = {
+			#Sync this to syncretic_mutual_opinion_bonus_value
+			islamic_syncretic_recipient = 30
+		}
+		hostility_level_override = {
+			special_doctrine_is_christian_faith = astray
+		}
+		parameter_opinion_override = {
+			#Sync this to syncretic_mutual_opinion_bonus_value
+			christian_syncretic_recipient = 30
+		}
+	}
+	traits = {
+		virtues = { 
+			lifestyle_mystic = { weight = 15 scale = 2 }
+			patient = { weight = 15 scale = 1 }
+			generous = { weight = 15 scale = 1 }
+			compassionate = { weight = 15 scale = 1 }
+		}
+		sins = { 
+			greedy = { weight = 10 scale = 1 }
+			cynical = { weight = 10 scale = 1 }
+			arbitrary = { weight = 10 scale = 1 }
+			callous = { weight = 10 scale = 1 }
+			sadistic = { weight = 10 scale = 1 }
+		}
+	}
+}

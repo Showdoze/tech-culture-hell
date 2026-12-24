@@ -1751,7 +1751,14 @@ restore_gaul_decision = {
 				change = scope:change
 			}
 		}
-
+		title:c_lyon = {
+		    # Give it some extra building slots
+		    title_province = { 
+			    add_province_modifier = tr_restore_ancient_capital_modifier
+		    }
+		    # And a decent prosperity boost.
+		    change_prosperity_level = medium_prosperity_level_gain
+	    }
 		resolve_title_and_vassal_change = scope:change
 
 		hidden_effect = {
