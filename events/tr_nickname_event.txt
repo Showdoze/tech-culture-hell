@@ -28,14 +28,14 @@ tr_nickname_event.01 = {
         custom_tooltip = nick_name_giver_personality_tip
         trigger_event = { id = tr_nickname_event.4 }
     }
-    option = { #Apperance Physical
+    option = { #Appearance Physical
         name = nick_name_giver_apperance
         custom_tooltip = nick_name_giver_apperance_tip
         trigger_event = { id = tr_nickname_event.5 }
     }
     option = { #Achivnemts
         name = nick_name_giver_achievements
-        custom_tooltip = nick_name_giver_apperance_tip
+        custom_tooltip = nick_name_giver_achievements_tip
         trigger_event = { id = tr_nickname_event.6 }
     }
  #Bastard based
@@ -375,8 +375,11 @@ tr_nickname_event.1 = {  # culture
         name = nick_name_giver_nick_constantine
         trigger = {
             AND = {
+                culture = culture:roman
                 OR = {
-                    culture = culture:roman
+                    has_trait = gallant
+                    has_trait = diligent
+                    has_trait = patient
                 }
                 is_female = no
                 NOT = {
@@ -421,7 +424,7 @@ tr_nickname_event.1 = {  # culture
 			}
             modifier = {
 				add = 10
-				has_trait = scholar
+				has_trait = erudite
 			}
 		}
     }
@@ -458,8 +461,8 @@ tr_nickname_event.1 = {  # culture
                     OR = {
                         has_cultural_pillar = language_greek
                         has_cultural_pillar = language_ancient_greek
-                }   
-            }
+                    }   
+                }
                 has_trait = born_in_the_purple
                 NOT = {
                     has_trait = hygene_bad_1
@@ -795,7 +798,7 @@ tr_nickname_event.2 = {  # faith
 			}
             modifier = {
 				add = 5
-				has_trait = scholar
+				has_trait = erudite
 			}
 		}
     }
@@ -962,7 +965,7 @@ tr_nickname_event.2 = {  # faith
         trigger = {
             AND = {
                 OR = {
-                    has_trait = scholar
+                    has_trait = erudite
                     has_trait = theologian
                     has_trait = arrogant
                 }
@@ -1096,13 +1099,13 @@ tr_nickname_event.2 = {  # faith
 			base = 1
 		}
     }
-     option = { #knoledge
+     option = { #knowledge
         name =  nick_name_giver_nick_a_cleric_of_knowledge
         trigger = {
             AND = {
                 has_trait = class_cleric_knowledge
                 OR = {
-                    has_trait = scholar
+                    has_trait = erudite
                     has_trait = theologian
                     has_trait = journaller
                     piety_level >= 3
@@ -1565,7 +1568,7 @@ tr_nickname_event.0014 = {  # learning
             AND = {
                 culture = culture:ironborn
                 OR = {
-                    has_trait = scholar
+                    has_trait = erudite
                     has_trait = journaller
                     learning >= 20
                 }
@@ -1866,6 +1869,7 @@ tr_nickname_event.4 = {  # personality
                     has_trait = seducer
                     has_trait = lifestyle_physician
                     has_trait = torturer
+                    faith = { has_doctrine = doctrine_witchcraft_virtuous }
                 }
             }
         }
@@ -1886,6 +1890,14 @@ tr_nickname_event.4 = {  # personality
                 NOT = {
                     has_trait = temperate
                     has_trait = inappetetic
+                    #faith = { has_doctrine = tenet_ritual_cannibalism }
+                    rite = {
+					    OR = {
+						    rite_has_tenet = tenet_ritual_cannibalism
+						    rite_has_tenet = tenet_aztec
+                            rite_has_tenet =  tenet_lizardmen
+					    }
+				    }
                 }
             }
         }
@@ -1903,7 +1915,7 @@ tr_nickname_event.4 = {  # personality
         trigger_event = { id = tr_nickname_event.01 }
     }
 }
-tr_nickname_event.5 = {  # Apperance
+tr_nickname_event.5 = {  # Appearance
     type = character_event
     title = nick_name_giver_apperance
     window = visit_settlement_window
