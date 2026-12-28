@@ -35,7 +35,7 @@
 @justinian = "gfx/interface/icons/culture_innovations/justinian.dds"
 @greek_fire = "gfx/interface/icons/culture_innovations/innovation_greek_fire.dds"
 @innovation_shotel = "gfx/interface/icons/culture_innovations/innovation_shotel.dds"
-
+@regula_legionnaires = "gfx/interface/icons/culture_innovations/regula_legionnaires.dds"
 
 
 innovation_high_carbon = {
@@ -301,4 +301,21 @@ innovation_shotel = {
     unlock_maa = shotel_warriors
     flag = global_regional
     flag = tribal_era_regional
+}
+innovation_regula_legionnaires = {
+    skill = martial
+	group = culture_group_military
+	culture_era = culture_era_tribal
+	icon = @regula_legionnaires
+	potential = {
+		has_cultural_tradition = tradition_famuli_warriors
+	}
+	character_modifier = {
+		levy_size = 0.05
+		army_maintenance_mult = -0.05
+	}
+	custom = reg_unlock_legionnaires_innovation_tooltip
+	flag = global_regular
+	flag = tribal_era_regional
+	flag = global_maa
 }

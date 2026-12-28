@@ -1,0 +1,232 @@
+### FAMULI EQUIPMENT ###
+# All weapons and shields for Famuli unit tiers.
+# 3 weapons: levy spear, warrior sword, elite sword
+# 2 shields: warrior buckler, elite round shield
+
+## ============================================================
+## LEVY WEAPON (crude spear)
+## ============================================================
+
+pdxmesh = {
+	name = "unit_famuli_levy_weapon_mesh"
+	file = "unit_famuli_levy_weapon.mesh"
+
+	meshsettings = {
+		name = "unit_famuli_levy_weaponShape"
+		index = 0
+		texture_diffuse = "unit_famuli_levy_weapon_diffuse.dds"
+		texture_normal = "unit_famuli_levy_weapon_normal.dds"
+		texture_specular = "unit_famuli_levy_weapon_properties.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+		additional_shader_defines = {
+			"MAP_LIGHTING_HACK"
+		}
+	}
+}
+
+entity = {
+	name = "unit_famuli_levy_weapon_entity"
+	pdxmesh = "unit_famuli_levy_weapon_mesh"
+	scale = 0.06
+
+	state = {
+		name = "winlose_defensive_seq_1"
+		state_time = 5
+		event = { time = 2.7 node = effect_tip particle = "weapon_impact_1" keep_particle = yes }
+	}
+
+	state = {
+		name = "pursuit_offensive_seq_1"
+		state_time = 5
+		event = { time = 0.24 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 1.14 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 2.5 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 3.18 node = effect_tip particle = "blood_impact" keep_particle = yes }
+	}
+}
+
+## ============================================================
+## WARRIOR WEAPON (gladius/short sword)
+## ============================================================
+
+pdxmesh = {
+	name = "unit_famuli_warrior_weapon_mesh"
+	file = "unit_famuli_warrior_weapon.mesh"
+
+	meshsettings = {
+		name = "unit_famuli_warrior_weaponShape"
+		index = 0
+		texture_diffuse = "unit_famuli_warrior_weapon_diffuse.dds"
+		texture_normal = "unit_famuli_warrior_weapon_normal.dds"
+		texture_specular = "unit_famuli_warrior_weapon_properties.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+		additional_shader_defines = {
+			"MAP_LIGHTING_HACK"
+		}
+	}
+}
+
+entity = {
+	name = "unit_famuli_warrior_weapon_entity"
+	pdxmesh = "unit_famuli_warrior_weapon_mesh"
+	scale = 0.06
+
+	state = { name = "winlose_defensive_seq_1"
+		state_time = 5
+		event = { time = 2.7 node = effect_tip particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "pursuit_offensive_seq_1"
+		state_time = 5
+		event = { time = 0.24 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 1.14 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 2.5 node = effect_tip particle = "blood_impact" keep_particle = yes }
+	}
+}
+
+## ============================================================
+## ELITE WEAPON (long sword)
+## ============================================================
+
+pdxmesh = {
+	name = "unit_famuli_elite_weapon_mesh"
+	file = "unit_famuli_elite_weapon.mesh"
+
+	meshsettings = {
+		name = "unit_famuli_elite_weaponShape"
+		index = 0
+		texture_diffuse = "unit_famuli_elite_weapon_diffuse.dds"
+		texture_normal = "unit_famuli_elite_weapon_normal.dds"
+		texture_specular = "unit_famuli_elite_weapon_properties.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+		additional_shader_defines = {
+			"MAP_LIGHTING_HACK"
+		}
+	}
+}
+
+entity = {
+	name = "unit_famuli_elite_weapon_entity"
+	pdxmesh = "unit_famuli_elite_weapon_mesh"
+	scale = 0.06
+
+	state = { name = "winlose_defensive_seq_1"
+		state_time = 5
+		event = { time = 2.7 node = effect_tip particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "pursuit_offensive_seq_1"
+		state_time = 5
+		event = { time = 0.24 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 1.14 node = effect_tip particle = "blood_impact" keep_particle = yes }
+		event = { time = 2.5 node = effect_tip particle = "blood_impact" keep_particle = yes }
+	}
+}
+
+
+## ============================================================
+## WARRIOR SHIELD (leather buckler)
+## ============================================================
+
+pdxmesh = {
+	name = "unit_famuli_warrior_shield_mesh"
+	file = "unit_famuli_warrior_shield.mesh"
+
+	meshsettings = {
+		name = "unit_famuli_warrior_shieldShape"
+		index = 0
+		texture_diffuse = "unit_famuli_warrior_shield_diffuse.dds"
+		texture_normal = "unit_famuli_warrior_shield_normal.dds"
+		texture_specular = "unit_famuli_warrior_shield_properties.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+		additional_shader_defines = {
+			"MAP_LIGHTING_HACK"
+		}
+	}
+}
+
+entity = {
+	name = "unit_famuli_warrior_shield_entity"
+	pdxmesh = "unit_famuli_warrior_shield_mesh"
+	scale = 0.06
+
+	state = { name = "even_offensive_seq_1"
+		state_time = 5
+		event = { time = 3.6 node = shield_effect_5 particle = "units/weapon_impact_wood" keep_particle = yes }
+	}
+	state = { name = "even_defensive_seq_1"
+		state_time = 5
+		event = { time = 0.6 node = shield_effect_1 particle = "units/weapon_impact_wood" keep_particle = yes }
+		event = { time = 2.6 node = shield_effect_3 particle = "units/weapon_impact_wood" keep_particle = yes }
+	}
+	state = { name = "winlose_defensive_seq_1"
+		state_time = 5
+		event = { time = 0.30 node = shield_effect_4 particle = "units/weapon_impact_wood" keep_particle = yes }
+		event = { time = 1.30 node = shield_effect_5 particle = "units/weapon_impact_wood" keep_particle = yes }
+		event = { time = 2.05 node = shield_effect_2 particle = "units/weapon_impact_wood" keep_particle = yes }
+	}
+	state = { name = "even_winlose_tx_defensive_1"
+		state_time = 5
+		event = { time = 1.1 node = shield_effect_3 particle = "units/weapon_impact_wood" keep_particle = yes }
+	}
+	state = { name = "winlose_even_tx_defensive_1"
+		state_time = 5
+		event = { time = 0.2 node = shield_effect_2 particle = "units/weapon_impact_wood" keep_particle = yes }
+		event = { time = 1.2 node = shield_effect_1 particle = "units/weapon_impact_wood" keep_particle = yes }
+	}
+}
+
+## ============================================================
+## ELITE SHIELD (gold round shield)
+## ============================================================
+
+pdxmesh = {
+	name = "unit_famuli_elite_shield_mesh"
+	file = "unit_famuli_elite_shield.mesh"
+
+	meshsettings = {
+		name = "unit_famuli_elite_shieldShape"
+		index = 0
+		texture_diffuse = "unit_famuli_elite_shield_diffuse.dds"
+		texture_normal = "unit_famuli_elite_shield_normal.dds"
+		texture_specular = "unit_famuli_elite_shield_properties.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+		additional_shader_defines = {
+			"MAP_LIGHTING_HACK"
+		}
+	}
+}
+
+entity = {
+	name = "unit_famuli_elite_shield_entity"
+	pdxmesh = "unit_famuli_elite_shield_mesh"
+	scale = 0.06
+
+	state = { name = "even_offensive_seq_1"
+		state_time = 5
+		event = { time = 3.6 node = shield_effect_5 particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "even_defensive_seq_1"
+		state_time = 5
+		event = { time = 0.6 node = shield_effect_1 particle = "weapon_impact_1" keep_particle = yes }
+		event = { time = 2.6 node = shield_effect_3 particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "winlose_defensive_seq_1"
+		state_time = 5
+		event = { time = 0.30 node = shield_effect_4 particle = "weapon_impact_1" keep_particle = yes }
+		event = { time = 1.30 node = shield_effect_5 particle = "weapon_impact_1" keep_particle = yes }
+		event = { time = 2.05 node = shield_effect_2 particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "even_winlose_tx_defensive_1"
+		state_time = 5
+		event = { time = 1.1 node = shield_effect_3 particle = "weapon_impact_1" keep_particle = yes }
+	}
+	state = { name = "winlose_even_tx_defensive_1"
+		state_time = 5
+		event = { time = 0.2 node = shield_effect_2 particle = "weapon_impact_1" keep_particle = yes }
+		event = { time = 1.2 node = shield_effect_1 particle = "weapon_impact_1" keep_particle = yes }
+	}
+}

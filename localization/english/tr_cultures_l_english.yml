@@ -391,7 +391,15 @@
  demarchos_baron:0 "Archon"
  demarchos_baron_female:0 "Archon's Wife"
  prince_male_athens:0 "Junior Archon"
-
+ #
+  magistri_greek:0 "$greek$ $magistri$"
+   magistri_greek_prefix:0 "$greek_prefix$ $magistri_prefix$"
+   magistri_greek_collective_noun:0 "$greek_collective_noun$ $magistri_collective_noun$"
+  name_list_magistri_greek: "$greek$ $magistri$"
+  magistri:0 "Magistri"
+  magistri_prefix:0 "Magistrian"
+  magistri_collective_noun:0 "Magistrians"
+  has_regula_custom_desc:0 "You have the Regula Religion"
 #Germanic 
  swiss:0 "Swiss"
  austrian:0 "Austrian"
@@ -820,6 +828,12 @@
    job_treasurer_jurchen:0 "Treasurer"
    job_spymaster_jurchen:0 "Spymaster"
    job_spiritual_jurchen:0 "Libationer"
+ magistri_han:0 "$han$ $magistri$"
+  magistri_han_prefix:0 "$han_prefix$ $magistri_prefix$"
+  magistri_han_collective_noun:0 "$han_collective_noun$ $magistri_collective_noun$"
+  magistri_korean:0 "$goguryeo$ $magistri$"
+  magistri_korean_prefix:0 "$goguryeo_prefix$ $magistri_prefix$"
+  magistri_korean_collective_noun:0 "$goguryeo_collective_noun$ $magistri_collective_noun$"  
  # Japan #
    SHOGUN:0 "Shogun"
    SHOGUN_OF:0 "Shogun of"
@@ -833,6 +847,10 @@
    jap_king:0 "Daimyo"
    jap_king_lady:0 "Seishitsu"
    jap_kingy:0 "Clan"
+  magistri_japan:0 "$japanese$ $magistri$"
+  magistri_japan_prefix:0 "$japanese_prefix$ $magistri_prefix$"
+  magistri_japan_collective_noun:0 "$japanese_collective_noun$ $magistri_collective_noun$"
+ 
 #############################
 #Mediterranean
 #############################
@@ -943,3 +961,22 @@
  empire_feudal_hittite:0 "Dassuwatar" # lit. Power. Simpilar concept to Latin imperium and implies potentate.
  emperor_theocracy_female_hittite:0 "Tawananna" #This is a mechanic I think the Hittites really need in the long run. Queens like Puduhepa represent the theocratic aspect of Hittite kingship and wielded immense power that should be akin to atleast an ecumenical patriarch in the base game.
 #
+#Tradition
+ tradition_magistri_submission_name:0 "Magistri Submission"
+  tradition_magistri_submission_desc:1  "The land #EMP aches#! to obey. Under the Regula Magistri's influence, submission has become not just custom but craving — a deep, cultural need to kneel, to serve, to surrender.\n\nVassals bow lower. Subjects spread wider. The lust for servitude runs so deep that rebellion feels almost... unnatural. Your people #EMP want#! to be ruled, in every sense of the word.\n\nThe downside? A population bred for obedience makes poor decisions on its own. Without a firm hand to guide them, they falter — in court, in commerce, and on the battlefield."
+ tradition_famuli_warriors_name:0 "Famuli Warriors"
+   tradition_famuli_warriors_desc:  "Every girl born in this land is a weapon waiting to be forged. The Magister's temples churn out fresh-faced soldiers by the hundreds — young, devoted, and desperate to prove themselves worthy of his gaze.\n\nThey march without complaint, fight without mercy, and kneel without hesitation. An army of beautiful zealots, burning with faith and hunger for approval.\n\nOf course, the enemy has noticed. Retreating Famuli find themselves pursued with... #EMP unusual#! enthusiasm. Capture, it seems, is a fate many foes consider preferable to a clean kill."
+  tradition_famuli_warriors_many_females_desc:1  "Every girl born in this land is a weapon waiting to be forged. The Magister's temples churn out fresh-faced soldiers by the hundreds — young, devoted, and desperate to prove themselves worthy of his gaze.\n\nThey march without complaint, fight without mercy, and kneel without hesitation. An army of beautiful zealots, burning with faith and hunger for approval.\n\nOf course, the enemy has noticed. Retreating Famuli find themselves pursued with... #EMP unusual#! enthusiasm. Capture, it seems, is a fate many foes consider preferable to a clean kill."
+  tradition_famuli_warriors_few_females_desc:1  "The Magister's army draws from the fairer sex — though the supply runs thinner than he'd like. Many of his warriors are of childbearing age, their bellies swelling between campaigns. It complicates logistics, but devotion makes up for numbers.\n\nThey march without complaint, fight without mercy, and kneel without hesitation. What they lack in manpower they make up for in blind, aching loyalty.\n\nOf course, the enemy has noticed. Retreating Famuli find themselves pursued with... #EMP unusual#! enthusiasm. Capture, it seems, is a fate many foes consider preferable to a clean kill."
+ has_famuli_custom_desc:0 "You have the Famuli Martial custom"
+ culture_parameter_unlock_maa_famuli:0 "You will unlock Famuli [men_at_arms|E]:\n $EFFECT_LIST_BULLET$ Special: [GetMaA('sacerdos').GetName] - [GetMaA('infiltrator').GetName] - [GetMaA('virgo').GetName]\n $EFFECT_LIST_BULLET$ Regional: [GetMaA('toxotai').GetName] - [GetMaA('gallowlasses').GetName] - [GetMaA('sofa').GetName] - [GetMaA('apsaras').GetName] - [GetMaA('peris').GetName] - [GetMaA('nat_kadaw').GetName] - [GetMaA('khandro').GetName] - [GetMaA('babaylan').GetName] - [GetMaA('valkyrie').GetName] - [GetMaA('phylanx').GetName] - [GetMaA('kunoichi').GetName] - [GetMaA('devata').GetName] - [GetMaA('feiyan').GetName] - [GetMaA('bogatyrki').GetName] - [GetMaA('hwarang').GetName] - [GetMaA('aksumites').GetName] - [GetMaA('haseki').GetName] - [GetMaA('ballesteras').GetName] - [GetMaA('pucelles').GetName] - [GetMaA('mamluka').GetName] - [GetMaA('eisenmaedchen').GetName] - [GetMaA('cavallerizza').GetName] - [GetMaA('famuli_legionnaires').GetName]\n\n#help Elite, Retinue and Regional Famuli MAA require additional [innovations|E] and/or [acclaimed_knights|E]#!\n\n"
+ tradition_famuli_enslavers_name:0 "Famuli Enslavers"
+ tradition_famuli_enslavers_desc:0  "Fresh women don't capture themselves. Men fight like cornered animals when their wives and daughters are at stake — which is why the Magister's Enslavers never give them the chance.\n\nThey scout. They infiltrate. They learn which houses hold the prettiest girls, which villages have the fewest guards, which roads the merchants' daughters travel alone. When they strike, it's swift and silent — a hand over the mouth, rope around the wrists, gone before dawn.\n\nFrom peasant girls with calloused hands to silk-skinned princesses, they all wake the same way: bound, gagged, and utterly at the Magister's mercy."
+ culture_not_famuli_warriors_trigger_desc:0 "The [culture|E] does not have the $tradition_famuli_warriors_name$ [tradition|E]"
+ tradition_famuli_reavers_name:0 "Famuli Reavers"
+ tradition_famuli_reavers_desc:0  "Black sails on the horizon. By the time the warning bells ring, it's already too late.\n\nThe Famuli strike from the sea like a nightmare made flesh — swift, silent, and hungry. Coastal villages learn to dread the tide, for with it come the Magister's raiders. Maidens are plucked from their beds mid-dream, a blade at the throat and a whisper in the ear: #EMP \"You belong to him now.\"#!\n\nInland folk mock the coast-dwellers for their fear. But amongst the waves, the Magister's preachers find the most... #EMP receptive#! audiences. Salt air and terror make for fertile converts."
+  REGULA_COURT_CHAPLAIN_CONVERSION_EASIER_TO_CONVERT_COASTAL_BONUS_MODIFIER:0 "Famuli Reavers [tradition|E] Bonus"
+  REGULA_COURT_CHAPLAIN_CONVERSION_HARDER_TO_CONVERT_COASTAL_MALUS_MODIFIER:0 "Famuli Reavers [tradition|E] Malus"
+ culture_parameter_culture_regula_coastal_conversion:0 "#P 50%#! increase in [convert_county|E] speed for coastal counties.\n$EFFECT_LIST_BULLET$#N 75%#! decrease in [convert_county|E] speed for inland counties."
+ require_enslaver_accolade_knight:0 "You require an [acclaimed_knight|E] with the $regula_enslaver_attribute$ [accolade_type|E]."
+ culture_parameter_culture_increased_regula_raid_chance:0 "When the Magister commands a [raid|E], they are more likely to [imprison|E] [characters|E] in special raid events.\nFactors that change this are:\n $EFFECT_LIST_BULLET$ Having a $regula_enslaver_attribute$ [acclaimed_knight|E]\n $EFFECT_LIST_BULLET$ [piety_level|E]\n $EFFECT_LIST_BULLET$ [martial|E] and [prowess|E] [skills|E]\n $EFFECT_LIST_BULLET$ [traits|E] such as [GetTrait('reaver').GetName( GetNullCharacter)] or [GetTrait('viking').GetName( GetNullCharacter)]\nThe current chance of a raid event is [EmptyScope.ScriptValue('regula_magister_raiding_bonus')|P0]#P %#!.\nWhen a [holding|E] is raided, it cannot trigger a raid event while it has the [GetModifier('recently_sacked_modifier').GetNameWithTooltip] [modifier|E]. Also, each specific [holding_type|E] can only cause an event #warning once per year#!.\n\n"

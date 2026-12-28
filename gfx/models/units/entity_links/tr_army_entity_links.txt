@@ -843,3 +843,26 @@ westerosi_valyrian_army_03 = {
 	entity = unit_westerosi_valyrian_infantry_03_entity
 }
 #
+
+#Famila
+ # Tier 1 — Famuli Levy (barefoot peasant women, simple spear)
+ famuli_army_01 = {
+	type = army
+	graphical_cultures = { famuli_unit_gfx }
+	entity = unit_famuli_infantry_01_entity
+ }
+ # Tier 2 — Famuli Warrior (skimpy professional armor, gladius + buckler)
+ famuli_army_02 = {
+	type = army
+	quality = @tier2_quality
+	graphical_cultures = { famuli_unit_gfx }
+	entity = unit_famuli_infantry_02_entity
+ }
+ # Tier 3 — Virgo Elite (purple robes, golden armor, longsword)
+ famuli_army_03 = {
+	type = army
+	quality = @tier3_quality
+	graphical_cultures = { famuli_unit_gfx }
+	entity = unit_famuli_infantry_03_entity
+}
+#
