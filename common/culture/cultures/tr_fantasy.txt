@@ -790,14 +790,17 @@ fantasy_culture = {
 }
 magistri_latin = {
 	color = { 0.5 0.0 0.5 }
-	created = 86.7.1
+	created = 10.7.1
 	parents = { roman }
+    history_loc_override = magistri_latin_history_loc
 	ethos = ethos_bellicose
-	heritage = heritage_latin
+	heritage = heritage_latin #used to recreate rome
 	language = language_latin
 	martial_custom = martial_custom_female_only
 	head_determination = head_determination_domain
 	traditions = {
+        tradition_amazon #tradition_female_only_inheritance
+        tradition_knight_focus
 		tradition_famuli_warriors
 		tradition_magistri_submission
 		tradition_legalistic
@@ -806,8 +809,12 @@ magistri_latin = {
 		tradition_hereditary_hierarchy
 		tradition_noble_adoption
 	}
+    dlc_tradition = {
+		trait = tradition_roman_law
+		requires_dlc_flag = silk_and_silver
+	}
 	name_list = name_list_magistri_roman
-	coa_gfx = { byzantine_group_coa_gfx }#regula_coa_gfx }
+	coa_gfx = { latin_group_coa_gfx byzantine_group_coa_gfx }#regula_coa_gfx }
 	building_gfx = { byzantine_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { famuli_unit_gfx }
@@ -816,51 +823,6 @@ magistri_latin = {
 	house_coa_mask_scale = { 0.85 0.85 }
 	ethnicities = {
 		100 = mediterranean
-	}
-}
-magistri_greek = {
-	color = { 0.5 0.0 0.5 }
-	created = 600.1.1
-	parents = { greek magistri_latin }
-	ethos = ethos_bureaucratic
-	heritage = heritage_fantasy
-	language = language_greek #language_latin idk 
-	martial_custom = martial_custom_female_only #martial_custom_regula
-	head_determination = head_determination_domain
-	traditions = {
-		tradition_famuli_warriors
-		tradition_magistri_submission
-	}
-	dlc_tradition = {
-		trait = tradition_ep3_roman_ceremonies
-		requires_dlc_flag = roads_to_power
-		fallback = tradition_byzantine_succession
-	}
-	dlc_tradition = {
-		trait = tradition_ep3_palace_politics
-		requires_dlc_flag = roads_to_power
-		fallback = tradition_formation_fighting
-	}
-	dlc_tradition = {
-		trait = tradition_ep3_cultivated_sophistication
-		requires_dlc_flag = roads_to_power
-		fallback = tradition_legalistic
-	}
-	dlc_tradition = {
-		trait = tradition_religious_patronage
-		requires_dlc_flag = roads_to_power
-		fallback = tradition_religious_patronage
-	}
-	name_list = name_list_magistri_greek
-	coa_gfx = { byzantine_group_coa_gfx }#regula_coa_gfx }
-	building_gfx = { byzantine_building_gfx }
-	clothing_gfx = { byzantine_clothing_gfx }
-	unit_gfx = { famuli_unit_gfx }
-	house_coa_frame = house_frame_02
-	house_coa_mask_offset = { 0.0 0.055 }
-	house_coa_mask_scale = { 0.9 0.9 }
-	ethnicities = {
-		100 = mediterranean_byzantine
 	}
 }
 #thief

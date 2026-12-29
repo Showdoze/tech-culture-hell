@@ -1408,7 +1408,7 @@ tradition_famuli_warriors = {
 	layers = {
 		0 = martial
 		1 = regula
-		4 = famuli_warrior.dds
+		4 = magistri_whip.dds
 	}
 	# Assumes player is a culture head, and has Regula religion
 	# This is a fallback pick anyway, as you normally get this via the decision
@@ -1426,83 +1426,12 @@ tradition_famuli_warriors = {
 	cost = { prestige = 20000 }
 	ai_will_do = { value = 0 }
 }
-tradition_famuli_enslavers = {
-	category = combat
-	layers = {
-		0 = intrigue
-		1 = regula
-		4 = famuli_enslavers.dds
-	}
-	can_pick = {
-		NOT = { has_cultural_tradition = tradition_famuli_reavers } # No need for redundant traditions.
-		scope:character = {
-			regula_is_regula_trigger = yes
-			custom_tooltip = {
-				text = require_enslaver_accolade_knight
-				any_acclaimed_knight = {
-					accolade = {
-						has_accolade_type = regula_enslaver_attribute
-					}
-				}
-			}
-		}
-	}
-	is_shown = { always = no }
-	parameters = {
-		culture_increased_regula_raid_chance = yes
-		culture_can_raid_at_sea_even_if_feudal_no_restrictions = yes
-		culture_can_raid_over_land_even_if_feudal_no_restrictions = yes
-	}
-	character_modifier = {
-		raid_speed = -0.20
-		max_loot_mult = -0.25
-	}
-	cost = { prestige = 20000 }
-	ai_will_do = { value = 0 }
-}
-tradition_famuli_reavers = {
-	category = combat
-	layers = {
-		0 = intrigue
-		1 = regula
-		4 = regula_raid.dds
-	}
-	can_pick = {
-		NOT = { has_cultural_tradition = tradition_famuli_enslavers	}  # No need for redundant traditions.
-		scope:character = {
-			regula_is_regula_trigger = yes
-			custom_tooltip = {
-				text = require_enslaver_accolade_knight
-				any_acclaimed_knight = {
-					accolade = {
-						has_accolade_type = regula_enslaver_attribute
-					}
-				}
-			}
-		}
-	}
-	is_shown = { always = no }
-	parameters = {
-		culture_increased_regula_raid_chance = yes
-		culture_regula_coastal_conversion = yes
-		can_travel_along_rivers = yes
-		culture_can_raid_at_sea_even_if_feudal_no_restrictions = yes
-	}
-	character_modifier = {
-		embarkation_cost_mult = -0.25
-		naval_movement_speed_mult = 0.2
-		raid_speed = -0.25
-		max_loot_mult = -0.4
-	}
-	cost = { prestige = 20000 }
-	ai_will_do = { value = 0 }
-}
 tradition_magistri_submission = {
 	category = societal
 	layers = {
 		0 = learning
 		1 = regula
-		4 = magistri_submission.dds
+		4 = magistri_army.dds.dds
 	}
 	is_shown = { always = no }
 	parameters = {
