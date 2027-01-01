@@ -1390,7 +1390,8 @@ tradition_skaven = {
 	cost = { prestige = 20000 }
 	ai_will_do = { value = 0 }
 }
-tradition_famuli_warriors = {
+#magistri roman
+ tradition_famuli_warriors = {
 	category = combat
 	#desc = {
 	#	first_valid = {
@@ -1425,13 +1426,13 @@ tradition_famuli_warriors = {
 	}
 	cost = { prestige = 20000 }
 	ai_will_do = { value = 0 }
-}
-tradition_magistri_submission = {
+ }
+ tradition_magistri_submission = {
 	category = societal
 	layers = {
 		0 = learning
 		1 = regula
-		4 = magistri_army.dds.dds
+		4 = magistri_army.dds
 	}
 	is_shown = { always = no }
 	parameters = {
@@ -1471,7 +1472,39 @@ tradition_magistri_submission = {
 	}
 	cost = { prestige = 20000 }
 	ai_will_do = { value = 0 }
-}
+ }
+ tradition_magistri_evocatus = {
+	category = combat
+	layers = {
+		0 = scroll1.png #learning
+		1 = regula
+		4 = magistri_evocatus.dds
+	}
+	is_shown = { OR = { this = culture:magistri_latin } }
+	parameters = {
+		wounds_and_scars_give_bonuses = yes
+		guardians_can_transfer_commander_traits = yes
+		reverence_for_veterans_military_infirmaries_bonuses = yes
+		gain_gold_from_battles = yes
+		perk_tactician_heavy_infantry = yes
+		can_use_sparring_duel = yes
+		martial_education_more_valued = yes
+		prowess_traits_more_valued = yes
+		blademaster_trait_bonuses = yes
+	}
+	culture_modifier = {
+	}
+	character_modifier = {
+		max_loot_mult = 0.5
+		counter_efficiency = 0.05
+		negate_prowess_penalty_add = 5
+		no_prowess_loss_from_age = yes
+	}
+	county_modifier = {
+	}
+	cost = { prestige = 1000 }
+	ai_will_do = { value = 1 }
+ }
 #ELDER SCROLLS #
  tradition_bosmer = {
 	category = regional
